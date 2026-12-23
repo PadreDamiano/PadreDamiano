@@ -1,0 +1,36 @@
+see Нова. Знайдено кінцівок: 0 з 4
+press Перехоплення
+see Мене змушують чекати.
+press Барак 14
+see Щойно я сів
+see Барак 14. Щойно
+press Подумати
+nosee Подумати й
+press Чекати
+see Гарріс
+press Меню
+see Кроків: 3
+press Крок назад
+see Чекати
+press Чекати
+press Командере
+see киває
+press Узяти кухоль
+shot OUT/read.pgm
+press Меню
+press Більший текст
+press Більший текст
+shot OUT/menu.pgm
+press Читати далі
+shot OUT/read_big.pgm
+swipe 400
+shot OUT/back.pgm
+see Далі
+key 25
+see Узяти кухоль
+press Меню
+press Почати спочатку
+see буде втрачено
+press Читати далі
+see Випити
+quit

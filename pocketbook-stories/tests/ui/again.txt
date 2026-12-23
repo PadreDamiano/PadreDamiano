@@ -1,0 +1,33 @@
+see Випити
+press Меню
+see Кроків: 5
+press Менший текст
+press Менший текст
+press Почати спочатку
+press Так, почати
+see Мене змушують чекати.
+nosee Узяти кухоль
+press Барак 14
+press Меню
+press Інші історії
+see Читаєте
+see Broken
+see пошкоджено
+see Lists
+see списки
+see Проба
+press Проба
+see Перший рядок
+shot OUT/test.pgm
+press Довгий
+see КОЛО
+press Кінець історії
+see Знайдено кінцівок: 1 з 2
+shot OUT/end.pgm
+press Повернутися на крок
+press Інший кінець
+see Знайдено кінцівок: 2 з 2
+press Інші історії
+see Знайдено кінцівок: 2 з 2
+shot OUT/list.pgm
+quit
