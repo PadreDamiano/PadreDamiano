@@ -1,0 +1,9 @@
+# партія після перезапуску на місці; виходимо, поки комп'ютер думає
+see Хід 2
+see Ваш хід
+see GNU Go
+shot OUT/game13.pgm
+cell N1
+cell N1
+see думає
+quit

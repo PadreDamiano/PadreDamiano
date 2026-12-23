@@ -1,0 +1,10 @@
+see Хід 3
+see думає
+idle
+see Хід 4
+press Пас
+idle
+press Меню
+press Здатися
+see Чорні виграли
+quit

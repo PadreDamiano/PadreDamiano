@@ -1,0 +1,55 @@
+see Хід 1
+press Меню
+press Нова гра
+press Комп'ютер
+press 9×9
+press Чорні
+press 3
+press Без
+press Почати
+cell E5
+cell E5
+see думає
+press Пас
+see Хід 1
+idle
+see Ваш хід
+see Хід 2
+press Підказка
+idle
+see Підказка:
+shot OUT/game9.pgm
+press Назад
+see Хід 0
+cell E5
+cell E5
+press Назад
+see Хід 0
+press Меню
+shot OUT/menu.pgm
+press Нова гра
+press 19×19
+press Білі
+press 10
+shot OUT/new.pgm
+press 1
+press 9×9
+press Почати
+idle
+see Хід 1
+press Назад
+see Хід 1
+press Меню
+press Нова гра
+press 13×13
+press 5
+press Почати
+see Хід 0
+cell G4
+cell G4
+idle
+see Хід 2
+press Меню
+press Зберегти партію
+see Збережено: папка Go
+quit

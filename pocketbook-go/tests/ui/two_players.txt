@@ -1,0 +1,62 @@
+press Меню
+press Нова гра
+press Удвох
+nosee Рівень комп'ютера
+press 9×9
+press Без
+press Почати
+see Ходять чорні
+# один дотик лише показує камінь
+cell E5
+see Торкніться E5 ще раз
+see Хід 0
+cell E5
+see Ходять білі
+see Хід 1
+cell E4
+cell D4
+see Торкніться D4
+cell D4
+see Хід 2
+press Назад
+see Хід 1
+see Ходять білі
+# захоплення в куті: білі A1, чорні A2 і B1
+cell A1
+cell A1
+cell A2
+cell A2
+cell J9
+cell J9
+cell B1
+cell B1
+see Полонених: 1
+# самогубство
+cell A1
+see не матиме дихання
+press Пас
+press Пас
+idle
+see Торкніться мертвих груп
+press Грати далі
+see Хід 5
+press Пас
+press Пас
+idle
+press Готово
+see виграли на
+press Меню
+nosee Здатися
+press Підтверджувати
+see дотиком: ні
+press Нова гра
+press Почати
+cell C3
+see Хід 1
+press Меню
+press Підтверджувати
+press Здатися
+see Чорні виграли: суперник здався
+press Назад
+see Хід 1
+quit

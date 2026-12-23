@@ -1,0 +1,148 @@
+press Меню
+press Уроки
+shot OUT/lessons.pgm
+press Дихання
+see Дихання  1/3
+press Далі
+see Дихання  2/3
+press Далі
+see Дихання  3/3
+press До списку
+see Дихання  (пройдено)
+press Захоплення
+see Захоплення  1/4
+shot OUT/lesson_capture0.pgm
+see Пропустити
+cell J9
+see J9 не підходить
+cell F5
+nosee не підходить
+press Далі
+see Захоплення  2/4
+shot OUT/lesson_capture1.pgm
+see Пропустити
+cell J9
+see J9 не підходить
+cell F5
+nosee не підходить
+press Далі
+see Захоплення  3/4
+shot OUT/lesson_capture2.pgm
+see Пропустити
+cell J9
+see J9 не підходить
+cell F1
+nosee не підходить
+press Далі
+see Захоплення  4/4
+shot OUT/lesson_capture3.pgm
+see Пропустити
+cell J9
+see J9 не підходить
+cell B1
+nosee не підходить
+press До списку
+see Захоплення  (пройдено)
+press Порятунок з атарі
+see Порятунок з атарі  1/2
+see Пропустити
+cell J9
+see J9 не підходить
+cell F5
+nosee не підходить
+press Далі
+see Порятунок з атарі  2/2
+see Пропустити
+cell J9
+see J9 не підходить
+cell F4
+nosee не підходить
+press До списку
+see Порятунок з атарі  (пройдено)
+press Заборонені ходи
+see Заборонені ходи  1/2
+press Далі
+see Заборонені ходи  2/2
+see Пропустити
+cell J9
+see J9 не підходить
+cell A1
+nosee не підходить
+press До списку
+see Заборонені ходи  (пройдено)
+press Ко
+see Ко  1/2
+see Пропустити
+cell J9
+see J9 не підходить
+cell F5
+nosee не підходить
+shot OUT/lesson_ko_done.pgm
+press Далі
+see Ко  2/2
+press До списку
+see Ко  (пройдено)
+press Два ока
+see Два ока  1/3
+shot OUT/lesson_eyes0.pgm
+press Далі
+see Два ока  2/3
+shot OUT/lesson_eyes1.pgm
+see Пропустити
+cell J9
+see J9 не підходить
+cell B1
+nosee не підходить
+press Далі
+see Два ока  3/3
+shot OUT/lesson_eyes2.pgm
+see Пропустити
+cell J9
+see J9 не підходить
+cell B1
+nosee не підходить
+press До списку
+see Два ока  (пройдено)
+press З'єднання і розрізання
+see З'єднання і розрізання  1/2
+see Пропустити
+cell J9
+see J9 не підходить
+cell E4
+nosee не підходить
+press Далі
+see З'єднання і розрізання  2/2
+see Пропустити
+cell J9
+see J9 не підходить
+cell E4
+nosee не підходить
+press До списку
+see З'єднання і розрізання  (пройдено)
+press Сходи
+see Сходи  1/1
+see Пропустити
+cell J9
+see J9 не підходить
+cell E4
+nosee не підходить
+press До списку
+see Сходи  (пройдено)
+press Кінець гри й рахунок
+see Кінець гри й рахунок  1/3
+shot OUT/lesson_count0.pgm
+press Далі
+see Кінець гри й рахунок  2/3
+shot OUT/lesson_count1.pgm
+press Далі
+see Кінець гри й рахунок  3/3
+shot OUT/lesson_count2.pgm
+press До списку
+see Кінець гри й рахунок  (пройдено)
+press Перші ходи
+see Перші ходи  1/2
+press Далі
+see Перші ходи  2/2
+press До списку
+see Перші ходи  (пройдено)
+quit
