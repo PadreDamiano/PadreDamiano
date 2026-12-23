@@ -1,5 +1,6 @@
 #!/bin/bash
 # Збирає гру: tools/build.sh host (для перевірки на комп'ютері) або arm (для PocketBook).
+# З другим словом personal вбудовує задачі Go Game Guru; такий файл не можна поширювати.
 # Для arm потрібен SDK: git clone --depth 1 -b 6.5 https://github.com/pocketbook/SDK_6.3.0
 # і змінна PB_SDK=/шлях/до/SDK-B288
 set -euo pipefail
@@ -62,7 +63,13 @@ if [ "$TARGET" = host ]; then
   $CC $FLAGS $W -I"$ROOT/src" "$ROOT"/tests/test_go.c "$ROOT"/src/{go,engine,lessons,problems,bank,weak}.c "$OUT/libgnugo.a" -lm -o "$OUT/test_go"
 fi
 if [ -f "$ROOT/src/main.c" ]; then
-  $CC $FLAGS $W "$ROOT"/src/*.c $EXTRA "$OUT/libgnugo.a" $LIBS -o "$OUT/Go.app"
-  $STRIP "$OUT/Go.app"
-  ls -l "$OUT/Go.app"
+  APP=$OUT/Go.app
+  if [ "${2:-}" = personal ]; then
+    mkdir -p "$OUT/personal"; APP=$OUT/personal/Go.app
+    python3 "$ROOT/tools/embed_ggg.py" "$ROOT/dist/Go/problems" >"$OUT/ggg.c"
+    EXTRA="$EXTRA -DWITH_GGG $OUT/ggg.c"
+  fi
+  $CC $FLAGS $W "$ROOT"/src/*.c $EXTRA "$OUT/libgnugo.a" $LIBS -o "$APP"
+  $STRIP "$APP"
+  ls -l "$APP"
 fi

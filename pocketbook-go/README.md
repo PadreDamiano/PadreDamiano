@@ -50,3 +50,6 @@ SDK: гілка `6.5` у https://github.com/pocketbook/SDK_6.3.0. Код GNU Go 
 
 Окремі файли `dist/Go/problems/ggg-*.sgf`: [Go Game Guru](https://github.com/gogameguru/go-problems),
 David Ormerod і An Younggil, CC BY-NC-SA 4.0, тобто лише некомерційне використання. Задачі об'єднано в три файли без змін змісту.
+
+Для себе ці задачі можна вбудувати в саму програму: `tools/build.sh arm personal`, результат у
+`build/arm/personal/Go.app`. Поширювати такий файл не можна: ліцензії GPLv3 і CC BY-NC-SA несумісні.

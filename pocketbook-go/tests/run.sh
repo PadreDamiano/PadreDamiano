@@ -31,5 +31,9 @@ ui lessons "$D/b" & P="$P $!"
 (ui problems "$D/p" && ui problems2 "$D/p") & P="$P $!"
 ui review "$D/r" & P="$P $!"
 killed & P="$P $!"
+# Особиста збірка (якщо зібрана): ті самі задачі без файлів, поступ спільний із файловою версією.
+if [ -x "$B/personal/Go.app" ]; then
+  (mkdir -p "$D/g"; B=$B/personal; ui problems "$D/g" && ui problems2 "$D/g" && cp -r dist/Go "$D/g/" && ui personal "$D/g") & P="$P $!"
+fi
 R=0; for p in $P; do wait "$p" || R=1; done
 [ $R = 0 ] && echo "УСЕ ДОБРЕ" || echo "Є ПОМИЛКИ"; exit $R

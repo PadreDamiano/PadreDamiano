@@ -4,13 +4,13 @@ press Мої партії
 press Demo
 see Lee
 see 0 з 6
-press +1
+press Хід вперед
 see 1 з 6
-press +10
+press 10 вперед
 see 6 з 6
 see Білі виграли: суперник здався
-press -1
-press -1
+press Хід назад
+press Хід назад
 press Підказка
 idle
 see Підказка:

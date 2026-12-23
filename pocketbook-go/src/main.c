@@ -414,7 +414,11 @@ static void draw_menu(void)
     button(u(100), y + u(330), W - u(200), u(140), "Вихід", B_EXIT, 0);
     text(u(60), y + u(490), W - u(120), u(150), notice, f_text, INK, ALIGN_CENTER | VALIGN_MIDDLE);
     text(u(60), H - u(170), W - u(120), u(150),
-         "Рушій: GNU Go 3.8, Free Software Foundation. Вбудовані задачі: ko-toolbox/tsumego. "
+         "Рушій: GNU Go 3.8, Free Software Foundation. Вбудовані задачі: ko-toolbox/tsumego"
+#ifdef WITH_GGG
+         ", Go Game Guru (CC BY-NC-SA 4.0), лише для себе"
+#endif
+         ". "
          "Вільна програма, ліцензія GPLv3, без жодних гарантій.",
          f_small, DARK, ALIGN_CENTER | VALIGN_MIDDLE);
 }
@@ -540,7 +544,7 @@ static void draw_review(void)
     mark_estimate(view.size);
     mark_hints();
     text(u(24), bottom - line, W - u(48), line, rtext, f_text, INK, ALIGN_CENTER | VALIGN_MIDDLE);
-    const char *a[] = { "-10", "-1", "+1", "+10" }; int ai[] = { B_BACK10, B_BACK1, B_FWD1, B_FWD10 };
+    const char *a[] = { "10 назад", "Хід назад", "Хід вперед", "10 вперед" }; int ai[] = { B_BACK10, B_BACK1, B_FWD1, B_FWD10 };
     button_row(bottom, 4, a, ai);
     const char *b[] = { "Підказка", "Оцінка", "Грати звідси", "До списку" }; int bi[] = { B_HINT, B_ESTIMATE, B_PLAY_HERE, B_GAMES };
     button_row(H - u(144), 4, b, bi);
@@ -707,7 +711,7 @@ static void show_hints(char *r, const Game *g, char *out, size_t n)
     int k = snprintf(out, n, "Підказка: ");
     for (int i = 0; i < hint_count; i++) {
         char s[8]; point_name(g->size, hints[i], s);
-        k += snprintf(out + k, n - k, "%s%s", i ? ", потім " : "", s);
+        k += snprintf(out + k, n - k, "%s%s", i ? " або " : "", s);
     }
 }
 
@@ -926,6 +930,9 @@ static void read_folder(const char *dir, int games)
     int n = scandir(base, &e, NULL, games ? newest : alphasort);
     for (int i = 0; i < n; i++) {
         struct stat st;
+#ifdef WITH_GGG
+        if (!games && !strncmp(e[i]->d_name, "ggg-", 4)) { free(e[i]); continue; }     /* вже всередині */
+#endif
         snprintf(path, sizeof path, "%s%s", base, e[i]->d_name);
         if (e[i]->d_name[0] != '.' && strlen(path) < sizeof entries->path && !stat(path, &st)) {
             if (games ? S_ISREG(st.st_mode) && is_sgf(e[i]->d_name) : S_ISDIR(st.st_mode) || is_sgf(e[i]->d_name)) {
@@ -946,6 +953,9 @@ static void open_list(int which)
     entry_count = page = 0;
     if (which == S_PACKS) {
         for (int i = 0; i < BANK_LEVELS; i++) add_entry("", bank_names[i]);
+#ifdef WITH_GGG
+        for (int i = 0; i < GGG_LEVELS; i++) add_entry(ggg_files[i], ggg_names[i]);
+#endif
         read_folder("/Go/problems", 0);
     } else read_folder("/Go", 1);
     go_to(which);
@@ -985,7 +995,12 @@ static int open_pack(int i)
     collection_close(&pack);
     free(psolved); psolved = NULL;
     builtin = i < BANK_LEVELS;
-    if (builtin ? collection_text(&pack, bank[i]) : collection_open(&pack, entries[i].path)) return -1;
+    const char *inside = builtin ? bank[i] : NULL;
+#ifdef WITH_GGG
+    /* поступ зберігається під тим самим ключем, що й для окремого файлу */
+    if (!builtin && i < BANK_LEVELS + GGG_LEVELS) inside = ggg[i - BANK_LEVELS];
+#endif
+    if (inside ? collection_text(&pack, inside) : collection_open(&pack, entries[i].path)) return -1;
     pack_id = i;
     snprintf(pack_title, sizeof pack_title, "%s", entries[i].title);
     unsigned h = 5381;

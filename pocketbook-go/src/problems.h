@@ -8,6 +8,12 @@
 extern const char *const bank[BANK_LEVELS];
 extern const char *const bank_names[BANK_LEVELS];
 
+/* Лише в особистій збірці: задачі Go Game Guru всередині програми. */
+#ifdef WITH_GGG
+#define GGG_LEVELS 3
+extern const char *const ggg[GGG_LEVELS], *const ggg_files[GGG_LEVELS], *const ggg_names[GGG_LEVELS];
+#endif
+
 typedef struct {
     short move;                 /* точка, GO_PASS або GO_NONE у корені */
     unsigned char color, right; /* right: тут розв'язано */
