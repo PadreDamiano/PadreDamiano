@@ -3,6 +3,7 @@
 #include "engine.h"
 #include "lessons.h"
 #include "problems.h"
+#include "explain.h"
 #include "weak.h"
 #include <time.h>
 #include <stdio.h>
@@ -98,6 +99,34 @@ static int walk(const Problem *p, int n, Board b, const char *name, int idx)
     return leaves;
 }
 
+/* Пояснення є до кожної задачі й до кожного хибного ходу; усі ходи на діаграмах законні. */
+static int explain_check(const Problem *p, const char *name, int idx, int show)
+{
+    int bad = 0;
+    Page *g;
+    int n = explain_build(p, 0, GO_NONE, &g);
+    if (n < 1) { printf("  %s %d: немає пояснення\n", name, idx + 1); bad++; }
+    for (int i = 0; i < n; i++) {
+        Board b = g[i].base;
+        for (int k = 0; k < g[i].count; k++) {
+            b.turn = g[i].color[k];
+            if (g[i].move[k] >= 0 && board_play(&b, g[i].move[k]) < 0) { printf("  %s %d: незаконний хід на сторінці %d\n", name, idx + 1, i + 1); bad++; }
+        }
+        if (!g[i].count || !g[i].title[0] || strlen(g[i].text) < 10 || strlen(g[i].text) + 8 > sizeof g[i].text) { printf("  %s %d: порожня або задовга сторінка\n", name, idx + 1); bad++; }
+        if (show) printf("--- %s %d, сторінка %d/%d: %s\n%s\n", name, idx + 1, i + 1, n, g[i].title, g[i].text);
+    }
+    free(g);
+    for (int k = 1; k < p->count; k++) if (!p->nodes[k].good && p->nodes[k].color == p->start.turn) {
+        n = explain_build(p, k, GO_NONE, &g);
+        if (n < 2 || strncmp(g[0].title, "Ваш хід", strlen("Ваш хід"))) { printf("  %s %d: немає пояснення до помилки\n", name, idx + 1); bad++; k = p->count; }
+        free(g);
+    }
+    n = explain_build(p, 0, p->start.size * p->start.size / 2, &g);
+    if (n < 2) bad++;
+    free(g);
+    return bad;
+}
+
 static void pack_check(Collection *c, const char *name, int turns)
 {
     int bad = 0, tree_bad = 0;
@@ -124,6 +153,7 @@ static void pack_check(Collection *c, const char *name, int turns)
             solved = p.nodes[n].right;
         }
         if (!solved) { printf("  %s %d: не розв'язується\n", name, i + 1); bad++; }
+        if (!turn) bad += explain_check(&p, name, i, 0);
         problem_free(&p);
     }
     OK(bad == 0, "%s: %d", name, bad);
@@ -203,6 +233,13 @@ int main(int argc, char **argv)
     srand(time(NULL) ^ getpid());
     if (argc == 5) levels(atoi(argv[1]), atoi(argv[2]), atoi(argv[3]), atoi(argv[4]));
     else if (argc == 2) { Collection c; OK(!collection_open(&c, argv[1]), "%s", argv[1]); if (!fails) { pack_check(&c, argv[1], 1); collection_close(&c); } }
+    else if (argc == 3) {                        /* показати пояснення: файл або номер вбудованої збірки, номер задачі */
+        Collection c; Problem p; int i = atoi(argv[2]) - 1, l = atoi(argv[1]);
+        if (l >= 1 && l <= 3 ? collection_text(&c, bank[l - 1]) : collection_open(&c, argv[1])) return 1;
+        if (problem_load(&p, &c, i, 0)) return 1;
+        printf("%s\n", p.nodes[0].text ? p.nodes[0].text : ""); explain_check(&p, argv[1], i, 1);
+        return 0;
+    }
     else if (argc == 4) selfplay(atoi(argv[1]), atoi(argv[2]), atoi(argv[3]));
     else {
         rules(); lesson_check();

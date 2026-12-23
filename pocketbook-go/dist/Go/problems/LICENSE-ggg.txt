@@ -1,6 +1,7 @@
 Weekly Go Problems, Go Game Guru (David Ormerod, An Younggil)
 https://github.com/gogameguru/go-problems
-Changes: files merged into three collections, XT title added.
+Changes: files merged into three collections, XT title added, comments translated into Ukrainian,
+board letters replaced with coordinates, goals and some line results added from GNU Go analysis.
 
 Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
 Public License

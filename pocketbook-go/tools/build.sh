@@ -60,7 +60,7 @@ fi
 
 W="-std=gnu99 -D_GNU_SOURCE -Wall -Wextra -Wno-missing-field-initializers -Wno-unused-parameter"
 if [ "$TARGET" = host ]; then
-  $CC $FLAGS $W -I"$ROOT/src" "$ROOT"/tests/test_go.c "$ROOT"/src/{go,engine,lessons,problems,bank,weak}.c "$OUT/libgnugo.a" -lm -o "$OUT/test_go"
+  $CC $FLAGS $W -I"$ROOT/src" "$ROOT"/tests/test_go.c "$ROOT"/src/{go,engine,lessons,problems,bank,weak,explain}.c "$OUT/libgnugo.a" -lm -o "$OUT/test_go"
 fi
 if [ -f "$ROOT/src/main.c" ]; then
   APP=$OUT/Go.app

@@ -153,6 +153,7 @@ static int says_right(const char *t)
     for (const char *c = t; (c = strcasestr(c, "correct")); c += 7) {
         if (c - t >= 2 && !strncasecmp(c - 2, "in", 2)) continue;
         if (c - t >= 4 && !strncasecmp(c - 4, "not ", 4)) continue;
+        if (c - t >= 7 && !strncasecmp(c - 7, "almost ", 7)) continue;
         return 1;
     }
     return strstr(t, "RIGHT") != NULL;

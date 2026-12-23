@@ -1,6 +1,7 @@
 # позиція в збірці пам'ятається після перезапуску
 press Меню
 press Задачі
+see легкі (140)   1 з 140
 press Go Game Guru: легкі (140)
 see Розв'язано: 1
 shot OUT/problem_ggg.pgm

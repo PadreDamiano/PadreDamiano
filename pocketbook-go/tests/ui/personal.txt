@@ -6,10 +6,12 @@ press Задачі
 shot OUT/personal.pgm
 press Go Game Guru: складні (140)
 see Задача 1/140
-press До списку
+press Усі задачі
+press До збірок
 press Go Game Guru: середні (140)
 see Задача 1/140
-press До списку
+press Усі задачі
+press До збірок
 press Go Game Guru: легкі (140)
 see Розв'язано: 1
 quit

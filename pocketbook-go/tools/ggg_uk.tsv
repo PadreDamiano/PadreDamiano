@@ -1,0 +1,850 @@
+# Переклад коментарів Go Game Guru (David Ormerod, An Younggil), CC BY-NC-SA 4.0. + Правильно, = Теж правильно, ~ Чорні можуть краще
+...Black shouldn't live, but does with this move.	…Чорні не мали б вижити, але після цього ходу виживають.
+10,000 year ko.	Це ко на десять тисяч років.
+A and B are in seki, but Black can do better.	A і B стоять у секі.~
+A and B are miai for Black (if White defends against one, Black plays the other), so Black lives.	A і B рівноцінні для чорних: якщо білі захистять одну точку, чорні займуть другу. Чорні живуть.
+A and B are miai for Black.	A і B рівноцінні для чорних: одну з цих точок вони точно займуть.
+A and B are miai for White next.	Далі A і B рівноцінні для білих: одну з цих точок вони точно займуть.
+A and B are miai for White.	A і B рівноцінні для білих: одну з цих точок вони точно займуть.
+A and B are miai for White. If Black keeps trying to kill...	A і B рівноцінні для білих. Якщо чорні й далі намагаються вбити…
+A and B are miai for White. This isn't a good result for Black.	A і B рівноцінні для білих. Для чорних це поганий результат.
+A and B are miai next, and it's playable for Black.	Далі A і B рівноцінні, чорних це влаштовує.
+A and B are miai.	A і B рівноцінні: одну займе один гравець, другу інший.
+A and B are miai. Black can do better. White could also connect at A instead now if White's confident about fighting a ko in this corner.	A і B рівноцінні.~ Білі також могли б з'єднатися на A, якщо впевнені в боротьбі за ко в цьому куті.
+A and B are miai. Black's dead.	A і B рівноцінні: займете одну, білі візьмуть другу. Чорні мертві.
+A and B are miai. White is alive.	A і B рівноцінні: займете одну, білі візьмуть другу. Білі живуть.
+A and B are miai. White lives in seki.	A і B рівноцінні. Білі живуть у секі.
+A and B are miai. White's alive.	A і B рівноцінні: займете одну, білі візьмуть другу. Білі живуть.
+A and B are still miai.	A і B досі рівноцінні.
+A and B were both mistakes, but it all came out in the wash... White is captured.	Помилками були і A, і B, але вони врівноважилися: білих захоплено.
+A became a wasted move.	Камінь A виявився змарнованим.
+A could also be a move like B or C, but A is as far away as possible to provide a greater benefit in the marked area.	Замість A можна піти на B або C, але A стоїть якнайдалі й тому дає більше користі в позначеній зоні.
+A could also be at B, but this demonstrates more clearly that White captures Black's stones.	A можна було зіграти й на B, але так краще видно, що білі захоплюють чорні камені.
+A doesn't work, because Black can't cut at B (White would just play C-E).	A не працює, бо чорні не можуть розрізати на B: білі просто зіграють C, D, E.
+A is a false eye, so Black's group will be captured.	A є хибним оком, тож чорну групу буде захоплено.
+A is a good idea, but Black needs to prepare more first.	A є доброю ідеєю, але спершу чорним треба краще підготуватися.
+A is a good move locally, but Black's lower right group is dead. Can you find a way to save both groups at the same time?	A тут добрий місцевий хід, але права нижня група чорних мертва. Чи знайдете спосіб урятувати обидві групи одразу?
+A makes a weak shape in this case.	A створює тут слабку форму.
+After White 4 here, there's no way to live.	Після цього ходу білих вижити вже неможливо.
+After exchanging A for B Black can still live in the same way as before. This isn't wrong, but the exchange doesn't add anything to the solution, so there no moves are provided for this variation.	Після розміну A на B чорні все ще можуть вижити так само, як і раніше. Це не помилка, але розмін нічого не додає до розв'язку, тому продовження тут не наведено.
+Aiming to make a ko or cut off the stone at A is a plausible way of playing, but in this case Black has a sharper tactic available too.	Можна намагатися створити ко або відрізати камінь A, але тут у чорних є гостріший прийом.
+Alive, but not the best solution.	Група жива, але це не найкращий розв'язок.
+Almost correct, but Black can't atari now, so White lives. Be careful towards the end of the ladder.	Майже правильно, але тепер чорні не можуть поставити атарі, і білі живуть. Будьте уважні наприкінці драбини.
+Almost correct, but Black's stones are in atari now. Is there a better way to play out the ladder?	Майже правильно, але тепер самі чорні камені в атарі. Чи можна провести драбину краще?
+Almost correct, but you can improve the move order.	Майже правильно, але порядок ходів можна поліпшити.
+Almost correct. Is there a way for Black to take the ko first?	Майже правильно. Чи можуть чорні першими взяти ко?
+Almost got it, have another go.	Майже вийшло, спробуйте ще раз.
+Also correct	=
+Also correct and it's still a ko. However, this variation loses some points compared to the best solution.	=Це все ще ко, але цей варіант втрачає кілька очок порівняно з найкращим.
+Also correct, Black's last move could also be at A.	=Останній хід чорних міг бути й на A.
+Also correct, White shouldn't fight this ko.	=Білим не варто боротися за це ко.
+Also correct, but giving up Black's two stones is unnecessary and loses about 5-6 points compared to the main variation.	=Але віддавати два чорні камені не потрібно: це втрачає 5–6 очок порівняно з основним варіантом.
+Also correct, but not ideal.	=Але не ідеально.
+Also correct, but playing the last move at A would be better.	=Але останній хід краще зробити на A.
+Also correct, but there's a better move.	=Але є кращий хід.
+Also correct, but there's a slightly better way of playing.	=Але є трохи кращий спосіб.
+Also correct, but there's a slightly better way. You'd prefer to keep Black A on the board instead of Black B if possible, because there's more aji in Black A.	=Але є трохи кращий спосіб: якщо можна, краще зберегти на дошці чорний камінь A, а не B, бо A лишає більше можливостей на потім.
+Also correct.	=
+Also correct. Black A is slightly better than B.	=Чорні на A трохи краще, ніж на B.
+Also correct. Black captured the cutting stones. This variation is second best.	=Чорні захопили розрізувальні камені. Це другий за якістю варіант.
+Also correct. Black made some unnecessary exchanges. It's better to play with a lighter touch to preserve more opportunities for later.	=Чорні зробили кілька зайвих розмінів. Краще грати легше й берегти можливості на потім.
+Also correct. Black wins the capturing race but White's dead stones still have two liberties. There's a weak point at A, so Black will have to be careful if fighting breaks out along the bottom. This variation is the third best.	=Чорні виграють перегони дихань, але мертві білі камені ще мають два дихання. На A є слабке місце, тож за бійки внизу чорним треба пильнувати. Це третій за якістю варіант.
+Also correct. Compared to the main variation, this one is second best. White will think about playing at A when Black plays 1 (see the variation).	=Порівняно з основним цей варіант другий. Після першого ходу чорних білі думатимуть про A (див. варіант).
+Also correct. Playing A at B is better style though because White might play C as a ko threat later. If you ignore the ko threat, would you rather lose two stones or three?	=Але краще зіграти A на B, бо потім білі можуть піти на C як на ко-загрозу. Якщо її проігнорувати, що краще втратити: два камені чи три?
+Also correct. Playing like this can sometimes be ok for Black, but in general you probably don't want to allow White to develop so much outside influence.	=Інколи так можна, але зазвичай не варто дозволяти білим будувати такий сильний зовнішній вплив.
+Also correct. Playing this move at A is slightly more certain and connects Black along the edge. White might connect at A now and try to kill Black.	=Хід на A трохи надійніший і з'єднує чорних уздовж краю. Тепер білі можуть з'єднатися на A і спробувати вбити чорних.
+Also correct. Playing this move at A is usually better style because it leaves less bad aji (potential for bad things to happen) on the outside.	=Зазвичай краще зробити цей хід на A: так зовні лишається менше неприємних можливостей для суперника.
+Also correct. The exchange of A for B is unnecessary though, and probably more helpful for White at this time.	=Але розмін A на B зайвий і зараз, мабуть, корисніший для білих.
+Also correct. The main solution is slightly better because White won't actually play this sequence out, but will look for a way to trade instead. Throwing in at F3 is an unnecessary move that reduces the effectiveness of capturing two stones at F3.	=Основний розв'язок трохи кращий: насправді білі не доведуть цю послідовність до кінця, а шукатимуть обмін. Жертва на F3 тут зайва й зменшує користь від захоплення двох каменів.
+Also correct. The main solution is slightly better in this case.	=Але основний розв'язок тут трохи кращий.
+Also correct. The variations aren't duplicated for this branch. In the main variation, Black plays A first instead.	=Варіанти для цієї гілки не повторено. В основному варіанті чорні спершу грають A.
+Also correct. This is possible, but there's a slightly better way for Black to play.	=Так можна, але є трохи кращий спосіб.
+Also correct. White can make a ko (with ko captures at A and B) in this case, but Black has too many outside liberties for it to mean much.	=Білі можуть створити ко (з узяттями на A і B), але в чорних забагато зовнішніх дихань, щоб це мало значення.
+Also correct. White may still peep at A later to create a ladder elsewhere on the board, so usually it's better to play as in the main variation.	=Пізніше білі ще можуть загрожувати ходом A, щоб створити драбину деінде, тож зазвичай краще грати, як в основному варіанті.
+Also correct. White should fight the ko instead.	=Білим натомість варто боротися за ко.
+Atari...	Атарі…
+Attacking directly draws White's attention to the problem and lets her focus all her energy on defending. This isn't bad, because it's an ideal situation for attacking anyway. Black could try to create something at the bottom before deciding whether to play at 1 or A though.	Прямий напад привертає увагу білих до проблеми, і вони зосереджують усі сили на захисті. Це непогано, бо ситуація для нападу і так ідеальна. Але чорні могли б спершу створити щось унизу, а вже потім вирішувати, чи грати в 1 чи на A.
+B is White's best move now. If White plays C or D instead, Black will take the other one (D or C).	Найкращий хід білих тепер B. Якщо білі підуть на C або D, чорні візьмуть іншу з цих двох точок.
+Bad move for White.	Поганий хід білих.
+Bad move, White dies now. White should make a ko at A3 instead.	Поганий хід, тепер білі гинуть. Їм треба було створити ко на A3.
+Black 1 is the vital point, but Black needs to make some preparations before playing there.	Хід чорних 1 стоїть у ключовій точці, але перед ним треба підготуватися.
+Black 5 is another tesuji. Letting Black apply pressure like this makes the postition easy for him. White should avoid this sequence. If White plays A now, Black plays B and C or D are miai next. If White plays C instead, Black plays D and White dies. White E is a famous counter tesuji that allows White to save her bottom group. White aims at E, F then A, but playing for a trade instead with White E, Black G instead is good enough because White will eventually have to come back at F while Black takes the initiative on the right side. You may want to explore the variations yourself on a board.	Хід чорних 5 є ще одним влучним прийомом. Такий тиск полегшує чорним гру, тож білим краще уникати цієї послідовності. Якщо білі підуть на A, чорні зіграють B, а далі C і D рівноцінні. Якщо білі підуть на C, чорні грають D, і білі гинуть. Білі на E є відомим контрприйомом, що рятує нижню групу: білі націлені на E, F, а потім A. Але чорним досить піти на обмін ходом G, бо білим зрештою доведеться повернутися на F, а чорні захоплять ініціативу праворуч. Ці варіанти варто розібрати на дошці самостійно.
+Black A has been captured in a ladder. This result is bad for Black.	Чорний камінь A захоплено драбиною. Для чорних це поганий результат.
+Black A is a vital point, but letting White capture Black's two stones in the corner takes the wind out of Black's sails.	A є ключовою точкою, але віддавши два камені в куті, чорні втрачають весь запал нападу.
+Black A is often a good idea, but Black has a sharper move in this case. If Black wanted to play A, it would have been better to do so before exchanging B for C.	Хід чорних на A часто добрий, але тут є гостріший. Якщо вже грати A, то краще було до розміну B на C.
+Black A will be a strong move now, but...	Тепер A буде сильним ходом чорних, але…
+Black Q1 is a good idea, but White's connection at R1 is a mistake...	Хід чорних на Q1 є доброю ідеєю, але з'єднання білих на R1 є помилкою…
+Black almost had it. There's a better move than A.	Чорним майже вдалося. Є кращий хід, ніж A.
+Black can also live like this, but White captured the number 1! Can you do better?	Так чорні теж живуть, але білі захопили перший камінь. Чи можете краще?
+Black can also live like this, but later...	Так чорні теж живуть, але пізніше…
+Black can attack on a large scale too.	Чорні також можуть нападати ширше.
+Black can capture at A, but this will be a ko fight. Black can do better.	Чорні можуть захопити на A, але це буде боротьба за ко.~
+Black can capture some stones with A now, but White's already winning the capturing race at the bottom.	Тепер чорні можуть захопити кілька каменів ходом A, але білі вже виграють перегони дихань унизу.
+Black can connect at A next, but it's gote.	Далі чорні можуть з'єднатися на A, але втратять на цьому темп.
+Black can create a ko like this, but Black doesn't need to fight a ko.	Так чорні можуть створити ко, але боротися за ко їм не потрібно.
+Black can do better than this.	~
+Black can do better.	~
+Black can escape along the edge with a heavy group, but White can still live easily in the corner and attack Black's group.	Чорні можуть утекти вздовж краю важкою групою, але білі легко живуть у куті й нападають на неї.
+Black can just live locally.	Чорні можуть просто вижити на місці.
+Black can live in ko with A-E, but this is a terrible result and Black's left side group is in trouble too.	Чорні можуть вижити через ко ходами A, B, C, D, E, але це жахливий результат, та й ліва група чорних у біді.
+Black can live in the corner, but Black's cutting stones, at A, are lonely now.	Чорні можуть вижити в куті, але їхні розрізувальні камені на A лишилися самотніми.
+Black can live without ko. This is the second best result, because at least now if Black wins the ko at A he can do so in style, by capturing at B.	Чорні можуть вижити без ко. Це другий за якістю результат: якщо чорні виграють ко на A, вони зроблять це красиво, захопивши на B.
+Black can live, but White took a lot of profit.	Чорні можуть вижити, але білі отримали багато вигоди.
+Black can live. A and B are miai next.	Чорні можуть вижити: далі A і B рівноцінні.
+Black can make a ko like this. This is often a good resource for Black, but in this case Black doesn't need to fight a ko.	Так чорні можуть створити ко. Часто це добрий ресурс, але тут боротися за ко не потрібно.
+Black can make a seki (in gote) with A, but Black can do better.	Чорні можуть створити секі ходом A, втративши темп.~
+Black can still play here, but...	Чорні ще можуть піти сюди, але…
+Black can take the corner in sente, and	Чорні можуть забрати кут, зберігши темп, і…
+Black can try to squeeze, but he can't hold White in.	Чорні можуть спробувати стиснути білих, але втримати їх не зможуть.
+Black can't capture White so Black's stones are all dead.	Чорні не можуть захопити білих, тож усі чорні камені мертві.
+Black can't connect at A. If he could, he wouldn't have any liberties and his stones would be captured. After that, it would be White’s turn and White could play at A to make two eyes.	Чорні не можуть з'єднатися на A: тоді в них не лишиться дихань, і камені захоплять. Після цього білі підуть на A і зроблять два ока.
+Black can't connect at C2, White lives.	Чорні не можуть з'єднатися на C2, тож білі живуть.
+Black can't cut White off from A while also defending against B, so White will capture the marked stones eventually.	Чорні не можуть водночас відрізати білих від A і захиститися від B, тож зрештою білі захоплять позначені камені.
+Black can't do better.	Кращого в чорних немає.
+Black can't escape like this either. For example...	Так чорні теж не втечуть. Наприклад…
+Black can't get enough liberties to capture White's stones.	Чорні не можуть отримати досить дихань, щоб захопити білі камені.
+Black can't hope to win a capturing race at the bottom, so connecting here is good enough.	Чорні не можуть сподіватися виграти перегони дихань унизу, тож з'єднатися тут досить.
+Black can't live locally, so now it would be a capturing race.	На місці чорні вижити не можуть, тож тепер це перегони дихань.
+Black can't make two eyes now.	Тепер чорні не можуть зробити два ока.
+Black can't make two eyes now. A is a false eye because it's not connected to the rest of the group with a Black stone at B.	Тепер чорні не можуть зробити два ока. A є хибним оком: воно не з'єднане з рештою групи чорним каменем на B.
+Black can't make two eyes now. Later if White wants to take these stones off the board for some reason, White can exchange A for B, then fill the outside liberties with C and D. Capturing White's stones will only give Black one eye.	Тепер чорні не можуть зробити два ока. Якщо пізніше білі захочуть зняти ці камені з дошки, вони розміняють A на B, а потім заповнять зовнішні дихання C і D. Захоплення білих каменів дасть чорним лише одне око.
+Black can't make two eyes.	Чорні не можуть зробити два ока.
+Black can't play here...	Чорні не можуть піти сюди…
+Black can't win the capturing race.	Чорні не можуть виграти перегони дихань.
+Black can't win this capturing race. If Black plays at A, White will take sente.	Чорні не можуть виграти ці перегони дихань. Якщо чорні підуть на A, білі отримають темп.
+Black captured the lower left corner and lost the initiative in the fighting. Black can do better if he changes the move order.	Чорні захопили лівий нижній кут, але втратили ініціативу.~ Для цього треба змінити порядок ходів.
+Black captures White in a ladder.	Чорні захоплюють білих драбиною.
+Black captures the cutting stones and ends in gote. This ok, but it isn't the best way to play.	Чорні захоплюють розрізувальні камені, але втрачають темп. Це непогано, проте не найкраще.
+Black could also play A or B, but in this position it's best to just sacrifice.	Чорні могли б піти й на A або B, але в цій позиції найкраще просто пожертвувати.
+Black defended the left side, but White can play here now.	Чорні захистили лівий бік, але тепер білі можуть піти сюди.
+Black doesn't have enough liberties to atari at A.	Чорним бракує дихань, щоб поставити атарі на A.
+Black doesn't have enough liberties to connect at A.	Чорним бракує дихань, щоб з'єднатися на A.
+Black doesn't have enough liberties to make a ko, so Black dies.	Чорним бракує дихань, щоб створити ко, тож вони гинуть.
+Black doesn't have enough room to make two eyes now.	Чорним тепер бракує місця на два ока.
+Black found a ko because of White's mistake at A.	Чорні отримали ко через помилку білих на A.
+Black gets a difficult ko. What if Black doesn't have enough ko threats?	У чорних важке ко. А якщо їм забракне ко-загроз?
+Black gets a ko because of White's mistake at A.	Чорні отримали ко через помилку білих на A.
+Black got a good result because White made a mistake.	Чорні отримали добрий результат, бо білі помилилися.
+Black got caught in a ladder.	Чорних спіймано в драбину.
+Black has a comfortable shape in the corner, but Black can do better.	У чорних зручна форма в куті.~
+Black has a ko at A, but Black can do better.	У чорних ко на A.~
+Black has a ko at A, but Black can do better. White plays this way to take the ko first. White doesn't care if she loses the ko. Note that, in a real game, White would take the ko once at 12 before playing B, to make Black spend an extra ko threat.	У чорних ко на A.~ Білі грають так, щоб першими взяти ко: програти його їм не страшно. У справжній партії білі спершу взяли б ко ходом 12, а вже потім зіграли B, щоб чорні витратили зайву ко-загрозу.
+Black has a one step ko, but this isn't a satisfactory result.	У чорних одноступеневе ко, але цей результат їх не влаштовує.
+Black has left a weakness here.	Чорні лишили тут слабке місце.
+Black has to fight a ko at A now.	Тепер чорним доведеться боротися за ко на A.
+Black has to fight a ko now.	Тепер чорним доведеться боротися за ко.
+Black has weaknesses at A and B, but only has time to fix one of them, so Black's dead.	У чорних слабкі місця на A і B, а захистити встигнуть лише одне. Чорні мертві.
+Black is alive, but can do better.	Чорні живі.~
+Black is fine, White only has three liberties at the bottom and is too thin to fight anyway.	У чорних усе гаразд: унизу в білих лише три дихання, та й для бійки вони надто слабкі.
+Black is in trouble. A and B are miai next.	Чорні в біді: далі A і B рівноцінні.
+Black just cuts and,	Чорні просто розрізають, і…
+Black lived easily (in seki) because White made a mistake.	Чорні легко вижили (у секі), бо білі помилилися.
+Black lived easily because White made a mistake.	Чорні легко вижили, бо білі помилилися.
+Black lived easily because White played A.	Чорні легко вижили, бо білі пішли на A.
+Black lived easily because of A.	Чорні легко вижили завдяки A.
+Black lived without ko because White made a mistake at A.	Чорні вижили без ко, бо білі помилилися на A.
+Black lives because White didn't play the best moves.	Чорні живуть, бо білі зіграли не найкраще.
+Black lives easily because White made a mistake at A earlier.	Чорні легко живуть, бо раніше білі помилилися на A.
+Black lives.	Чорні живуть.
+Black loses points in the corner if he plays like this. The atari at A is also possible for White if she has more ko threats.	Так чорні втрачають очки в куті. Білі також можуть поставити атарі на A, якщо в них більше ко-загроз.
+Black made White's left side position very strong.	Чорні дуже зміцнили позицію білих ліворуч.
+Black managed to cut White's group in two, but now White's cutting stones are safe and it's a capturing race. White has enough liberties to capture Black's group in the lower left.	Чорні розрізали білу групу надвоє, але розрізувальні камені білих тепер у безпеці, і почалися перегони дихань. Білим вистачає дихань, щоб захопити чорну групу ліворуч унизу.
+Black might hope for this, but A is a mistake and should be played at B instead.	Чорні можуть на це сподіватися, але A є помилкою: треба грати на B.
+Black needs to defend at A or B now. Black can do better.	Тепер чорним треба захищатися на A або B.~
+Black only has one eye at best, so Black's dead.	У чорних щонайбільше одне око, тож вони мертві.
+Black only has one eye, so Black's dead.	У чорних лише одне око, тож вони мертві.
+Black passes. Black's already dead, but for the sake of demonstration...	Чорні пасують. Вони вже мертві, але покажемо це…
+Black played normal looking moves, but White is also comfortable.	Ходи чорних виглядають звичайними, але й білим зручно.
+Black plays tesuji here and White can't save the cutting stones. No matter what White does next, A and B are miai for Black.	Чорні роблять тут влучний хід, і білі не можуть урятувати розрізувальні камені: хай що вони зіграють, A і B рівноцінні для чорних.
+Black should avoid this cut.	Чорним краще уникати цього розрізу.
+Black should be captured now, but this White move is a mistake...	Чорних мали б захопити, але цей хід білих є помилкою…
+Black should fight the ko now, but no ko was necessary, so this is a bad result for Black.	Тепер чорним доведеться боротися за ко, хоча воно було не потрібне. Це поганий результат для чорних.
+Black should live, but this is painful and White can attack Black's three stones at the bottom next.	Чорні мають вижити, але боляче: далі білі можуть напасти на три чорні камені внизу.
+Black should strike while the iron's hot and play here.	Чорним треба кувати залізо, поки гаряче, і йти сюди.
+Black shouldn't let White seal him in like this.	Чорним не варто дозволяти білим так себе замкнути.
+Black still can't get enough liberties to capture White's stones.	Чорні все одно не отримують досить дихань, щоб захопити білі камені.
+Black still can't much here...	Чорні тут мало що можуть…
+Black still has a ko, but playing like this is unnecessary	У чорних усе ще ко, але грати так не потрібно.
+Black still takes the corner.	Чорні все одно забирають кут.
+Black to play.	Ходять чорні. Знайдіть найкращий хід
+Black to play. Can you capture White's cutting stone at A?	Ходять чорні. Чи можете захопити розрізувальний камінь білих на A?
+Black to play. Can you find a way to capture White's two stones?	Ходять чорні. Чи знайдете спосіб захопити два білі камені?
+Black to play. How can Black attack White A?	Ходять чорні. Як напасти на білий камінь A?
+Black to play. How can Black capture the cutting stones?	Ходять чорні. Як захопити розрізувальні камені?
+Black to play. How can Black connect his all stones?	Ходять чорні. Як з'єднати всі свої камені?
+Black to play. How can Black deal with White A?	Ходять чорні. Що робити з білим каменем A?
+Black to play. How can Black make use of A?	Ходять чорні. Як скористатися каменем A?
+Black to play. How can Black make use of the stone at A?	Ходять чорні. Як скористатися каменем A?
+Black to play. How can Black prevent White from capturing at A while also winning the capturing race between B and C?	Ходять чорні. Як не дати білим захопити на A і водночас виграти перегони дихань між B і C?
+Black to play. How should Black defend against White A?	Ходять чорні. Як захиститися від білого ходу A?
+Black to play. How should Black resist A?	Ходять чорні. Як відповісти на A?
+Black to play. If White A had been at B, Black would be dead. How about now?	Ходять чорні. Якби білий камінь A стояв на B, чорні були б мертві. А тепер?
+Black to play. This position is from a pro pair Go game. How would you play here?	Ходять чорні. Позиція з парної партії професіоналів. Як зіграли б ви?
+Black to play. White A was a mistake. Why?	Ходять чорні. Білий хід A був помилкою. Чому?
+Black to play. White A was an overplay. Why?	Ходять чорні. Білий хід A був надто зухвалим. Чому?
+Black to play. White A would have been better at B. Why?	Ходять чорні. Білим було б краще піти не на A, а на B. Чому?
+Black to play. White just played A.	Ходять чорні. Білі щойно пішли на A.
+Black to play. White just played at A, to separate Black's stones. How can you foil her plan?	Ходять чорні. Білі щойно пішли на A, щоб роз'єднати чорних. Як зірвати їхній план?
+Black usually needs three liberties to make this work, but he only has two. Black's dead.	Зазвичай чорним потрібно для цього три дихання, а є лише два. Чорні мертві.
+Black will be able to salvage the situation, but the two mistakes canceled each other out and Black missed a good opportunity.	Чорні зможуть урятувати становище, але дві помилки врівноважили одна одну, і чорні прогавили добру нагоду.
+Black will live if White plays here, but White has a stronger move.	Якщо білі підуть сюди, чорні виживуть, але в білих є сильніший хід.
+Black would prefer to capture these stones, if possible.	Чорні радше захопили б ці камені, якщо можна.
+Black's alive, but White's alive too.	Чорні живі, але й білі теж.
+Black's alive, but this isn't the best solution.	Чорні живі, але це не найкращий розв'язок.
+Black's already alive in a seki.	Чорні вже живі в секі.
+Black's already alive in the top left, so White will just play here now. This ensures that Black's lower right group is captured.	Чорні ліворуч угорі вже живі, тож білі просто підуть сюди й точно захоплять праву нижню групу чорних.
+Black's already alive in the top left, so he can play here. Black could also atari at A first.	Чорні ліворуч угорі вже живі, тож можуть піти сюди. Можна й спершу поставити атарі на A.
+Black's already died.	Чорні вже загинули.
+Black's attack isn't going anywhere.	Напад чорних нікуди не веде.
+Black's best moves are elsewhere. This variation stops here.	Найкращі ходи чорних деінде. Варіант тут закінчується.
+Black's caught in a ladder.	Чорних спіймано в драбину.
+Black's corner group was already strong, so White can sacrifice a few stones and make eyeshape at the bottom. White already got to play first on the left side, so White may be satisfied.	Кутова група чорних і так була сильна, тож білі можуть пожертвувати кілька каменів і зробити форму для очей унизу. Першими ліворуч уже зіграли білі, тому вони можуть бути задоволені.
+Black's dead.	Чорні мертві.
+Black's dead. Even if Black ataris at A now, White can ignore it because Black still can't make two eyes.	Чорні мертві. Навіть якщо чорні поставлять атарі на A, білі можуть не відповідати: двох очей у чорних однаково не буде.
+Black's group is a bit heavy.	Чорна група дещо важка.
+Black's happy to trade like this.	Чорні радо підуть на такий обмін.
+Black's in for a difficult fight.	На чорних чекає важка бійка.
+Black's missed a great opportunity. White can even cut here now.	Чорні прогавили чудову нагоду. Тепер білі навіть можуть розрізати тут.
+Black's move order could be better. Now the stone at A isn't efficiently placed and A for B turns out to be a bad exchange.	Порядок ходів чорних міг бути кращим: камінь A тепер стоїть невдало, і розмін A на B виявляється поганим.
+Black's move was a sort of tesuji, but it's not appropriate in this situation. White has dodged a bullet.	Хід чорних схожий на влучний прийом, але в цій ситуації він не годиться. Білі врятувалися.
+Black's ok here and, depending on the whole board situation, this could be playable. However, White will be satisfied too, so Black has to be confident that sufficient profit can be made while attacking White on the left side. White's original pincer stone's is fairly far away, so usually the main variation would be better.	У чорних тут усе гаразд, і залежно від решти дошки так можна грати. Але й білі задоволені, тож чорні мають бути впевнені, що напад ліворуч дасть досить вигоди. Перший камінь білих, що тиснув збоку, стоїть досить далеко, тож зазвичай основний варіант кращий.
+Black's play is too slow.	Хід чорних надто повільний.
+Black's position on the outside is falling apart.	Зовнішня позиція чорних розвалюється.
+Black's sealed in and has to fight a ko. You can do better than this.	Чорних замкнено, і вони мусять боротися за ко.~
+Black's short of liberties, so it's still a ko.	Чорним бракує дихань, тож це все одно ко.
+Black's stones are captured, and he still has to play A in the lower left.	Чорні камені захоплено, і чорним ще треба піти на A ліворуч унизу.
+Black's stones are captured.	Чорні камені захоплено.
+Black's stones are caught in a ladder.	Чорні камені спіймано в драбину.
+Black's stones are caught in a ladder. There's still a way for Black to save the important group, but you don't need to make this exchange.	Чорні камені спіймано в драбину. Урятувати важливу групу ще можна, але цей розмін для цього не потрібен.
+Blocking here also works for Black. However, A will be sente for White later (which could affect things on the left side) so this isn't the best solution.	Заблокувати тут теж можна. Але потім білі отримають темп ходом A (це може вплинути на лівий бік), тож це не найкращий розв'язок.
+Blocking here is sente for White. Black can do better.	Блокуючи тут, білі отримують темп.~
+Both players made a mistake and it all came out in the wash.	Помилилися обидва, і все врівноважилося.
+Both players made a mistake, so it all came out in the wash. Back to ko.	Помилилися обидва, тож усе врівноважилося: знову ко.
+Both players made mistakes and captured a group. Black comes out better because the lower right group is bigger.	Обидва помилилися й захопили по групі. Чорним краще, бо права нижня група більша.
+Both players made mistakes, but White is crushed. The lower right group is dead.	Помилилися обидва, але білих розгромлено: права нижня група мертва.
+Both players made mistakes, but now White's dead. It should have been a ko after Black's mistake.	Помилилися обидва, але тепер білі мертві. Після помилки чорних мало бути ко.
+But now Black will switch back to attacking like this and the exchange at the bottom is still profitable for Black. If Black gets to play A in the flow of fighting, he can aim at B next.	Але тепер чорні повернуться до такого нападу, і розмін унизу все одно їм вигідний. Якщо в ході бійки чорні встигнуть піти на A, далі вони націляться на B.
+C2 is a mistake...	C2 є помилкою…
+Capture...	Захоплення…
+Capturing at A only makes a false eye, so Black dies.	Захоплення на A дає лише хибне око, тож чорні гинуть.
+Capturing at A only makes a false eye, so Black's already died.	Захоплення на A дає лише хибне око, тож чорні вже загинули.
+Capturing here isn't good for White...	Захоплювати тут для білих погано…
+Capturing like this is nearly always a mistake.	Таке захоплення майже завжди є помилкою.
+Capturing the cutting stones is good enough for Black. White still has to play another move at A, otherwise Black at B will capture without ko.	Чорним досить захопити розрізувальні камені. Білі ще мусять зіграти на A, інакше чорні на B захоплять без ко.
+Compared to the main variation, White is one step ahead of Black here.	Порівняно з основним варіантом білі тут на крок попереду.
+Compared to the main variation, this is second best.	Порівняно з основним варіантом цей другий за якістю.
+Connecting doesn't work, because...	З'єднання не працює, бо…
+Connecting isn't good for White. White should fight a ko at A instead.	З'єднуватися білим погано. Їм варто боротися за ко на A.
+Correct	+
+Correct A and B are miai for Black now.	+Тепер A і B рівноцінні для чорних: одну з цих точок вони точно займуть.
+Correct Black can develop smoothly by pressing White like this.	+Так чорні тиснуть на білих і спокійно розвиваються.
+Correct If White extends to A, Black just keeps extending to B and so on. Black's corner's already alive.	+Якщо білі потягнуться на A, чорні просто тягнуться на B і так далі. Кут чорних уже живий.
+Correct It's not easy for White to answer this move. Black can still start a ko at A after forcing here.	+Білим нелегко відповісти на цей хід. Після нього чорні ще можуть почати ко на A.
+Correct Locally Black has lots more ko threats, starting with A. After Black wins the ko, White's outside stones will be very thin.	+Тут у чорних набагато більше ко-загроз, починаючи з A. Вигравши ко, чорні лишать зовнішні камені білих дуже слабкими.
+Correct, Black could also play A at B to live with one more point.	+Чорні могли б також піти не на A, а на B і вижити з одним додатковим очком.
+Correct, Black lives without ko.	+Чорні живуть без ко.
+Correct, Black was able to kill without ko, because White made a mistake.	+Чорні змогли вбити без ко, бо білі помилилися.
+Correct, White dies because of an overplay at A.	+Білі гинуть через надто зухвалий хід на A.
+Correct, White should fight the ko in the main variation.	+Білим варто боротися за ко, як в основному варіанті.
+Correct, White should just play this way and let Black live because trying to kill loses points.	+Білим варто просто зіграти так і дозволити чорним вижити: спроба вбити втрачає очки.
+Correct, White shouldn't play A.	+Білим не варто йти на A.
+Correct, White shouldn't play this way.	+Білим не варто так грати.
+Correct, White's three stones are paralysed.	+Три білі камені скуто.
+Correct, but White just gives away two points by playing this way.	+Але так білі просто віддають два очки.
+Correct, but White should play the main variation.	+Але білим варто грати, як в основному варіанті.
+Correct, but not the best. White has one more liberty.	+Але це не найкраще: у білих на одне дихання більше.
+Correct, but note that White can still connect under by playing A next, so Black shouldn't have ataried on the first line. Black would prefer to atari at B later instead.	+Але білі ще можуть з'єднатися знизу ходом A, тож чорним не варто було ставити атарі на першій лінії. Краще потім поставити атарі на B.
+Correct, even though White tried to resist, it's still a ko.	+Хоч білі й намагалися чинити опір, це все одно ко.
+Correct, if Black ignores A, White can play at B.	+Якщо чорні не відповідатимуть на A, білі зможуть піти на B.
+Correct, it's a ko.	+Це ко.
+Correct, ko is the best result for Black.	+Ко є найкращим результатом для чорних.
+Correct, now White risks her whole group in a unfavorable ko.	+Тепер білі ризикують усією групою в невигідному ко.
+Correct.	+
+Correct. A and B are miai Black.	+A і B рівноцінні для чорних: одну з цих точок вони точно займуть.
+Correct. A and B are miai for Black next.	+Далі A і B рівноцінні для чорних: одну з цих точок вони точно займуть.
+Correct. A and B are miai for Black, so White's cutting stones are captured.	+A і B рівноцінні для чорних, тож розрізувальні камені білих захоплено.
+Correct. A and B are miai for Black.	+A і B рівноцінні для чорних: одну з цих точок вони точно займуть.
+Correct. A and B are miai for Black. If White plays C, Black plays D. White's dead.	+A і B рівноцінні для чорних. Якщо білі підуть на C, чорні відповідають на D. Білі мертві.
+Correct. A and B are miai for Black. White's is dead.	+A і B рівноцінні для чорних. Білі мертві.
+Correct. A and B are miai next.	+Далі A і B рівноцінні: займуть одну, ви берете другу.
+Correct. A and B are miai, so Black's alive.	+A і B рівноцінні: займуть одну, ви берете другу. Чорні живі.
+Correct. A and B are miai.	+A і B рівноцінні: займуть одну, ви берете другу.
+Correct. A and B are still miai for Black.	+A і B досі рівноцінні для чорних.
+Correct. A and B are still miai.	+A і B досі рівноцінні.
+Correct. After White recaptures the ko at A (ko threat first), Black can play B, White C, Black D. It's a one step ko in Black's favor.	+Коли білі відберуть ко на A (спершу зробивши ко-загрозу), чорні можуть піти на B, білі на C, чорні на D. Це одноступеневе ко на користь чорних.
+Correct. Black 7 is the vital point. Now Black can fight.	+Хід чорних 7 стоїть у ключовій точці. Тепер чорні можуть битися.
+Correct. Black A is already played on the vital point of White's shape.	+Чорний камінь A вже стоїть у ключовій точці білої форми.
+Correct. Black A will be a useful forcing move later.	+Пізніше A стане для чорних корисним ходом із темпом.
+Correct. Black can also tenuki now, but this move is quite big. Black can play at A next.	+Тепер чорні можуть зіграти й деінде, хоча цей хід досить великий. Далі чорні можуть піти на A.
+Correct. Black can break out into the center. Black shouldn't rush to exchange A for B, because that makes White stronger and removes other possible options, like Black C, or Black D.	+Чорні можуть вирватися в центр. Не варто поспішати з розміном A на B: він зміцнює білих і забирає інші можливості, як-от хід чорних на C або D.
+Correct. Black can capture White's three stones.	+Чорні можуть захопити три білі камені.
+Correct. Black can fight a ko for life.	+Чорні можуть боротися за життя через ко.
+Correct. Black can leave the atari at A as a ko threat.	+Атарі на A чорні можуть залишити як ко-загрозу.
+Correct. Black can make a ko.	+Чорні можуть створити ко.
+Correct. Black can play around A or B later.	+Пізніше чорні можуть зіграти біля A або B.
+Correct. Black can play at A and make a bulky five shape whenever he wants to (which is dead - http://senseis.xmp.net/?BulkyFive). If White plays at A, she ataris herself and Black can capture.	+Чорні будь-коли можуть піти на A і створити «п'ятірку» з квадратом, а це мертва форма. Якщо ж на A підуть білі, вони самі стануть в атарі, і чорні їх захоплять.
+Correct. Black captured the cutting stones.	+Чорні захопили розрізувальні камені.
+Correct. Black captures White's four cutting stones.	+Чорні захоплюють чотири розрізувальні камені білих.
+Correct. Black captures the cutting stones.	+Чорні захоплюють розрізувальні камені.
+Correct. Black could also tenuki now because A also lives.	+Тепер чорні могли б зіграти й деінде, бо A теж дає життя.
+Correct. Black doesn't have to start this sort of ko immediately. It might be better to leave it as a time bomb. If White defends, Black will get to play two moves in a row somewhere else.	+Чорним не обов'язково починати таке ко одразу. Може бути краще залишити його як бомбу сповільненої дії: якщо білі захищатимуться, чорні зроблять два ходи поспіль деінде.
+Correct. Black got a better result than expected because White tried too hard to resist.	+Чорні отримали більше, ніж сподівалися, бо білі надто вперто опиралися.
+Correct. Black has a ko for life.	+Чорні отримали ко, у якому йдеться про життя.
+Correct. Black has enough liberties to play here in this case.	+Тут чорним вистачає дихань, щоб піти сюди.
+Correct. Black has escaped.	+Чорні втекли.
+Correct. Black has sente.	+Темп у чорних.
+Correct. Black is alive in seki.	+Чорні живі в секі.
+Correct. Black lives in seki.	+Чорні живуть у секі.
+Correct. Black lives with a double ko.	+Чорні живуть завдяки подвійному ко.
+Correct. Black lives with two eyes.	+Чорні живуть із двома очима.
+Correct. Black lives without ko, because of White's mistake at A.	+Чорні живуть без ко через помилку білих на A.
+Correct. Black made shape successfully.	+Чорні вдало побудували форму.
+Correct. Black moves out in the lower right.	+Чорні виходять праворуч унизу.
+Correct. Black takes the center, so White doesn't play L2. This is a solid and clear way to play.	+Чорні займають центр, тож білі не підуть на L2. Це міцна й ясна гра.
+Correct. Black took control of the center because White struggled with A. Whatever White does next, there's still some life in Black B.	+Чорні захопили контроль над центром, бо білі борсалися ходом A. Хай що білі зроблять далі, чорний камінь B ще має можливості.
+Correct. Black wins the capturing race.	+Чорні виграють перегони дихань.
+Correct. Black's alive.	+Чорні живі.
+Correct. Black's group in the lower left is dead, but it doesn't matter because Black traded it for the bigger group in the lower right, which is also dead now. If White plays A, Black can just answer at B, then White has to worry about C.	+Ліва нижня група чорних мертва, але чорні обміняли її на більшу праву нижню групу, яка тепер теж мертва. Якщо білі підуть на A, чорні просто відповідають на B, і білим доведеться зважати на C.
+Correct. Black's stones are connected.	+Чорні камені з'єднано.
+Correct. Black's tesuji at H5 means this ladder doesn't work anymore.	+Завдяки влучному ходу чорних на H5 ця драбина більше не працює.
+Correct. Black's unconditionally alive because White made a mistake with A.	+Чорні безумовно живі, бо білі помилилися на A.
+Correct. Even if White captures at A, she can only make one eye by doing so.	+Навіть якщо білі захоплять на A, це дасть їм лише одне око.
+Correct. Even if White connects at A next, she'll lose the capturing race because it's 'one eye vs no eye'.	+Навіть якщо білі з'єднаються на A, вони програють перегони дихань: око проти відсутності ока.
+Correct. Even if White connects at A, her stones are already dead because B and C are miai.	+Навіть якщо білі з'єднаються на A, їхні камені вже мертві, бо B і C рівноцінні.
+Correct. Even if White connects at A, her stones are already dead because Black can play at B at anytime.	+Навіть якщо білі з'єднаються на A, їхні камені вже мертві, бо чорні будь-коли можуть піти на B.
+Correct. Even if White plays at A next, Black's still alive in seki: http://senseis.xmp.net/?seki	+Навіть якщо білі підуть на A, чорні однаково живі в секі.
+Correct. Even if White plays at A now, the groups at A and B are in a temporary seki, but because White's outside stones will eventually be captured, White's dead.	+Навіть якщо білі підуть на A, групи A і B стоять у тимчасовому секі, але зовнішні камені білих зрештою захоплять, тож білі мертві.
+Correct. Even if White plays at A, Black is already alive in seki.	+Навіть якщо білі підуть на A, чорні вже живі в секі.
+Correct. Even if White plays at A, Black still lives in seki.	+Навіть якщо білі підуть на A, чорні однаково живуть у секі.
+Correct. Exchanging A for B could be better for Black in this case, because now Black has two ko threats in the bottom left (starting with C).	+Розмін A на B тут може бути кращим для чорних: тепер у них дві ко-загрози ліворуч унизу, починаючи з C.
+Correct. However, the atari at A isn't necessary.	+Але атарі на A не обов'язкове.
+Correct. If Black doesn't have enough ko threats, Black can just play here too.	+Якщо чорним бракує ко-загроз, вони можуть просто піти й сюди.
+Correct. If Black had exchanged A for B earlier, it would be slightly better now, but that's a minor detail.	+Якби чорні раніше розміняли A на B, було б трохи краще, але це дрібниця.
+Correct. If Black throws in at R1 earlier in this sequence White loses two more points because she has to connect around a eventually. Now White doesn't have to connect.	+Якщо чорні раніше пожертвують камінь на R1, білі втратять ще два очки, бо зрештою муситимуть з'єднатися. Тепер білим цього робити не треба.
+Correct. If White plays A next, Black B through F is good for Black. White's cutting stones are very short on liberties so Black can fight.	+Якщо білі підуть на A, послідовність від чорних на B до F добра для чорних. Розрізувальним каменям білих дуже бракує дихань, тож чорні можуть битися.
+Correct. If White plays A, Black can just play B (or atari at C in some situations). White can't make two eyes.	+Якщо білі підуть на A, чорні просто відповідають на B (а інколи атарі на C). Двох очей у білих не буде.
+Correct. If White plays at A Black can capture at B. If White plays at B, Black connects at A, so Black's alive with two eyes.	+Якщо білі підуть на A, чорні захоплять на B. Якщо білі підуть на B, чорні з'єднаються на A. Чорні живі з двома очима.
+Correct. If White struggles like an octopus in a kettle, Black's loose enclosure will be solidified naturally. You should note the relationship between Black's stones (A, 3 and 5).	+Якщо білі борсатимуться, як восьминіг у горщику, нещільне оточення чорних само собою зміцніє. Зверніть увагу, як взаємодіють чорні камені A, 3 і 5.
+Correct. If the ladder favors White, Black can play the tesuji at A instead of playing atari at T4.	+Якщо драбина вигідна білим, чорні можуть зробити влучний хід на A замість атарі на T4.
+Correct. It looks like White has a lot of eyespace, but White will eventually be forced to connect at A and B, so it's only a three point eye. White's dead.	+Здається, що в білих багато місця для очей, але їм доведеться з'єднатися на A і B, тож лишиться одне око з трьох точок. Білі мертві.
+Correct. It may look like Black's group only has false eyes. But Black's stones are all connected, so there's no way for White to atari Black to make him close the apparently 'false' eyes. In fact, since an eye is really just a liberty inside a group of stones that are all connected around the outside, Black actually has plenty of eyes, and lives with at least 9 points in this special case.	+Може здатися, що в чорної групи самі хибні очі. Але всі чорні камені з'єднано, тож білі не можуть поставити атарі, яке змусило б чорних заповнити ці «хибні» очі. Око, власне, є диханням усередині групи, з'єднаної довкола, тому очей у чорних удосталь, і в цьому особливому випадку вони живуть щонайменше з 9 очками.
+Correct. It's a bent four in the corner (http://senseis.xmp.net/?BentFourInTheCorner).	+Це «зігнута четвірка» в куті: така група мертва.
+Correct. It's a bent four in the corner: http://senseis.xmp.net/?BentFourInTheCorner	+Це «зігнута четвірка» в куті: така група мертва.
+Correct. It's a good time to exchange A for B before making two eyes here, but that's a small detail.	+Перед тим як робити два ока, саме час розміняти A на B, але це дрібниця.
+Correct. It's a kind of joseki.	+Це різновид джосекі, усталеної послідовності.
+Correct. It's a ko and this is the best solution for Black because he takes the ko first.	+Це ко і найкращий розв'язок для чорних, бо вони першими беруть ко.
+Correct. It's a ko for life.	+Це ко, у якому йдеться про життя.
+Correct. It's a ko, but Black should exchange of A for B as a ko threat.	+Це ко, але чорним варто розміняти A на B як ко-загрозу.
+Correct. It's a ko.	+Це ко.
+Correct. It's a ko. If White connects at A, Black can continue with the atari at B.	+Це ко. Якщо білі з'єднаються на A, чорні можуть продовжити атарі на B.
+Correct. It's a ladder.	+Це драбина.
+Correct. It's a net.	+Це сітка: білим нікуди тікати.
+Correct. It's a one eye vs no eye capturing race. The White stones in the corner are dead.	+Це перегони дихань «око проти відсутності ока». Білі камені в куті мертві.
+Correct. It's a one step ko.	+Це одноступеневе ко.
+Correct. It's a seki.	+Це секі.
+Correct. It's a temporary seki between the groups A and B, but Black will capture White's surrounding stones and the seki will collapse.	+Між групами A і B тимчасове секі, але чорні захоплять зовнішні камені білих, і секі розпадеться.
+Correct. It's a ten thousand year ko: http://senseis.xmp.net/?MannenKo This is the best result for both players.	+Це ко на десять тисяч років і найкращий результат для обох.
+Correct. It's better for Black.	+Так чорним краще.
+Correct. It's double ko, and Black's alive.	+Це подвійне ко, і чорні живі.
+Correct. It's not best though.	+Але це не найкраще.
+Correct. Ko is the best result for Black.	+Ко є найкращим результатом для чорних.
+Correct. Ko is the best solution.	+Ко є найкращим розв'язком.
+Correct. Next A and B are miai for Black.	+Далі A і B рівноцінні для чорних: одну з цих точок вони точно займуть.
+Correct. Now A and B (killing the corner) are miai for Black.	+Тепер A і B (що вбиває кут) рівноцінні для чорних.
+Correct. Now Black can escape into the center.	+Тепер чорні можуть утекти в центр.
+Correct. Now Black's alive in seki. If White tries to play A or B, Black can capture and make two eyes.	+Тепер чорні живі в секі. Якщо білі підуть на A або B, чорні захоплять і зроблять два ока.
+Correct. Now White doesn't have enough liberties to atari at A.	+Тепер білим бракує дихань, щоб поставити атарі на A.
+Correct. Now White has to fight a ko for life at A. White can't get enough liberties to avoid the ko. If White B, Black C (and White can't play at E), White 1, Black D (and White still can't play at E. In both cases it's still a ko. If White C, Black captures some stones with F and it's still ko.	+Тепер білим доведеться боротися за життя через ко на A: досить дихань, щоб уникнути ко, вони не отримають. Якщо білі на B, то чорні на C (і білі не можуть піти на E), білі на 1, чорні на D (і білі знову не можуть піти на E). В обох випадках це ко. Якщо білі на C, чорні захоплюють кілька каменів ходом F, і це знову ко.
+Correct. Now both groups are alive in seki.	+Тепер обидві групи живі в секі.
+Correct. Now, even if White captures the four stones, it won't be possible to make two eyes.	+Тепер, навіть захопивши чотири камені, білі не зможуть зробити два ока.
+Correct. The result is favorable for Black.	+Результат вигідний чорним.
+Correct. The result is good for Black.	+Результат добрий для чорних.
+Correct. There's no ladder this way either.	+Тут теж немає драбини.
+Correct. There's still a potential ko in the corner, but it's usually fairly light for Black.	+У куті ще можливе ко, але зазвичай воно для чорних не страшне.
+Correct. This is a one step ko where Black takes first. It's much better for Black than the main variation because White A was a mistake.	+Це одноступеневе ко, де чорні беруть першими. Для чорних це набагато краще за основний варіант, бо білі помилилися на A.
+Correct. This is also possible.	+Так теж можна.
+Correct. This is even better for Black than the main variation, because it's harder for White to make eyes now.	+Для чорних це навіть краще за основний варіант: тепер білим важче зробити очі.
+Correct. This is even worse for White, because there's still a capturing race at the bottom (whoever plays A will win), and White's bottom right group has been damaged. If White plays B now, Black can just play C. A and D will be miai for Black next.	+Для білих це ще гірше: унизу досі тривають перегони дихань (виграє той, хто піде на A), а права нижня група білих постраждала. Якщо білі підуть на B, чорні просто відповідають на C, і далі A та D рівноцінні для чорних.
+Correct. This is the best shape, because it gives Black the best potential for making eyes later. A and B are miai for Black now. If White tries to play A-C, Black D captures White's stones.	+Це найкраща форма: вона дає чорним найбільше можливостей для очей. A і B тепер рівноцінні для чорних. Якщо білі спробують A, B і C, чорні на D захоплять білі камені.
+Correct. This ko is the best result for both.	+Це ко є найкращим результатом для обох.
+Correct. This move (A) is sente because Black can play B next.	+Хід A дає темп, бо далі чорні можуть піти на B.
+Correct. This result is very good for Black because White made a mistake.	+Для чорних це дуже добрий результат, бо білі помилилися.
+Correct. White A was too greedy.	+Хід білих на A був надто жадібним.
+Correct. White A will be captured.	+Білий камінь A буде захоплено.
+Correct. White can capture two stones at A next, but the corner was already alive, so those two stones weren't very important. After A, Black should play B and keep C as a ko threat. If White plays C, Black D is fine.	+Далі білі можуть захопити два камені на A, але кут уже був живий, тож ці камені не дуже важливі. Після A чорним варто піти на B і зберегти C як ко-загрозу. Якщо білі підуть на C, чорні спокійно відповідають на D.
+Correct. White can still attack like this (starting with A), but Black's forced White to sacrifice two stones, so Black's right side group has become a lot stronger. It nearly has two eyes already.	+Білі ще можуть нападати, починаючи з A, але чорні змусили їх пожертвувати два камені, тож права група чорних стала значно сильнішою: у неї вже майже два ока.
+Correct. White can still fight, but Black is developing nicely.	+Білі ще можуть битися, але чорні добре розвиваються.
+Correct. White can't cut at A because she'll atari herself.	+Білі не можуть розрізати на A, бо самі потраплять в атарі.
+Correct. White can't escape.	+Білі не можуть утекти.
+Correct. White can't extend from atari because Black would still capture. Black's tesuji (move 3 - T5) reduced White's liberties.	+Білі не можуть утекти з атарі, бо чорні однаково захоплять. Влучний хід 3 на T5 забрав у білих дихання.
+Correct. White can't live, even though she captured seven Black stones.	+Білі не виживуть, хоч і захопили сім чорних каменів.
+Correct. White can't save the cutting stones.	+Білі не можуть урятувати розрізувальні камені.
+Correct. White can't stop Black from capturing the marked stones.	+Білі не завадять чорним захопити позначені камені.
+Correct. White died completely because of 5 (P2).	+Білі повністю загинули через хід 5 на P2.
+Correct. White doesn't have any ko threats.	+У білих немає ко-загроз.
+Correct. White doesn't have enough liberties to atari at A or B, so Black will win the capturing race.	+Білим бракує дихань, щоб поставити атарі на A або B, тож чорні виграють перегони дихань.
+Correct. White has one eye and one false eye.	+У білих одне око справжнє й одне хибне.
+Correct. White is dead.	+Білі мертві.
+Correct. White lost a liberty when she played A. She should play the ko instead.	+Білі втратили дихання, пішовши на A. Їм варто було грати ко.
+Correct. White needs one more move at M3.	+Білим потрібен ще один хід на M3.
+Correct. White needs to answer at S7.	+Білим треба відповісти на S7.
+Correct. White only has two liberties and all of Black's groups have more than that. No matter what White does next, Black can atari.	+У білих лише два дихання, а в кожної чорної групи більше. Хай що білі зроблять, чорні поставлять атарі.
+Correct. White should defend at A next, but Black can still attach at B later.	+Далі білим варто захиститися на A, але пізніше чорні ще можуть прилипнути на B.
+Correct. White should defend at A next.	+Далі білим варто захиститися на A.
+Correct. White should defend with A next, so Black can take sente.	+Далі білим варто захиститися на A, тож темп буде в чорних.
+Correct. White should fight the ko instead.	+Білим натомість варто боротися за ко.
+Correct. White should have accepted the ko instead.	+Білим варто було погодитися на ко.
+Correct. White still has to live with A, so Black will get to play B as well, which further damages White's outside stones.	+Білим ще треба вижити ходом A, тож чорні зіграють і на B, що ще більше послабить зовнішні камені білих.
+Correct. White still has to play A.	+Білим ще треба піти на A.
+Correct. White still has to play one more move here, so Black keeps sente or cuts with A next. White should have just played at B instead of the stone above it.	+Білим тут ще потрібен один хід, тож чорні зберігають темп або далі розрізають на A. Білим варто було одразу піти на B, а не точкою вище.
+Correct. White will continue with A or B, but this result is satisfactory for Black.	+Білі продовжать на A або B, але чорних результат влаштовує.
+Correct. White will continue with A or B, but this result is satisfactory for Black. Later Black can push through with C.	+Білі продовжать на A або B, але чорних результат влаштовує. Пізніше чорні можуть прорватися ходом C.
+Correct. White's caught in a ladder.	+Білих спіймано в драбину.
+Correct. White's dead now.	+Тепер білі мертві.
+Correct. White's dead.	+Білі мертві.
+Correct. White's dead. Sometimes in actual games, White can play like this instead of fighting the ko. For example if there's a capturing race involving Black's surrounding stones, White might consider this variation. Locally White is dead, but her shape has a lot of liberties.	+Білі мертві. У справжніх партіях білі інколи грають так замість ко: наприклад, якщо поруч тривають перегони дихань із чорними каменями. На місці білі мертві, але їхня форма має багато дихань.
+Correct. White's eye shape is incomplete and White still owes Black a move at A. Later, if Black plays A, he can try to capture White, but Black needs to either be alive first, or have 10 liberties to win a capturing race. White's liberty count after A, H1, H2 is: 8 liberties for the 5 space big eye, -1 for the stone at H2, +2 external liberties = 9 liberties and sente. Note that Black can exchange E1 for F1 in sente, because it threatens to collapse White's big eye into a four shape. So you should assume E1 and F1 have already been played when counting liberties in this case.	+Форма очей у білих неповна, і вони ще винні чорним хід на A. Якщо пізніше чорні підуть на A, вони можуть спробувати захопити білих, але мусять або вже бути живими, або мати 10 дихань для перегонів. Дихання білих після A, H1, H2: 8 за велике око з 5 точок, мінус 1 за камінь на H2, плюс 2 зовнішні, разом 9, і темп у білих. Чорні можуть із темпом розміняти E1 на F1, бо це загрожує зменшити велике око до чотирьох точок, тож у підрахунку вважайте цей розмін зробленим.
+Correct. White's marked stones are captured.	+Позначені білі камені захоплено.
+Correct. White's stones are captured.	+Білі камені захоплено.
+Correct. White's stones are split in two and Black A and B are miai next.	+Білі камені розділено надвоє, і далі A та B рівноцінні для чорних.
+Correct. White's three stones in the center are isolated.	+Три білі камені в центрі відрізано.
+Depending on the global position White might trade now, so it could be better to descend earlier.	Залежно від решти дошки білі можуть піти на обмін, тож краще було спуститися раніше.
+E1 also kills White.	E1 теж убиває білих.
+Even if Black captures at A next, Black only has one eye, so he's dead.	Навіть якщо чорні захоплять на A, у них лише одне око, тож вони мертві.
+Even if Black captures like this,	Навіть якщо чорні так захоплять…
+Even if Black connects at A in gote, it's a double ko, and White's alive.	Навіть якщо чорні з'єднаються на A, втративши темп, це подвійне ко, і білі живі.
+Even if Black connects at A next, White's already alive in seki.	Навіть якщо чорні з'єднаються на A, білі вже живі в секі.
+Even if Black plays A next, White lives in seki.	Навіть якщо чорні підуть на A, білі живуть у секі.
+Even if Black plays A, White can take sente now, Black's four stones are already captured.	Навіть якщо чорні підуть на A, білі можуть забрати темп: чотири чорні камені вже захоплено.
+Even if Black plays A-C now, the shape is still dead.	Навіть якщо чорні підуть на A, B і C, форма однаково мертва.
+Even if Black plays another move, he can't capture White.	Навіть зробивши ще один хід, чорні не захоплять білих.
+Even if Black plays at A next, White's already alive in seki.	Навіть якщо чорні підуть на A, білі вже живі в секі.
+Even if Black plays at A now, White can start filling liberties at B at any time and Black will have to play at C and D, so Black only has a three space eye and White can capture this group.	Навіть якщо чорні підуть на A, білі будь-коли можуть почати заповнювати дихання з B, і чорним доведеться йти на C і D. У чорних лишиться одне око з трьох точок, і білі захоплять групу.
+Even if Black plays at A now, it will almost never be sente, because B and C are miai. See: http://senseis.xmp.net/?BentFourInTheCorner	Навіть якщо чорні підуть на A, це майже ніколи не дасть темпу, бо B і C рівноцінні: виходить мертва «зігнута четвірка» в куті.
+Even if Black plays at A or B next, White can ignore it and Black's still dead.	Навіть якщо чорні підуть на A або B, білі можуть не відповідати: чорні однаково мертві.
+Even if Black plays at A, White lives in seki.	Навіть якщо чорні підуть на A, білі живуть у секі.
+Even if Black plays at A, it's already a seki. White could also tenuki, instead of playing here.	Навіть якщо чорні підуть на A, це вже секі. Білі могли б і не йти сюди, а зіграти деінде.
+Even if Black plays at A, it's only a seki. White's alive.	Навіть якщо чорні підуть на A, це лише секі. Білі живі.
+Even if Black plays here...	Навіть якщо чорні підуть сюди…
+Even if White exchanges this move,	Навіть якщо білі зроблять цей розмін…
+Even if White just proceeds like this...	Навіть якщо білі просто продовжать так…
+Even if White passes...	Навіть якщо білі спасують…
+Eventually Black will have to capture White's three stones, and Black will die.	Зрештою чорним доведеться захопити три білі камені, і вони загинуть.
+Eventually Black will have to connect at A (because the stone at B will let Black atari Black with C later), and then he'll only have a three space eye on the inside. Black's dead.	Зрештою чорним доведеться з'єднатися на A (бо завдяки каменю B білі потім поставлять атарі на C), і всередині лишиться одне око з трьох точок. Чорні мертві.
+Exchanging A for B was good for White.	Розмін A на B був вигідний білим.
+For example...	Наприклад…
+Good move, this makes White's eyespace as small as possible.	Добрий хід: він лишає білим якнайменше місця для очей.
+Good timing	Вчасно.
+Good. Black 1 is a kind of tesuji for developing Black's cutting stone efficiently.	Добре. Хід чорних 1 є влучним прийомом, що дає розрізувальному каменю розвинутися.
+How can you stop this happening?	Як цьому запобігти?
+If Black answers at A, White can play elsewhere and still win the capturing race in the corner. White doesn't need to save the stone at B because it's not that important.	Якщо чорні відповідять на A, білі можуть зіграти деінде й усе одно виграти перегони дихань у куті. Рятувати камінь B їм не треба: він не такий важливий.
+If Black plays at A next, it's a seki, but Black can do better.	Якщо далі чорні підуть на A, буде секі.~
+If Black plays at A or B next, it's a seki, but Black can do better.	Якщо далі чорні підуть на A або B, буде секі.~
+If Black plays here	Якщо чорні підуть сюди…
+If Black plays here...	Якщо чорні підуть сюди…
+If Black tries to escape...	Якщо чорні спробують утекти…
+If Black wants a ko, he'll get one, but Black can avoid ko completely.	Якщо чорні хочуть ко, вони його отримають, але ко можна зовсім уникнути.
+If White captures at A...	Якщо білі захоплять на A…
+If White connects,	Якщо білі з'єднаються…
+If White doesn't fight the ko,	Якщо білі не боротимуться за ко…
+If White doesn't want to fight a ko...	Якщо білі не хочуть боротися за ко…
+If White insists on playing like this...	Якщо білі наполягають на такій грі…
+If White play here, which is quite a bad move,	Якщо білі підуть сюди, а це досить поганий хід…
+If White plays atari like this, it just helps Black gain momentum. If White keeps pushing with A, Black can just keep extending with B and so on. C and D are still miai for Black.	Якщо білі поставлять таке атарі, це лише додасть чорним розгону. Якщо білі й далі штовхатимуть на A, чорні тягнутимуться на B і так далі. C і D досі рівноцінні для чорних.
+If White plays here,	Якщо білі підуть сюди…
+If White plays here, Black can live.	Якщо білі підуть сюди, чорні можуть вижити.
+If White plays here, which is a mistake...	Якщо білі підуть сюди, а це помилка…
+If White plays here...	Якщо білі підуть сюди…
+If White plays like this...	Якщо білі зіграють так…
+If White plays something like this,	Якщо білі зіграють щось таке…
+If White resists like this...	Якщо білі опиратимуться так…
+If White still tries to kill...	Якщо білі все ще намагаються вбити…
+If White takes the stone,	Якщо білі візьмуть камінь…
+If White tenukis...	Якщо білі зіграють деінде…
+If White tries to avoid a ko...	Якщо білі спробують уникнути ко…
+If White tries to avoid the ko...	Якщо білі спробують уникнути ко…
+If White's going to play here, this move is better, but it's better to leave this as a ko threat.	Якщо вже білі грають тут, то цей хід кращий, але вигідніше лишити його як ко-загрозу.
+If White's group at B is strong enough, White can answer A like this. Black has a better way to live locally.	Якщо біла група на B досить сильна, білі можуть так відповісти на A. У чорних є кращий спосіб вижити на місці.
+If White's happy to give up the center stones, White can also think about this move. It's not really better, but Black has to be careful.	Якщо білі готові віддати камені в центрі, вони можуть подумати й про цей хід. Він не кращий, але чорним треба пильнувати.
+If a fight starts here, White will be able to take control of the game.	Якщо тут почнеться бійка, білі захоплять контроль над грою.
+If taking sente or preventing White from controlling the center is very important, Black can give up territory and play this way. In general though, Black prefers to play as in the main variation.	Якщо дуже важливо зберегти темп або не пустити білих до центру, чорні можуть віддати територію й зіграти так. Але зазвичай чорним краще грати, як в основному варіанті.
+If the game continues like this, Black doesn't have much room to make eyes, so the whole group may be in trouble later.	Якщо гра піде так, у чорних буде мало місця для очей, і згодом уся група може опинитися в біді.
+If the ladder favors White, she could also cut at A now.	Якщо драбина вигідна білим, тепер вони можуть також розрізати на A.
+If there's nothing for Black to connect to, White can also just keep extending.	Якщо чорним немає з чим з'єднатися, білі також можуть просто тягнутися далі.
+In a real game White would just play here because there's no way to kill Black now and trying to do so will just lose points.	У справжній партії білі просто пішли б сюди: убити чорних уже не можна, а спроби лише втрачають очки.
+In a real game, White would probably want to play like this to strengthen her own group in sente. The main line, while probably White's strongest attempt at resistance, would be reckless in actual play.	У справжній партії білі, мабуть, зіграли б так, щоб із темпом зміцнити свою групу. Основний варіант є найсильнішим опором білих, але на практиці він був би необачним.
+In actual play, White might decide to resist like this, but	У справжній грі білі могли б опиратися так, але…
+In descending here, Black succumbs to wishful thinking.	Спускаючись сюди, чорні видають бажане за дійсне.
+In most cases White will have some ko threats and can play here.	Найчастіше білі матимуть кілька ко-загроз і зможуть піти сюди.
+It' a ko, but Black can do better.	Це ко.~
+It's a bent four in the corner. Black can do better.	Це «зігнута четвірка» в куті.~
+It's a bent four in the corner. http://senseis.xmp.net/?BentFourInTheCorner	Це «зігнута четвірка» в куті: така група мертва.
+It's a bent four in the corner: http://senseis.xmp.net/?BentFourInTheCorner	Це «зігнута четвірка» в куті: така група мертва.
+It's a direct ko, but Black can do a bit better.	Це пряме ко, але чорні можуть трохи краще.
+It's a direct ko, but Black can do better.	Це пряме ко.~
+It's a double ko, and Black's captured.	Це подвійне ко, і чорних захоплено.
+It's a double ko, so White's alive.	Це подвійне ко, тож білі живі.
+It's a double ko.	Це подвійне ко.
+It's a double ko. White's alive.	Це подвійне ко. Білі живі.
+It's a ko fight, but Black can do better.	Це боротьба за ко.~
+It's a ko for life, but Black has a better move.	Це ко, у якому йдеться про життя, але в чорних є кращий хід.
+It's a ko, A and B are miai for White. Black can do better.	Це ко, A і B рівноцінні для білих.~
+It's a ko, Black can do better.	Це ко.~
+It's a ko, and Black can do better.	Це ко.~
+It's a ko, because A and B are miai for White. Black can do better than this.	Це ко, бо A і B рівноцінні для білих.~
+It's a ko, because Black can only make one eye at the bottom now. Black can do better.	Це ко, бо внизу чорні тепер можуть зробити лише одне око.~
+It's a ko, but Black can do better	Це ко.~
+It's a ko, but Black can do better.	Це ко.~
+It's a ko, but White can do better.	Це ко, але білі можуть краще.
+It's a ko, but blcak can do better.	Це ко.~
+It's a ko, but if Black loses this ko the lower right corner will also be destroyed when White captures at A, so this ko is very heavy for Black. Can Black do better?	Це ко, але якщо чорні його програють, правий нижній кут теж буде зруйновано, коли білі захоплять на A. Тож це ко дуже важке для чорних. Чи можуть чорні краще?
+It's a ko, but it's not the best for Black.	Це ко, але для чорних це не найкраще.
+It's a ko, but it's unnecessary for Black to fight a ko here.	Це ко, але боротися тут за ко чорним не потрібно.
+It's a ko.	Це ко.
+It's a ko. A and B are miai for White, but Black can do better.	Це ко. A і B рівноцінні для білих.~
+It's a ko. Can you do better?	Це ко. Чи можете краще?
+It's a ko. White could have captured Black after S3 instead of making a ko.	Це ко. Після S3 білі могли захопити чорних замість ко.
+It's a ladder and Black's star point stone doesn't help here.	Це драбина, і чорний камінь на зірковій точці тут не допомагає.
+It's a ladder.	Це драбина.
+It's a mistake for White.	Для білих це помилка.
+It's a mistake to play here.	Іти сюди є помилкою.
+It's a one step ko, but Black can do better.	Це одноступеневе ко.~
+It's a seki, and White's alive.	Це секі, і білі живі.
+It's a seki, and White's alive. White doesn't need to play at A until later in the game.	Це секі, і білі живі. Іти на A білим не треба, доки не настане пізня стадія гри.
+It's a seki, but Black can do better.	Це секі.~
+It's a seki, so White's alive.	Це секі, тож білі живі.
+It's a seki.	Це секі.
+It's a seki. A and B are miai for White.	Це секі. A і B рівноцінні для білих.
+It's a snapback.	Це зворотне захоплення: білі беруть камінь і одразу втрачають свої.
+It's a ten thousand year ko, so Black can do better. http://senseis.xmp.net/?TenThousandYearKo	Це ко на десять тисяч років.~
+It's a ten thousand year ko: http://senseis.xmp.net/?MannenKo Black can do better.	Це ко на десять тисяч років.~
+It's a two stage ko for Black. He needs to play two more moves (e.g. A and B) to win this ko, so Black can do better.	Для чорних це двоступеневе ко: щоб його виграти, потрібно ще два ходи (наприклад, A і B).~
+It's already a dead shape.	Це вже мертва форма.
+It's also possible to play like this.	Так теж можна грати.
+It's also possible to play this last move at A. Black still dies and it may well be better in many positions.	Останній хід можна зробити й на A. Чорні однаково гинуть, і в багатьох позиціях так може бути краще.
+It's also possible, but Black can do better.	Так теж можна.~
+It's also possible, but not the best. When White pushes at A, Black can't block at B, because of cut at C.	Так теж можна, але це не найкраще. Коли білі штовхнуть на A, чорні не зможуть заблокувати на B через розріз на C.
+It's an overplay for White to try to cut like this.	Розрізати так для білих надто зухвало.
+It's bad for Black.	Для чорних це погано.
+It's bent four in the corner. http://senseis.xmp.net/?BentFourInTheCorner	Це «зігнута четвірка» в куті: така група мертва.
+It's easy to make a ko, but can you find a way to avoid ko?	Створити ко легко, але чи знайдете спосіб його уникнути?
+It's good for White.	Для білих це добре.
+It's hard for Black to fight powerfully after this.	Після цього чорним важко сильно битися.
+It's no good for Black.	Чорним це не годиться.
+It's one eye vs no eye, so Black will win the capturing race, because White made a mistake.	Це «око проти відсутності ока»: чорні виграють перегони дихань, бо білі помилилися.
+It's one eye vs no eye. Black wins because White made a mistake.	Це «око проти відсутності ока». Чорні виграють, бо білі помилилися.
+It's one eye vs no eye. Black's play wasn't ideal, but Black wins because White made a mistake.	Це «око проти відсутності ока». Чорні зіграли не ідеально, але виграють, бо білі помилилися.
+It's possible, but Black can do better.	Так можна.~
+It's possible, but it's better for White.	Так можна, але це краще для білих.
+It's possible, but the shape isn't good.	Так можна, але форма недобра.
+It's seki, so White's alive.	Це секі, тож білі живі.
+It's still a ko, but Black can do better.	Це все одно ко.~
+It's still a ko, but this is second best.	Це все одно ко, але варіант лише другий за якістю.
+It's still a ko. Black should try to live without ko.	Це все одно ко. Чорним варто спробувати вижити без ко.
+It's too late to play A now.	Тепер іти на A запізно.
+Its a ko, but Black can do better.	Це ко.~
+Just living in the corner isn't good enough.	Просто вижити в куті замало.
+Ko is the best solution, but there's a slightly better move order that doesn't leave a cutting point at A.	Ко є найкращим розв'язком, але є трохи кращий порядок ходів, що не лишає місця для розрізу на A.
+Ko, but Black can do better.	Ко.~
+Later on White can play here and Black doesn't have much eyespace, so the group will be weak.	Пізніше білі можуть піти сюди, і в чорних буде мало місця для очей, тож група буде слабкою.
+Later on there's still a vital point here...	Пізніше тут ще лишається ключова точка…
+Living like this loses one point, but also removes one ko threat, so there are pros and cons for White.	Таке життя коштує одне очко, зате забирає одну ко-загрозу, тож для білих тут є і плюси, і мінуси.
+Making this exchange helps White. In addition, Black still has weaknesses at A and B, so Black hasn't developed a good shape and still has to play another move here. In some situations White might choose to play at A or B immediately after Black kicks with the diagonal attachment.	Цей розмін допомагає білим. До того ж у чорних лишаються слабкі місця на A і B: доброї форми немає, і тут потрібен ще один хід. Інколи білі можуть піти на A або B одразу після діагонального поштовху чорних.
+Next White can cut at A or B, so the position becomes very difficult for Black.	Далі білі можуть розрізати на A або B, і позиція чорних стає дуже важкою.
+Next if Black cuts at A, White can atari at B and capture two stones. If Black plays C instead, White can keep fighting at D, or just connect at A. Black had a way to capture the cutting stones instead.	Якщо далі чорні розріжуть на A, білі поставлять атарі на B і захоплять два камені. Якщо чорні підуть на C, білі можуть битися далі на D або просто з'єднатися на A. А в чорних був спосіб захопити розрізувальні камені.
+Not bad, but White managed to live. Can you do better?	Непогано, але білі зуміли вижити. Чи можете краще?
+Not bad. Can you find a way to win the capturing race though?	Непогано. Але чи знайдете спосіб виграти перегони дихань?
+Not bad. Can you find a way to win the capturing race though? Sometimes Black's move at C1 (A) is tesuji - for example, if everything was moved one point to the left. In this case though, the atari at B is slightly better, because it lets Black remove the two stones from the board in sente later. There are still cutting points around C and D, so Black would prefer not to leave any forcing moves here. This detail is quite minor, and sometimes decisive.	Непогано. Але чи знайдете спосіб виграти перегони дихань? Інколи хід чорних на C1 є влучним, наприклад, якби все стояло на одну точку лівіше. Але тут атарі на B трохи краще: потім чорні зможуть із темпом зняти два камені з дошки. Біля C і D ще є місця для розрізу, тож чорним краще не лишати тут примусових ходів. Дрібниця, але інколи вирішальна.
+Not that bad, but Black can do better.	Не так і погано.~
+Not too bad, but Black can do capture some stones.	Непогано, але чорні можуть захопити кілька каменів.
+Now A and B are miai for White.	Тепер A і B рівноцінні для білих: одну з цих точок вони точно займуть.
+Now B and C are miai. White dies because A was a bad move.	Тепер B і C рівноцінні. Білі гинуть, бо A був поганим ходом.
+Now Black can extend here, and	Тепер чорні можуть потягнутися сюди, і…
+Now Black can fight a direct ko at A, but Black could do better. If Black ataris at B, White will capture Black's stones with C, so Black has to fight the ko.	Тепер чорні можуть боротися за пряме ко на A, але могли б краще. Якщо чорні поставлять атарі на B, білі захоплять чорні камені ходом C, тож чорним доведеться боротися за ко.
+Now Black can fight a direct ko at A, but Black could do better. If Black ataris at B, White will capture Black's stones with C, so White has to fight the ko.	Тепер чорні можуть боротися за пряме ко на A, але могли б краще. Якщо чорні поставлять атарі на B, білі захоплять чорні камені ходом C, тож без боротьби за ко не обійтися.
+Now Black can live like this, which creates more aji around A.	Тепер чорні можуть вижити так, і це створює більше можливостей біля A.
+Now Black can only choose to make a ten thousand year ko, or a seki (with A).	Тепер чорні можуть лише створити ко на десять тисяч років або секі ходом A.
+Now Black can play these moves in sente, and	Тепер чорні можуть зробити ці ходи з темпом, і…
+Now Black has a ko for life in the corner, but Black was able to live without ko earlier.	Тепер у чорних у куті ко за життя, але раніше можна було вижити без ко.
+Now Black has a ko. Can you find a way to live without ko?	Тепер у чорних ко. Чи знайдете спосіб вижити без ко?
+Now Black has to fight a ko at A.	Тепер чорним доведеться боротися за ко на A.
+Now Black has to fight a ko here. If Black just conntects at A, White will atari at B and it's still a ko.	Тепер чорним доведеться боротися тут за ко. Якщо чорні просто з'єднаються на A, білі поставлять атарі на B, і це все одно ко.
+Now Black has to fight a ko, but Black can avoid this ko if Black pays attention to move order and liberties.	Тепер чорним доведеться боротися за ко, але його можна уникнути, якщо стежити за порядком ходів і диханнями.
+Now Black has to fight a ko, but Black can do better.	Тепер чорним доведеться боротися за ко.~
+Now Black's group will have to make eyes in the center.	Тепер чорній групі доведеться робити очі в центрі.
+Now Black's in trouble.	Тепер чорні в біді.
+Now Black's involved in a difficult fight, but there was a better way to play.	Тепер чорні вплуталися у важку бійку, а можна було зіграти краще.
+Now White can cut at A or B. There are lots of variations, but either way Black's shape is too thin. Black has a better way to play...	Тепер білі можуть розрізати на A або B. Варіантів багато, але форма чорних у будь-якому разі надто слабка. У чорних є кращий хід…
+Now White can fight a ko, but Black could have avoided that.	Тепер білі можуть боротися за ко, хоча чорні могли його уникнути.
+Now White can throw in here too. Unless Black has some stones that can help in the top left (unlikely), Black's cutting stones will be captured now.	Тепер білі можуть пожертвувати камінь і тут. Якщо в чорних немає допомоги ліворуч угорі (а це малоймовірно), їхні розрізувальні камені буде захоплено.
+Now White can't play here, right?	Тепер білі не можуть піти сюди, правда ж?
+Now it's a difficult ko, because White made a mistake at A.	Тепер це важке ко, бо білі помилилися на A.
+Now it's a ko, but Black can do better.	Тепер це ко.~
+Now the best Black can do is to fight a ko at A.	Тепер найкраще для чорних боротися за ко на A.
+Now this move is sente, and Black has to be careful. Black should have reduced White's eyespace on this side first.	Тепер цей хід дає темп, і чорним треба пильнувати. Спершу їм варто було зменшити місце для очей білих із цього боку.
+Oops! White can live now.	Ой! Тепер білі можуть вижити.
+Playing A and letting White atari at B is a big mistake.	Піти на A і дозволити білим атарі на B є великою помилкою.
+Playing at A is possible, but could be a bit heavy for Black. The ko isn't that easy to fight after White B.	На A піти можна, але для чорних це може бути важкувато: після ходу білих на B боротися за ко не так легко.
+Playing atari here is a mistake for White.	Ставити тут атарі для білих помилка.
+Playing here is a mistake for White.	Іти сюди для білих помилка.
+Playing here is good enough to make things hard for Black.	Іти сюди досить, щоб ускладнити чорним життя.
+Playing here is what Black wants, but it's a mistake for White.	Чорні саме цього й хочуть, а для білих це помилка.
+Playing here would be a mistake now.	Зараз іти сюди було б помилкою.
+Playing like this isn't really better for White, but it's a lot more complicated.	Для білих це не краще, але набагато складніше.
+Playing the marked stone is tempting, but it gives White the opportunity to make it a ko. However, if Black has enough ko threats he can live on a larger scale than in the main variation and potentially create a weakness at A.	Позначений хід спокусливий, але дає білим змогу створити ко. Втім, якщо в чорних досить ко-загроз, вони можуть вижити з більшою територією, ніж в основному варіанті, і створити слабке місце на A.
+Pushing and cutting helps White find a nice rhythm. Now Black has two weak groups to look after. If Black connects at A next, White can attack with B and can aim at moves like C and D, depending on Black's responses. If Black plays lightly with E next, White F is a tesuji to capture the four cutting stones. Black G (instead of A or E) is conceivable, but the shape is incredibly thin.	Штовхати й розрізати вигідно для білих: вони входять у ритм, а чорні мусять дбати про дві слабкі групи. Якщо чорні з'єднаються на A, білі нападають ходом B і можуть націлитися на C і D. Якщо чорні зіграють легко на E, білі на F влучно захоплюють чотири розрізувальні камені. Чорні на G (замість A чи E) можливі, але форма вкрай слабка.
+Sacrificing is often a good way to deal with problems, but here Black has a better option. A and B are miai for White now.	Пожертвувати часто добре, але тут у чорних є кращий хід. Тепер A і B рівноцінні для білих.
+Sacrificing is ok for White because Black's corner was already alive anyway. This is a light way for White to play.	Білі можуть пожертвувати, бо кут чорних і так був живий. Це легка гра білих.
+Sacrificing two stones is a good idea. Can you find a way to get more out of your sacrifice?	Пожертвувати два камені є доброю ідеєю. Чи знайдете, як отримати від жертви більше?
+Seki	Секі.
+Since White's other moves don't work, White should play like this.	Інші ходи білих не працюють, тож їм варто зіграти так.
+Some players worry that Black can escape like this. However, unless there's a stone nearby on the bottom side, there's no way to escape. For example...	Дехто боїться, що так чорні втечуть. Але якщо внизу поруч немає каменя, утекти неможливо. Наприклад…
+Sometimes Black plays something like this, but Black can do much better in this situation.	Інколи чорні грають так, але тут можна набагато краще.
+Sometimes playing A is a strong move and in those cases, White B should be at A instead. However, in this case, Black's 'resistance' feels pretty tortured. Black can do better.	Інколи A є сильним ходом, і тоді білим треба йти не на B, а на A. Але тут такий «опір» чорних виглядає вимученим.~
+Sometimes sacrificing like this is good, but here Black can do better.	Інколи така жертва добра.~
+Sometimes this is a tesuji, but...	Інколи це влучний прийом, але…
+The ladder doesn't work.	Драбина не працює.
+The ladder works for White.	Драбина працює на білих.
+The marked stones are captured. Black's ponnuki is ok, but Black can do better.	Позначені камені захоплено. Форма чорних після захоплення непогана.~
+The rest of White's group is still alive. White shouldn't connect at A because Black would atari at B.	Решта білої групи досі жива. Білим не варто з'єднуватися на A, бо чорні поставлять атарі на B.
+The result is good for Black.	Результат добрий для чорних.
+The shape (L-group http://senseis.xmp.net/?LGroup) that Black made in the corner can only make one eye.	L-подібна форма, яку чорні зробили в куті, дає лише одне око.
+The shape (L-group http://senseis.xmp.net/?LGroup) that Black made in the corner can only make one eye. Black is dead. See the solution files for details.	L-подібна форма, яку чорні зробили в куті, дає лише одне око. Чорні мертві.
+The shape of White's four stones is called a 'bulky four'. If Black captures White's four stones, White will immediately play at A, and Black won't be able to make two eyes. If Black does nothing, White can atari at B, making a 'bulky five' shape. If Black then captures, White A still works.	Чотири білі камені стоять квадратом. Якщо чорні їх захоплять, білі одразу підуть на A, і двох очей у чорних не буде. Якщо чорні нічого не робитимуть, білі поставлять атарі на B, утворивши п'ятірку з квадратом. Якщо чорні тоді захоплять, білі на A знову спрацює.
+The stone at A has been wasted. Black can do better.	Камінь A змарновано.~
+There's a better move for this.	Тут є кращий хід.
+There's a ko at A, but Black can do better.	На A ко.~
+There's no need to fight a ko...	Боротися за ко не потрібно…
+There's no way to capture White now.	Тепер захопити білих неможливо.
+This White move is not as good as simply capturing at A because it gives Black options.	Цей хід білих гірший за просте захоплення на A, бо дає чорним вибір.
+This White move is too greedy...	Цей хід білих надто жадібний…
+This also kills, but playing A at B first is better because White might still save part of this group now.	Це теж убиває, але краще спершу зіграти не A, а B: тепер білі ще можуть урятувати частину групи.
+This asking move is also possible. In fact, it's probably slightly better (unless Black has some sort of weak group in the lower left that could be threatened by White B11 - which he doesn't in this problem).	Цей хід-запитання теж можливий. Мабуть, він навіть трохи кращий, хіба що в чорних ліворуч унизу є слабка група, якій загрожував би хід білих на B11 (у цій задачі її немає).
+This combination often works, but it's not the best approach in this case.	Ця комбінація часто працює, але тут вона не найкраща.
+This direct ko isn't as good for Black as the other option.	Для чорних це пряме ко гірше за інший варіант.
+This doesn't work for White either.	Для білих це теж не працює.
+This is White's best response.	Це найкраща відповідь білих.
+This is White's calmest and best response.	Це найспокійніша й найкраща відповідь білих.
+This is a 10,000 year ko. Black can do a lot better. If White plays A at B, it would still be a ko in this case because this shape doesn't quite have enough liberties to force a seki (due to the stone at C).	Це ко на десять тисяч років. Чорні можуть набагато краще. Якщо білі замість A підуть на B, це все одно буде ко: формі трохи бракує дихань для секі (через камінь C).
+This is a bad move for White.	Для білих це поганий хід.
+This is a bad move for White...	Для білих це поганий хід…
+This is a bit slack for White.	Для білих це дещо мляво.
+This is a crucial move for White.	Для білих це вирішальний хід.
+This is a double ko. If Black fights the ko at A, White just plays B and vice versa.	Це подвійне ко. Якщо чорні борються за ко на A, білі просто йдуть на B, і навпаки.
+This is a good idea, but it doesn't quite work in this case either. Black needs to change the move order a bit more.	Ідея добра, але й тут вона не зовсім працює. Чорним треба ще трохи змінити порядок ходів.
+This is a kind of net, not really a ladder.	Це радше сітка, ніж драбина.
+This is a ko, but Black can do better.	Це ко.~
+This is a mess. Black has a move that settles things in a simple and clean manner.	Виходить безлад. У чорних є хід, що вирішує все просто й чисто.
+This is a mistake for Black too.	Для чорних це теж помилка.
+This is a mistake for White. A should be at B.	Для білих це помилка. Замість A треба було піти на B.
+This is a mistake for White. White should just play at G1.	Для білих це помилка. Їм треба просто піти на G1.
+This is a mistake for White...	Для білих це помилка…
+This is a mistake...	Це помилка…
+This is a seki, and Black has to worry about the weakness at A now.	Це секі, і тепер чорним треба зважати на слабке місце на A.
+This is a seki, but now Black has to worry about the cutting point at A.	Це секі, але тепер чорним треба зважати на місце для розрізу на A.
+This is a seki, but now Black has to worry about the cutting point at A. White could also have chosen to fight a ko at B.	Це секі, але тепер чорним треба зважати на місце для розрізу на A. Білі також могли б боротися за ко на B.
+This is a two stage ko where Black has the advantage. Black shouldn't be too worried about this ko, especially since White's center stones will come under attack if she loses the ko.	Це двоступеневе ко з перевагою чорних. Чорним не варто надто за нього хвилюватися, тим паче що, програвши ко, білі отримають напад на свої камені в центрі.
+This is a two step ko, Black can do a lot better.	Це двоступеневе ко, чорні можуть набагато краще.
+This is a type of 'bent four in the corner' shape. White's still dead: http://senseis.xmp.net/?BentFourInTheCornerIsDead	Це різновид «зігнутої четвірки» в куті. Білі однаково мертві.
+This is also a ko, but White could have captured Black after S3 instead of ko.	Це теж ко, але після S3 білі могли захопити чорних замість ко.
+This is also a ko. Perhaps you can change your plan slightly?	Це теж ко. Може, трохи змінити план?
+This is also correct.	=
+This is also good for White.	Для білих це теж добре.
+This is also good, but Black can play in the corner first.	Це теж добре, але чорні можуть спершу зіграти в куті.
+This is also possible, but Black can do better.	Так теж можна.~
+This is also possible, but Black can make a profitable forcing exchange, at A, before connecting. If Black plays A later on, White will be more likely to ignore it now.	Так теж можна, але перед з'єднанням чорні можуть вигідно розмінятися на A. Якщо піти на A пізніше, білі радше не відповідатимуть.
+This is also possible, but it's not the best solution.	Так теж можна, але це не найкращий розв'язок.
+This is also possible, but there was a better move for A.	Так теж можна, але замість A був кращий хід.
+This is also possible, but there's a better move.	Так теж можна, але є кращий хід.
+This is also possible, but there's a better one.	Так теж можна, але є кращий хід.
+This is also possible, but there's a clearer way for Black to play.	Так теж можна, але чорні можуть зіграти ясніше.
+This is also possible, but there's a slightly better move in the center.	Так теж можна, але в центрі є трохи кращий хід.
+This is also possible.	Так теж можна.
+This is an interesting idea, but it's an overplay in this case.	Ідея цікава, але тут вона надто зухвала.
+This is another possible way of playing for Black. The main variation is a bit cleaner.	Це ще один можливий спосіб. Основний варіант трохи чистіший.
+This is good for White.	Для білих це добре.
+This is how Black played in the game, but it didn't work out well.	Так чорні зіграли в партії, але вийшло не дуже.
+This is ok too, but White's center stones are a bit stronger than in other variations.	Це теж непогано, але камені білих у центрі дещо сильніші, ніж в інших варіантах.
+This is possible, but Black can do better because White's shape is also very thick and strong.	Так можна, але чорні можуть краще: форма білих теж дуже міцна.
+This is possible, but Black can do better.	Так можна.~
+This is possible, but Black can do better. White's peep at A will be sente.	Так можна.~ Загроза білих на A даватиме їм темп.
+This is possible, but Black can do better. White's shape is very thick too.	Так можна.~ Форма білих теж дуже міцна.
+This is possible, but if you let White get too many liberties, White can play A-C to capture the corner. If White does play to capture the corner, you'd prefer it to become a capturing race so you can play ko threats and forcing moves that reduce White's territory (forcing White to capture) later.	Так можна, але якщо дати білим забагато дихань, вони захоплять кут ходами A, B і C. Якщо вже білі захоплюють кут, краще, щоб почалися перегони дихань: тоді ви матимете ко-загрози й примусові ходи, які зменшують територію білих.
+This is similar to the variations where Black played A at B and then C. Black can do better than this.	Це схоже на варіанти, де чорні замість A пішли на B, а потім на C.~
+This is still good for White.	Для білих це все ще добре.
+This is still playable for both. Black could've attacked a bit more severely.	Це ще прийнятно для обох. Чорні могли б нападати трохи гостріше.
+This is the key move. It looks like bad shape, but it's a powerful technique in this situation.	Це ключовий хід. Форма здається поганою, але тут це потужний прийом.
+This is the right idea, but A was crude and lost liberties. Now this White move is annoying.	Ідея правильна, але A був грубим і втратив дихання. Тепер цей хід білих неприємний.
+This is the right idea, but now Black has to make the first ko threat. If Black plays A instead, White just plays B and captures. Can you improve the move order?	Ідея правильна, але тепер чорним треба першими шукати ко-загрозу. Якщо чорні підуть на A, білі просто захоплять ходом B. Чи можете поліпшити порядок ходів?
+This is the vital point.	Це ключова точка.
+This is the vital point. Black will die after White plays here.	Це ключова точка. Після цього ходу білих чорні загинуть.
+This is too good for White.	Для білих це надто добре.
+This is very nice point for enclosing Black's group, but	Це дуже добра точка, щоб замкнути чорну групу, але…
+This is what White wants.	Білі саме цього й хочуть.
+This is what White wants. Even if Black can make life for the three stones, White's surrounding stones will become strong naturally, while Black struggles to make two eyes. White's aiming to attack at A afterwards.	Білі саме цього й хочуть. Навіть якщо чорні врятують три камені, білі довкола природно зміцніють, поки чорні насилу роблять два ока. Потім білі націляться на A.
+This isn't Black's best move either...	Це теж не найкращий хід чорних…
+This isn't White's best move, but Black still needs to be careful...	Це не найкращий хід білих, але чорним усе одно треба пильнувати…
+This isn't White's best response, but it is the trickiest way to play.	Це не найкраща відповідь білих, зате найхитріша.
+This isn't a good result for Black. White gained too much power in the center.	Для чорних це поганий результат: білі отримали забагато сили в центрі.
+This isn't good enough for White...	Білим цього замало…
+This isn't good enough, because Black's heavy.	Цього замало, бо чорні важкі.
+This isn't good enough. Black can do better.	Цього замало.~
+This isn't necessarily the best way to live, but White could also decide to play here if saving her five stones is important (e.g. if White's already cut at A).	Це не обов'язково найкращий спосіб вижити, але білі можуть піти й сюди, якщо важливо врятувати п'ять каменів (наприклад, коли білі вже розрізали на A).
+This isn't the best result. Black can do better.	Це не найкращий результат.~
+This isn't too bad, but Black can get a better result with sharper play.	Непогано, але гостріша гра дасть чорним більше.
+This ladder doesn't work for Black because of A.	Ця драбина не працює для чорних через камінь A.
+This ladder doesn't work for Black, because Black A is in atari.	Ця драбина не працює для чорних, бо чорний камінь A в атарі.
+This ladder doesn't work for Black, because of A.	Ця драбина не працює для чорних через камінь A.
+This ladder doesn't work for Black.	Ця драбина не працює для чорних.
+This ladder doesn't work.	Ця драбина не працює.
+This leads to ko. Can you do better?	Це веде до ко. Чи можете краще?
+This looks clever, but it's trying to be too clever...	Виглядає хитро, але це вже перемудрування…
+This looks like a good move for White, but it's a mistake...	Здається, що це добрий хід білих, але це помилка…
+This looks like a good move for White, but it's not in this case.	Здається, що це добрий хід білих, але не тут.
+This move also kills White, it's second best to the throw in at 'A' though. Playing this move as the throw in at 'A' would be better style. That's because Black stands to lose less if White brings this group back to life (e.g. using a ko elsewhere on the board to get two moves in a row later). Also, White has three ko threats here now, but if Black had played A, there would only be two. It's a small difference, but accumulating small advantages can eventually give you a big advantage in Go.	Цей хід теж убиває білих, але поступається жертві на A. Краще пожертвувати на A: чорні втратять менше, якщо білі оживлять групу (наприклад, через ко деінде зроблять тут два ходи поспіль). До того ж тепер у білих три ко-загрози, а після A було б лише дві. Різниця мала, але з малих переваг складається велика.
+This move doesn't work well because of A.	Цей хід не дуже працює через камінь A.
+This move doesn't work well.	Цей хід не дуже працює.
+This move feels forced.	Цей хід виглядає силуваним.
+This move gives Black a shortage of liberties.	Після цього ходу чорним бракує дихань.
+This move helps White.	Цей хід допомагає білим.
+This move is a mistake for White because it lets Black live without ko.	Для білих це помилка: чорні виживають без ко.
+This move is a mistake for White too.	Для білих це теж помилка.
+This move is a mistake for White.	Для білих це помилка.
+This move is a mistake for White...	Для білих це помилка…
+This move is also greedy.	Цей хід теж жадібний.
+This move is also possible, but exchanging this atari for A is a thank you move. Black should atari at B first, assuming that White will realize what his plan is and will let Black live locally (i.e. White won't actually connect the two stones). If Black doesn't force White to capture at A, then Black still has possible tesujis like C later.	Цей хід теж можливий, але розмін цього атарі на A лише допомагає супернику. Чорним краще спершу поставити атарі на B, розраховуючи, що білі зрозуміють план і дозволять чорним вижити (тобто не з'єднуватимуть два камені). Якщо не змусити білих захопити на A, у чорних лишаються й інші прийоми, наприклад C.
+This move is an overplay for White.	Для білих цей хід надто зухвалий.
+This move is greedy.	Цей хід жадібний.
+This move is heavy.	Цей хід важкий.
+This move is interesting too, but	Цей хід теж цікавий, але…
+This move is tesuji in this sort of situation.	У таких ситуаціях це влучний прийом.
+This move is uninspired.	Цей хід безбарвний.
+This move isn't good.	Цей хід недобрий.
+This move lets Black live without ko.	Цей хід дозволяє чорним вижити без ко.
+This move looks normal, but...	Хід виглядає звичайним, але…
+This move will be sente against Black's corner (aiming at a ko) and,	Цей хід дасть темп проти кута чорних (загрожує ко), і…
+This move works too in this case, but playing at A instead is slightly better. That's because Black can hane at B next (for example, if White realizes her mistake and plays elsewhere). The solution to this problem is very long, so it hasn't been duplicated for this move.	Цей хід тут теж працює, але A трохи кращий: далі чорні можуть обігнути на B (наприклад, якщо білі помітять помилку й зіграють деінде). Розв'язок дуже довгий, тому для цього ходу його не повторено.
+This probably isn't what Black wanted...	Мабуть, чорні хотіли не цього…
+This result is better for White.	Цей результат кращий для білих.
+This result is good for White.	Цей результат добрий для білих.
+This result is playable for Black.	Цей результат прийнятний для чорних.
+This trade is possible, and isn't a bad idea. Black could make better use of the stone at A though.	Такий обмін можливий і непоганий. Але камінь A чорні могли б використати краще.
+This variation is even worse for Black than the previous one because White's stones are safe and Black still has to worry about White cutting at A.	Для чорних цей варіант ще гірший за попередній: білі камені в безпеці, а чорним досі треба зважати на розріз на A.
+This way Black also lives. Compared to the main variation, White has lost 3 points by continuing to attack with A, even with the capture of 5 stones! However, if Black's cut at B would cause trouble for White later, then playing this way could be better for White.	Так чорні теж живуть. Порівняно з основним варіантом білі втратили 3 очки, продовжуючи напад ходом A, навіть захопивши 5 каменів! Але якщо пізніше розріз чорних на B завдасть білим клопоту, такий варіант може бути для білих кращим.
+This would be a mistake for Black.	Для чорних це була б помилка.
+This would be a mistake for White...	Для білих це була б помилка…
+Too greedy, now White will die...	Надто жадібно, тепер білі загинуть…
+Turning like this is often a good move, but in this case,	Такий поворот часто добрий, але тут…
+Usually this would be seki after White plays A, but in this case Black can just cut at B, because of the stone at C. So White collapses because of the overplay at D.	Зазвичай після ходу білих на A було б секі, але тут чорні можуть просто розрізати на B завдяки каменю C. Білі розвалюються через надто зухвалий хід на D.
+White 4 here doesn't work...	Цей хід білих тут не працює…
+White A and B (ko) are miai next.	Далі білі мають два рівноцінні ходи: A і B (ко).
+White A and B are miai, so White is alive.	A і B рівноцінні для білих, тож білі живі.
+White A and B will be sente.	Білі на A і B матимуть темп.
+White A is a bad move.	Білий хід A поганий.
+White A is a bad response.	A є поганою відповіддю білих.
+White A was a bad move and Black turned the tables.	Білий хід A був поганим, і чорні перевернули гру.
+White M1 is a mistake.	Білі на M1 помиляються.
+White N3 is also an overplay.	Білі на N3 теж надто зухвалі.
+White R5 is an overplay.	Білі на R5 надто зухвалі.
+White can also kill Black like this.	Білі можуть убити чорних і так.
+White can also live like this.	Білі можуть вижити й так.
+White can also play here.	Білі можуть піти й сюди.
+White can capture Black's five cutting stones.	Білі можуть захопити п'ять розрізувальних каменів чорних.
+White can capture Black's stones now, so the cutting stone Black played loses its value.	Тепер білі можуть захопити чорні камені, тож розрізувальний камінь чорних втрачає цінність.
+White can cause some trouble with a ko like this. Try to avoid fighting ko.	Так білі можуть завдати клопоту через ко. Спробуйте уникнути ко.
+White can get more points by playing here, but leaves a big ko threat in the corner.	Тут білі можуть отримати більше очок, але лишають велику ко-загрозу в куті.
+White can make a ko starting like this, but	Так білі можуть почати ко, але…
+White can manage the situation lightly like this. Other moves are possible too.	Білі можуть легко впоратися й так. Можливі й інші ходи.
+White can resist with a ko. Can you do better?	Білі можуть опиратися через ко. Чи можете краще?
+White can simply live like this, but White can also play A. See the variation.	Білі можуть просто вижити так, а можуть і піти на A (див. варіант).
+White can take sente by playing like this, but then	Так білі можуть забрати темп, але тоді…
+White can try to oppose Black's plan by crouching down here.	Білі можуть спробувати завадити чорним, пригнувшись тут.
+White can't avoid a ko by playing here.	Ідучи сюди, білі не уникнуть ко.
+White can't avoid the ko...	Білі не можуть уникнути ко…
+White can't capture Black like this...	Так білі не захоплять чорних…
+White can't capture Black's cutting stone.	Білі не можуть захопити розрізувальний камінь чорних.
+White can't capture...	Білі не можуть захопити…
+White can't connect at both A and B. Black lives.	Білі не можуть з'єднатися одразу на A і B. Чорні живуть.
+White can't fix things by playing here...	Цим ходом білі нічого не виправлять…
+White can't get more liberties, so this doesn't change anything...	Дихань у білих більше не стане, тож це нічого не змінює…
+White can't just play here...	Білі не можуть просто піти сюди…
+White can't kill Black like this...	Так білі не вб'ють чорних…
+White can't live like this...	Так білі не виживуть…
+White can't play here either...	Сюди білі теж не можуть піти…
+White can't play here in this case.	У цьому разі білі не можуть піти сюди.
+White can't play here...	Білі не можуть піти сюди…
+White can't resist like this	Білі не можуть так опиратися…
+White can't resist like this...	Білі не можуть так опиратися…
+White can't save these stones...	Білі не можуть урятувати ці камені…
+White can't stop Black from capturing the marked stones.	Білі не завадять чорним захопити позначені камені.
+White could also play A to live simply.	Білі могли б також просто вижити ходом A.
+White could also play A, if territory is important. It gets one more point but gives Black one more ko threat.	Білі могли б піти й на A, якщо важлива територія: це дає на очко більше, але й чорним одну зайву ко-загрозу.
+White could also play here now. Even though White doesn't strictly have two eyes, White would be able to make a second eye on the outside starting with A (if Black plays B), in most cases. If doing that isn't possible, White can still live with the previous variation.	Тепер білі могли б піти й сюди. Хоча двох очей у білих ще немає, зазвичай вони зроблять друге око зовні, починаючи з A (якщо чорні підуть на B). Якщо це неможливо, білі все одно виживуть попереднім варіантом.
+White could also tenuki now, if she wants to take sente for example, and Black will only be able to capture the number 1 (through shortage of liberties). The rest of the group is already alive.	Білі могли б і зіграти деінде, щоб забрати темп: чорні зможуть захопити лише камінь 1 (через нестачу дихань). Решта групи вже жива.
+White died because 2 (A) was a bad move.	Білі загинули, бо хід 2 (A) був поганим.
+White died because 2 (B) was a bad move.	Білі загинули, бо хід 2 (B) був поганим.
+White dies.	Білі гинуть.
+White doesn't actually have to play here right now, but will play here when Black fills a liberty. White's alive in double ko.	Насправді білим не треба йти сюди зараз, лише коли чорні заповнять дихання. Білі живі через подвійне ко.
+White doesn't need to fight a ko.	Білим не треба боротися за ко.
+White got tricked...	Білих перехитрили…
+White has been tricked...	Білих перехитрили…
+White has to fight a ko, because A was a bad move.	Білим доведеться боротися за ко, бо A був поганим ходом.
+White has to play A now. B is an overplay.	Тепер білі мусять піти на A. Хід на B надто зухвалий.
+White is dead. White's shape in the corner is a standard dead shape, called the L-group. Refer to: http://senseis.xmp.net/?LGroup for more details.	Білі мертві: L-подібна форма в куті є відомою мертвою формою.
+White is safe and Black's corner still isn't alive.	Білі в безпеці, а кут чорних досі не живий.
+White is satisfied with this.	Білих це влаштовує.
+White just barely manages to make two eyes and lives.	Білі ледве встигають зробити два ока й живуть.
+White let Black live without ko.	Білі дозволили чорним вижити без ко.
+White lived because Black made a mistake.	Білі вижили, бо чорні помилилися.
+White lives in seki even if Black plays at A.	Білі живуть у секі, навіть якщо чорні підуть на A.
+White lives in seki.	Білі живуть у секі.
+White lives.	Білі живуть.
+White made a mistake and died.	Білі помилилися й загинули.
+White managed to create a ko, but Black can do better.	Білим удалося створити ко.~
+White might also play here, then...	Білі також можуть піти сюди, тоді…
+White might also think about playing here now, depending on the whole board situation.	Залежно від решти дошки білі також можуть подумати про хід сюди.
+White might be able to play an annoying endgame move like this.	Білі можуть зробити ось такий неприємний хід наприкінці гри.
+White moves out lightly. White can sacrifice the four stones if she needs to. If White really needs to reinforce the connection later she can peep at A.	Білі легко виходять. За потреби вони можуть пожертвувати чотири камені, а якщо згодом треба буде зміцнити зв'язок, загрожувати ходом A.
+White plays on the vital point and Black's group becomes weak. Notice the relationship between A and B - the point at C can only ever become a false eye now.	Білі займають ключову точку, і чорна група слабшає. Зверніть увагу на зв'язок між A і B: точка C тепер може бути лише хибним оком.
+White plays on the vital point.	Білі займають ключову точку.
+White should fall back here.	Білим варто відступити сюди.
+White should have made a ko.	Білим треба було створити ко.
+White shouldn't actually play all this out, but what if she does?	Насправді білим не варто все це розігрувати, але якщо розіграють?
+White shouldn't extend like this. If she does, Black can get an even better result.	Білим не варто так тягнутися: чорні отримають ще кращий результат.
+White shouldn't play here, because then Black can capture White without a ko.	Білим не варто йти сюди, бо тоді чорні захоплять їх без ко.
+White shouldn't try to pull these stones out, but how does Black handle it if she does?	Білим не варто витягувати ці камені, але як відповісти, якщо спробують?
+White still has bad aji in the corner.	У білих у куті ще лишаються слабкі місця.
+White still has to crawl after all.	Білим зрештою однаково доведеться повзти краєм.
+White was able to play lightly and manage both weak groups. White's very thick, so Black has to worry about White invading the lower right corner now. Note that A is still sente.	Білі зіграли легко й упоралися з обома слабкими групами. Вони дуже міцні, тож чорним тепер треба боятися вторгнення в правий нижній кут. Зауважте, що A досі дає темп.
+White will capture Black's corner stones.	Білі захоплять кутові камені чорних.
+White will escape to the center.	Білі втечуть у центр.
+White will make as many of these exchanges as Black likes.	Білі зроблять стільки таких розмінів, скільки захочуть чорні.
+White will play here and now Black's corner stones are captured.	Білі підуть сюди, і кутові камені чорних захоплено.
+White wins the capturing race.	Білі виграють перегони дихань.
+White's alive because A and B are miai.	Білі живі, бо A і B рівноцінні: займете одну, вони візьмуть другу.
+White's alive in seki.	Білі живі в секі.
+White's alive.	Білі живі.
+White's alive. Can you do better?	Білі живі. Чи можете краще?
+White's alive. Even if Black connects at A next, White's already alive in seki.	Білі живі. Навіть якщо чорні з'єднаються на A, білі вже живі в секі.
+White's alive. Even if Black plays A next, White is already alive in seki.	Білі живі. Навіть якщо чорні підуть на A, білі вже живі в секі.
+White's alive. Even if Black plays at A next, White's already alive in seki.	Білі живі. Навіть якщо чорні підуть на A, білі вже живі в секі.
+White's alive. Even if Black plays at A now, it's only a seki.	Білі живі. Навіть якщо чорні підуть на A, це лише секі.
+White's already alive and...	Білі вже живі, і…
+White's already alive in seki.	Білі вже живі в секі.
+White's already alive, and later...	Білі вже живі, а пізніше…
+White's already alive, and...	Білі вже живі, і…
+White's already alive.	Білі вже живі.
+White's already dead. If White plays at A or B, Black can play at C, and it's a dead shape.	Білі вже мертві. Якщо білі підуть на A або B, чорні відповідають на C, і форма мертва.
+White's capture here is clumsy, and lets Black live.	Захоплення білих тут незграбне й дозволяє чорним вижити.
+White's escaping.	Білі тікають.
+White's escaping. Black can do better.	Білі тікають.~
+White's four in a row eyespace is alive because White A and B are miai (that means if Black takes one, White can take the other one).	Чотири точки в ряд дають білим життя, бо A і B рівноцінні: якщо чорні займуть одну, білі візьмуть другу.
+White's group dies after Black plays like this.	Після цього ходу чорних біла група гине.
+White's happy to get a chance to play here.	Білі раді нагоді піти сюди.
+White's live in seki.	Білі живі в секі.
+White's position is still ok like this.	Так позиція білих усе ще нормальна.
+White's stones are separated and this is a good result for Black. The stone at A still has aji.	Білі камені роз'єднано, і для чорних це добрий результат. Камінь A ще має можливості.
+White's two stones are captured by a ladder.	Два білі камені захоплено драбиною.
+White's winning the capturing race at the bottom 4 liberties to 3 and is developing nicely.	Унизу білі виграють перегони дихань, 4 проти 3, і добре розвиваються.
+You need to find something sharper than this.	Тут потрібно щось гостріше.
+Yum!	Смачно!

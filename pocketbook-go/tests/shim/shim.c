@@ -12,7 +12,7 @@ struct ifont_s { FT_Face face; int size; };
 static unsigned char fb[SH][SW], shown[SH][SW];
 static FT_Library lib; static const ifont *font; static int ink, closing, line_no, bad;
 static iv_timerproc timer;
-static struct { char s[600]; int x, y; } items[128]; static int nitems;
+static struct { char s[600]; int x, y; } items[256]; static int nitems;
 
 void OpenScreen() { FT_Init_FreeType(&lib); }
 int ScreenWidth() { return SW; } int ScreenHeight() { return SH; }
@@ -48,7 +48,7 @@ char *DrawTextRect(int x, int y, int w, int h, const char *s, int flags) {
     if (n * lh > h + lh / 4) { printf("OVERFLOW height %d>%d: %s\n", n * lh, h, s); bad++; }
     int ty = flags & VALIGN_MIDDLE ? y + (h - n * lh) / 2 : y;
     for (int i = 0; i < n; i++) { int tw = width(b[i], e[i]); line(flags & ALIGN_CENTER ? x + (w - tw) / 2 : flags & ALIGN_RIGHT ? x + w - tw : x, ty + i * lh, b[i], e[i]); }
-    if (*s && nitems < 128) { snprintf(items[nitems].s, 600, "%s", s); items[nitems].x = x + w / 2; items[nitems++].y = y + h / 2; }
+    if (*s && nitems < 256) { snprintf(items[nitems].s, 600, "%s", s); items[nitems].x = x + w / 2; items[nitems++].y = y + h / 2; }
     return NULL; }
 static int find(const char *s, int exact) { for (int k = 0; k < 2 - exact; k++) for (int i = nitems; i--;) if (!k ? !strcmp(items[i].s, s) : !!strstr(items[i].s, s)) return i;
     return -1; }

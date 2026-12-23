@@ -1,0 +1,5818 @@
+{
+"ggg-easy-01.sgf": [
+"w",
+"Q3",
+{
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive"
+}
+],
+"ggg-easy-02.sgf": null,
+"ggg-easy-03.sgf": [
+"w",
+"Q3",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"6": "alive"
+}
+],
+"ggg-easy-04.sgf": [
+"b",
+"Q3",
+{
+"1": "gone",
+"2": "dead",
+"4": "dead"
+}
+],
+"ggg-easy-05.sgf": [
+"b",
+"T2",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"4": "dead"
+}
+],
+"ggg-easy-06.sgf": null,
+"ggg-easy-07.sgf": [
+"b",
+"P2",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead"
+}
+],
+"ggg-easy-08.sgf": [
+"b",
+"Q3",
+{
+"1": "gone",
+"2": "dead",
+"3": "dead",
+"4": "gone",
+"5": "dead",
+"7": "dead",
+"8": "gone",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "gone",
+"13": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead"
+}
+],
+"ggg-easy-09.sgf": [
+"b",
+"Q3",
+{
+"3": "dead",
+"4": "gone",
+"5": "dead"
+}
+],
+"ggg-easy-10.sgf": [
+"b",
+"P3",
+{
+"2": "dead",
+"3": "dead"
+}
+],
+"ggg-easy-100.sgf": [
+"w",
+"D5",
+{
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"17": "alive"
+}
+],
+"ggg-easy-101.sgf": [
+"b",
+"R4",
+{
+"1": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead"
+}
+],
+"ggg-easy-102.sgf": [
+"b",
+"B4",
+{
+"1": "dead",
+"2": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "gone",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead",
+"21": "dead",
+"22": "dead"
+}
+],
+"ggg-easy-103.sgf": [
+"w",
+"M4",
+{
+"5": "alive",
+"6": "alive"
+}
+],
+"ggg-easy-104.sgf": [
+"b",
+"R3",
+{
+"4": "gone",
+"5": "dead"
+}
+],
+"ggg-easy-105.sgf": null,
+"ggg-easy-106.sgf": [
+"b",
+"Q4",
+{
+"6": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead"
+}
+],
+"ggg-easy-107.sgf": null,
+"ggg-easy-108.sgf": [
+"b",
+"O3",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead",
+"23": "dead",
+"24": "dead",
+"25": "dead",
+"26": "dead"
+}
+],
+"ggg-easy-109.sgf": [
+"w",
+"P3",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive"
+}
+],
+"ggg-easy-11.sgf": [
+"b",
+"P2",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead"
+}
+],
+"ggg-easy-110.sgf": [
+"b",
+"S4",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead"
+}
+],
+"ggg-easy-111.sgf": [
+"b",
+"S4",
+{
+"2": "dead",
+"3": "dead",
+"5": "gone",
+"6": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"16": "dead",
+"17": "dead"
+}
+],
+"ggg-easy-112.sgf": null,
+"ggg-easy-113.sgf": [
+"w",
+"P5",
+{
+"2": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive"
+}
+],
+"ggg-easy-114.sgf": [
+"b",
+"D3",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead"
+}
+],
+"ggg-easy-115.sgf": [
+"w",
+"R5",
+{
+"1": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive"
+}
+],
+"ggg-easy-116.sgf": null,
+"ggg-easy-117.sgf": [
+"b",
+"R4",
+{
+"1": "dead",
+"2": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead"
+}
+],
+"ggg-easy-118.sgf": [
+"b",
+"R4",
+{
+"3": "dead",
+"5": "dead",
+"6": "dead",
+"8": "dead",
+"9": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead"
+}
+],
+"ggg-easy-119.sgf": null,
+"ggg-easy-12.sgf": [
+"b",
+"S4",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead"
+}
+],
+"ggg-easy-120.sgf": [
+"b",
+"Q3",
+{
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead"
+}
+],
+"ggg-easy-121.sgf": null,
+"ggg-easy-122.sgf": [
+"w",
+"O3",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive"
+}
+],
+"ggg-easy-123.sgf": [
+"w",
+"P4",
+{
+"1": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive"
+}
+],
+"ggg-easy-124.sgf": [
+"w",
+"B5",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive"
+}
+],
+"ggg-easy-125.sgf": [
+"b",
+"O4",
+{
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead"
+}
+],
+"ggg-easy-126.sgf": [
+"w",
+"P3",
+{
+"2": "alive",
+"4": "alive",
+"5": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive"
+}
+],
+"ggg-easy-127.sgf": [
+"b",
+"D3",
+{
+"2": "dead",
+"7": "dead",
+"8": "dead",
+"9": "gone",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead"
+}
+],
+"ggg-easy-128.sgf": [
+"w",
+"O3",
+{
+"1": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive"
+}
+],
+"ggg-easy-129.sgf": [
+"w",
+"C4",
+{
+"2": "alive",
+"4": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive"
+}
+],
+"ggg-easy-13.sgf": [
+"b",
+"Q2",
+{
+"2": "gone",
+"3": "dead",
+"4": "dead"
+}
+],
+"ggg-easy-130.sgf": [
+"w",
+"C3",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive"
+}
+],
+"ggg-easy-131.sgf": [
+"w",
+"B3",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive"
+}
+],
+"ggg-easy-132.sgf": [
+"w",
+"B4",
+{
+"1": "alive",
+"2": "alive",
+"4": "alive",
+"5": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive"
+}
+],
+"ggg-easy-133.sgf": [
+"b",
+"C5",
+{
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"9": "dead",
+"10": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead",
+"23": "dead",
+"24": "dead"
+}
+],
+"ggg-easy-134.sgf": [
+"w",
+"C4",
+{
+"1": "alive",
+"4": "alive",
+"5": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive"
+}
+],
+"ggg-easy-135.sgf": [
+"w",
+"E3",
+{
+"1": "alive",
+"4": "alive",
+"6": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive"
+}
+],
+"ggg-easy-136.sgf": [
+"w",
+"B4",
+{
+"2": "alive",
+"5": "alive",
+"6": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive"
+}
+],
+"ggg-easy-137.sgf": [
+"b",
+"S6",
+{
+"1": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead"
+}
+],
+"ggg-easy-138.sgf": [
+"b",
+"P3",
+{
+"2": "dead",
+"3": "dead",
+"5": "dead",
+"7": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"15": "dead",
+"16": "dead"
+}
+],
+"ggg-easy-139.sgf": [
+"b",
+"Q3",
+{
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead"
+}
+],
+"ggg-easy-14.sgf": [
+"b",
+"R4",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead"
+}
+],
+"ggg-easy-140.sgf": null,
+"ggg-easy-15.sgf": [
+"w",
+"R2",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive"
+}
+],
+"ggg-easy-16.sgf": [
+"w",
+"Q3",
+{
+"1": "alive",
+"2": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive"
+}
+],
+"ggg-easy-17.sgf": [
+"w",
+"S3",
+{
+"1": "alive",
+"2": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive"
+}
+],
+"ggg-easy-18.sgf": [
+"b",
+"S3",
+{
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead"
+}
+],
+"ggg-easy-19.sgf": [
+"b",
+"R4",
+{
+"1": "dead",
+"3": "gone",
+"4": "dead",
+"5": "dead",
+"7": "dead",
+"8": "gone",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead"
+}
+],
+"ggg-easy-20.sgf": [
+"b",
+"R3",
+{
+"2": "dead",
+"3": "dead"
+}
+],
+"ggg-easy-21.sgf": null,
+"ggg-easy-22.sgf": [
+"b",
+"D2",
+{
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"6": "dead",
+"7": "dead"
+}
+],
+"ggg-easy-23.sgf": [
+"b",
+"Q3",
+{
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead"
+}
+],
+"ggg-easy-24.sgf": [
+"b",
+"P4",
+{
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead"
+}
+],
+"ggg-easy-25.sgf": [
+"b",
+"O4",
+{
+"1": "dead",
+"2": "dead"
+}
+],
+"ggg-easy-26.sgf": [
+"b",
+"B3",
+{
+"3": "gone",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead"
+}
+],
+"ggg-easy-27.sgf": [
+"b",
+"B3",
+{
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead"
+}
+],
+"ggg-easy-28.sgf": [
+"w",
+"S4",
+{
+"2": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive"
+}
+],
+"ggg-easy-29.sgf": [
+"w",
+"D3",
+{
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive"
+}
+],
+"ggg-easy-30.sgf": [
+"w",
+"E4",
+{
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"10": "alive"
+}
+],
+"ggg-easy-31.sgf": [
+"b",
+"R3",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead"
+}
+],
+"ggg-easy-32.sgf": [
+"b",
+"E3",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead",
+"23": "dead",
+"24": "dead",
+"25": "dead",
+"26": "dead",
+"27": "dead",
+"28": "dead",
+"29": "dead",
+"30": "dead"
+}
+],
+"ggg-easy-33.sgf": [
+"b",
+"Q4",
+{
+"3": "gone",
+"4": "dead",
+"5": "dead",
+"6": "dead"
+}
+],
+"ggg-easy-34.sgf": [
+"w",
+"P4",
+{
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive"
+}
+],
+"ggg-easy-35.sgf": [
+"b",
+"C5",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"4": "dead"
+}
+],
+"ggg-easy-36.sgf": [
+"b",
+"A4",
+{
+"6": "dead",
+"7": "dead",
+"8": "gone",
+"9": "dead",
+"10": "dead"
+}
+],
+"ggg-easy-37.sgf": null,
+"ggg-easy-38.sgf": [
+"b",
+"O4",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead"
+}
+],
+"ggg-easy-39.sgf": [
+"b",
+"E7",
+{
+"1": "dead",
+"2": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead"
+}
+],
+"ggg-easy-40.sgf": [
+"b",
+"R8",
+{
+"2": "gone",
+"3": "gone",
+"4": "dead",
+"5": "dead",
+"6": "gone",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead"
+}
+],
+"ggg-easy-41.sgf": null,
+"ggg-easy-42.sgf": [
+"b",
+"B7",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead"
+}
+],
+"ggg-easy-43.sgf": [
+"w",
+"B5",
+{
+"2": "alive",
+"3": "alive",
+"5": "alive",
+"6": "alive",
+"8": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive"
+}
+],
+"ggg-easy-44.sgf": null,
+"ggg-easy-45.sgf": [
+"w",
+"N5",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive"
+}
+],
+"ggg-easy-46.sgf": [
+"b",
+"B7",
+{
+"1": "dead",
+"3": "dead",
+"4": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead"
+}
+],
+"ggg-easy-47.sgf": null,
+"ggg-easy-48.sgf": [
+"w",
+"E6",
+{
+"6": "alive",
+"7": "alive"
+}
+],
+"ggg-easy-49.sgf": [
+"b",
+"O5",
+{
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead"
+}
+],
+"ggg-easy-50.sgf": [
+"b",
+"Q7",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead"
+}
+],
+"ggg-easy-51.sgf": [
+"w",
+"A8",
+{
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive"
+}
+],
+"ggg-easy-52.sgf": [
+"w",
+"C7",
+{
+"4": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive"
+}
+],
+"ggg-easy-53.sgf": null,
+"ggg-easy-54.sgf": [
+"b",
+"D5",
+{
+"2": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead"
+}
+],
+"ggg-easy-55.sgf": [
+"w",
+"O5",
+{
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive"
+}
+],
+"ggg-easy-56.sgf": [
+"w",
+"Q3",
+{
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive"
+}
+],
+"ggg-easy-57.sgf": null,
+"ggg-easy-58.sgf": [
+"w",
+"R2",
+{
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive"
+}
+],
+"ggg-easy-59.sgf": [
+"w",
+"Q6",
+{
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive"
+}
+],
+"ggg-easy-60.sgf": [
+"b",
+"S4",
+{
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead"
+}
+],
+"ggg-easy-61.sgf": [
+"w",
+"R4",
+{
+"3": "alive",
+"4": "alive"
+}
+],
+"ggg-easy-62.sgf": [
+"w",
+"R6",
+{
+"4": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive"
+}
+],
+"ggg-easy-63.sgf": [
+"w",
+"R4",
+{
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive"
+}
+],
+"ggg-easy-64.sgf": [
+"b",
+"Q6",
+{
+"1": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead"
+}
+],
+"ggg-easy-65.sgf": [
+"w",
+"R6",
+{
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive"
+}
+],
+"ggg-easy-66.sgf": [
+"w",
+"R5",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive"
+}
+],
+"ggg-easy-67.sgf": [
+"w",
+"Q4",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive"
+}
+],
+"ggg-easy-68.sgf": [
+"b",
+"R4",
+{
+"3": "dead",
+"6": "dead",
+"7": "dead"
+}
+],
+"ggg-easy-69.sgf": [
+"w",
+"Q3",
+{
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive"
+}
+],
+"ggg-easy-70.sgf": [
+"b",
+"B3",
+{
+"1": "dead",
+"5": "dead",
+"6": "gone",
+"7": "dead"
+}
+],
+"ggg-easy-71.sgf": [
+"b",
+"B7",
+{
+"1": "dead"
+}
+],
+"ggg-easy-72.sgf": [
+"w",
+"D4",
+{
+"2": "alive",
+"3": "alive",
+"4": "alive"
+}
+],
+"ggg-easy-73.sgf": [
+"b",
+"C5",
+{
+"2": "gone",
+"3": "gone",
+"7": "gone",
+"8": "gone",
+"9": "dead",
+"10": "dead",
+"12": "dead"
+}
+],
+"ggg-easy-74.sgf": [
+"b",
+"D3",
+{
+"1": "gone",
+"2": "gone",
+"3": "gone",
+"7": "dead"
+}
+],
+"ggg-easy-75.sgf": [
+"b",
+"R4",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead"
+}
+],
+"ggg-easy-76.sgf": [
+"w",
+"B3",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive"
+}
+],
+"ggg-easy-77.sgf": [
+"w",
+"B4",
+{
+"2": "alive",
+"3": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive"
+}
+],
+"ggg-easy-78.sgf": [
+"b",
+"S3",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead"
+}
+],
+"ggg-easy-79.sgf": [
+"w",
+"Q4",
+{
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive"
+}
+],
+"ggg-easy-80.sgf": [
+"w",
+"D7",
+{
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive"
+}
+],
+"ggg-easy-81.sgf": null,
+"ggg-easy-82.sgf": null,
+"ggg-easy-83.sgf": [
+"w",
+"C6",
+{
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive"
+}
+],
+"ggg-easy-84.sgf": [
+"b",
+"R4",
+{
+"5": "dead",
+"6": "dead",
+"7": "dead"
+}
+],
+"ggg-easy-85.sgf": [
+"b",
+"R4",
+{
+"1": "gone",
+"2": "gone",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"11": "gone",
+"13": "dead",
+"14": "dead"
+}
+],
+"ggg-easy-86.sgf": null,
+"ggg-easy-87.sgf": [
+"w",
+"B8",
+{
+"2": "alive",
+"3": "alive",
+"4": "alive"
+}
+],
+"ggg-easy-88.sgf": [
+"w",
+"O3",
+{
+"1": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive"
+}
+],
+"ggg-easy-89.sgf": [
+"w",
+"P3",
+{
+"2": "alive",
+"3": "alive",
+"4": "alive"
+}
+],
+"ggg-easy-90.sgf": [
+"b",
+"Q3",
+{
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead"
+}
+],
+"ggg-easy-91.sgf": [
+"b",
+"R8",
+{
+"3": "gone",
+"4": "gone",
+"5": "gone",
+"6": "gone",
+"7": "gone",
+"8": "gone",
+"9": "gone",
+"10": "gone",
+"11": "gone",
+"12": "gone"
+}
+],
+"ggg-easy-92.sgf": [
+"b",
+"Q4",
+{
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead"
+}
+],
+"ggg-easy-93.sgf": [
+"b",
+"C4",
+{
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead"
+}
+],
+"ggg-easy-94.sgf": [
+"b",
+"C4",
+{
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead"
+}
+],
+"ggg-easy-95.sgf": [
+"b",
+"B5",
+{
+"2": "gone",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "gone",
+"13": "dead"
+}
+],
+"ggg-easy-96.sgf": [
+"b",
+"C4",
+{
+"1": "gone",
+"4": "dead",
+"5": "dead",
+"6": "gone",
+"7": "gone",
+"8": "gone",
+"9": "gone",
+"10": "dead",
+"11": "gone"
+}
+],
+"ggg-easy-97.sgf": [
+"b",
+"C5",
+{
+"1": "gone",
+"2": "gone",
+"3": "gone",
+"7": "dead",
+"8": "gone",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "gone",
+"14": "gone"
+}
+],
+"ggg-easy-98.sgf": [
+"w",
+"D6",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive"
+}
+],
+"ggg-easy-99.sgf": [
+"b",
+"C4",
+{
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"8": "dead"
+}
+],
+"ggg-hard-01.sgf": null,
+"ggg-hard-02.sgf": [
+"b",
+"G6",
+{
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead"
+}
+],
+"ggg-hard-03.sgf": [
+"b",
+"E5",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead"
+}
+],
+"ggg-hard-04.sgf": [
+"b",
+"O4",
+{
+"2": "dead",
+"3": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"10": "dead"
+}
+],
+"ggg-hard-05.sgf": [
+"w",
+"B4",
+{
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"19": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive",
+"24": "alive",
+"25": "alive",
+"26": "alive",
+"28": "alive"
+}
+],
+"ggg-hard-06.sgf": [
+"w",
+"P5",
+{
+"1": "alive",
+"4": "alive",
+"5": "alive",
+"9": "alive",
+"10": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive"
+}
+],
+"ggg-hard-07.sgf": null,
+"ggg-hard-08.sgf": [
+"w",
+"S5",
+{
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"8": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive"
+}
+],
+"ggg-hard-09.sgf": [
+"b",
+"C5",
+{
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead"
+}
+],
+"ggg-hard-10.sgf": [
+"b",
+"F4",
+{
+"4": "dead",
+"5": "gone",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead"
+}
+],
+"ggg-hard-100.sgf": null,
+"ggg-hard-101.sgf": [
+"w",
+"Q6",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive",
+"24": "alive"
+}
+],
+"ggg-hard-102.sgf": [
+"w",
+"R6",
+{
+"11": "alive",
+"13": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive",
+"24": "alive",
+"25": "alive",
+"26": "alive",
+"27": "alive",
+"28": "alive",
+"30": "alive",
+"31": "alive",
+"33": "alive"
+}
+],
+"ggg-hard-103.sgf": [
+"w",
+"A9",
+{
+"1": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive",
+"25": "alive",
+"26": "alive"
+}
+],
+"ggg-hard-104.sgf": [
+"w",
+"P3",
+{
+"1": "alive",
+"18": "alive",
+"19": "alive",
+"22": "alive",
+"23": "alive",
+"34": "alive",
+"35": "alive",
+"38": "alive",
+"39": "alive",
+"41": "alive",
+"42": "alive",
+"43": "alive",
+"44": "alive",
+"46": "alive"
+}
+],
+"ggg-hard-105.sgf": [
+"w",
+"C4",
+{
+"5": "alive",
+"7": "alive",
+"10": "alive",
+"11": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"22": "alive",
+"23": "alive",
+"28": "alive",
+"29": "alive",
+"31": "alive",
+"34": "alive",
+"35": "alive",
+"37": "alive",
+"40": "alive",
+"41": "alive",
+"43": "alive",
+"44": "alive",
+"45": "alive",
+"46": "alive",
+"47": "alive",
+"51": "alive",
+"52": "alive",
+"53": "alive",
+"54": "alive",
+"55": "alive",
+"56": "alive",
+"57": "alive",
+"58": "alive",
+"59": "alive",
+"60": "alive",
+"61": "alive",
+"62": "alive",
+"63": "alive"
+}
+],
+"ggg-hard-106.sgf": null,
+"ggg-hard-107.sgf": [
+"w",
+"C5",
+{
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"9": "alive",
+"10": "alive",
+"17": "alive",
+"34": "alive",
+"36": "alive",
+"47": "alive",
+"49": "alive",
+"50": "alive",
+"54": "alive",
+"58": "alive",
+"70": "alive"
+}
+],
+"ggg-hard-108.sgf": [
+"w",
+"B7",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive",
+"24": "alive",
+"25": "alive",
+"26": "alive",
+"27": "alive",
+"28": "alive",
+"29": "alive",
+"32": "alive",
+"33": "alive",
+"34": "alive",
+"35": "alive",
+"36": "alive",
+"37": "alive",
+"38": "alive",
+"39": "alive",
+"40": "alive",
+"41": "alive",
+"42": "alive",
+"43": "alive",
+"44": "alive",
+"45": "alive",
+"46": "alive",
+"47": "alive",
+"48": "alive",
+"49": "alive"
+}
+],
+"ggg-hard-109.sgf": null,
+"ggg-hard-11.sgf": [
+"b",
+"C7",
+{
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead"
+}
+],
+"ggg-hard-110.sgf": [
+"w",
+"B5",
+{
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"28": "alive",
+"29": "alive",
+"36": "alive",
+"37": "alive",
+"38": "alive",
+"39": "alive",
+"40": "alive",
+"41": "alive",
+"42": "alive",
+"43": "alive",
+"44": "alive",
+"45": "alive",
+"46": "alive",
+"47": "alive",
+"48": "alive",
+"49": "alive",
+"50": "alive",
+"51": "alive",
+"52": "alive",
+"53": "alive",
+"55": "alive",
+"56": "alive",
+"57": "alive",
+"58": "alive",
+"59": "alive",
+"60": "alive",
+"61": "alive",
+"62": "alive",
+"63": "alive",
+"64": "alive",
+"65": "alive",
+"66": "alive",
+"67": "alive",
+"68": "alive",
+"69": "alive",
+"70": "alive"
+}
+],
+"ggg-hard-111.sgf": [
+"b",
+"B7",
+{
+"13": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead",
+"24": "dead"
+}
+],
+"ggg-hard-112.sgf": [
+"w",
+"E3",
+{
+"7": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive",
+"24": "alive",
+"25": "alive",
+"26": "alive",
+"27": "alive"
+}
+],
+"ggg-hard-113.sgf": [
+"b",
+"C6",
+{
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead"
+}
+],
+"ggg-hard-114.sgf": [
+"b",
+"C4",
+{
+"2": "dead",
+"3": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"24": "dead",
+"25": "dead",
+"26": "dead",
+"31": "dead",
+"32": "dead",
+"33": "dead",
+"34": "dead",
+"37": "dead",
+"46": "dead",
+"47": "dead",
+"48": "dead",
+"49": "dead",
+"50": "dead",
+"51": "dead",
+"52": "dead",
+"53": "dead",
+"54": "dead",
+"55": "dead",
+"56": "dead",
+"57": "dead",
+"58": "dead",
+"59": "dead",
+"60": "dead",
+"61": "dead",
+"62": "dead",
+"63": "dead",
+"64": "dead",
+"65": "dead",
+"66": "dead"
+}
+],
+"ggg-hard-115.sgf": [
+"b",
+"B4",
+{
+"1": "dead",
+"2": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"22": "dead",
+"23": "dead",
+"25": "dead",
+"27": "dead",
+"28": "dead",
+"33": "dead",
+"34": "dead",
+"37": "dead",
+"38": "dead",
+"39": "dead",
+"40": "dead",
+"41": "dead",
+"42": "dead",
+"43": "dead"
+}
+],
+"ggg-hard-116.sgf": [
+"b",
+"C5",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"8": "dead",
+"13": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead",
+"25": "dead",
+"26": "dead",
+"27": "dead",
+"28": "dead",
+"29": "dead",
+"30": "dead",
+"31": "dead",
+"32": "dead",
+"33": "dead",
+"34": "dead",
+"35": "dead",
+"36": "dead",
+"37": "dead",
+"38": "dead",
+"39": "dead",
+"40": "dead",
+"41": "dead",
+"42": "dead",
+"44": "dead",
+"47": "dead",
+"48": "dead",
+"49": "dead"
+}
+],
+"ggg-hard-117.sgf": [
+"w",
+"B5",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"5": "alive",
+"11": "alive",
+"28": "alive",
+"29": "alive",
+"30": "alive",
+"31": "alive",
+"32": "alive",
+"33": "alive",
+"35": "alive",
+"36": "alive",
+"37": "alive",
+"38": "alive",
+"42": "alive",
+"43": "alive",
+"44": "alive",
+"45": "alive",
+"46": "alive"
+}
+],
+"ggg-hard-118.sgf": null,
+"ggg-hard-119.sgf": [
+"w",
+"P7",
+{
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"14": "alive",
+"15": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive",
+"24": "alive",
+"25": "alive",
+"26": "alive",
+"27": "alive",
+"28": "alive",
+"29": "alive",
+"30": "alive",
+"31": "alive",
+"32": "alive",
+"33": "alive",
+"34": "alive",
+"35": "alive",
+"36": "alive"
+}
+],
+"ggg-hard-12.sgf": null,
+"ggg-hard-120.sgf": null,
+"ggg-hard-121.sgf": [
+"b",
+"L3",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead",
+"23": "dead",
+"24": "dead",
+"25": "dead",
+"26": "dead",
+"27": "dead",
+"28": "dead",
+"29": "dead",
+"30": "dead",
+"31": "dead",
+"32": "dead",
+"33": "dead",
+"34": "dead",
+"35": "dead",
+"36": "dead",
+"37": "dead"
+}
+],
+"ggg-hard-122.sgf": [
+"b",
+"Q4",
+{
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead"
+}
+],
+"ggg-hard-123.sgf": null,
+"ggg-hard-124.sgf": [
+"b",
+"P5",
+{
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead"
+}
+],
+"ggg-hard-125.sgf": null,
+"ggg-hard-126.sgf": null,
+"ggg-hard-127.sgf": [
+"w",
+"N5",
+{
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"15": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive",
+"24": "alive",
+"25": "alive",
+"26": "alive",
+"27": "alive",
+"28": "alive",
+"29": "alive"
+}
+],
+"ggg-hard-128.sgf": [
+"w",
+"M3",
+{
+"1": "alive",
+"2": "alive",
+"5": "alive",
+"6": "alive",
+"8": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive",
+"24": "alive",
+"25": "alive"
+}
+],
+"ggg-hard-129.sgf": [
+"w",
+"N5",
+{
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"7": "alive",
+"9": "alive",
+"10": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive"
+}
+],
+"ggg-hard-13.sgf": [
+"w",
+"N3",
+{
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"19": "alive",
+"21": "alive"
+}
+],
+"ggg-hard-130.sgf": [
+"b",
+"R5",
+{
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"14": "dead",
+"15": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead",
+"23": "dead",
+"24": "dead",
+"25": "dead",
+"26": "dead",
+"27": "dead"
+}
+],
+"ggg-hard-131.sgf": [
+"b",
+"E5",
+{
+"1": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"8": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead",
+"18": "dead",
+"28": "dead",
+"29": "dead",
+"31": "dead",
+"32": "dead",
+"33": "dead",
+"34": "dead",
+"35": "dead",
+"37": "dead",
+"38": "dead",
+"39": "dead",
+"41": "dead",
+"42": "dead",
+"43": "dead",
+"44": "dead",
+"45": "dead"
+}
+],
+"ggg-hard-132.sgf": null,
+"ggg-hard-133.sgf": null,
+"ggg-hard-134.sgf": null,
+"ggg-hard-135.sgf": [
+"w",
+"D4",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"15": "alive",
+"20": "alive",
+"21": "alive",
+"23": "alive",
+"24": "alive"
+}
+],
+"ggg-hard-136.sgf": [
+"w",
+"Q4",
+{
+"2": "alive",
+"3": "alive",
+"8": "alive",
+"9": "alive",
+"14": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"24": "alive",
+"25": "alive",
+"26": "alive",
+"27": "alive",
+"30": "alive",
+"32": "alive",
+"33": "alive",
+"36": "alive",
+"37": "alive",
+"38": "alive",
+"39": "alive",
+"40": "alive",
+"41": "alive"
+}
+],
+"ggg-hard-137.sgf": [
+"w",
+"Q5",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"8": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive",
+"24": "alive",
+"25": "alive",
+"26": "alive"
+}
+],
+"ggg-hard-138.sgf": null,
+"ggg-hard-139.sgf": null,
+"ggg-hard-14.sgf": [
+"w",
+"E5",
+{
+"3": "alive",
+"4": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive"
+}
+],
+"ggg-hard-140.sgf": [
+"w",
+"O3",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"6": "alive",
+"9": "alive",
+"10": "alive",
+"12": "alive",
+"13": "alive",
+"15": "alive",
+"17": "alive",
+"19": "alive",
+"20": "alive",
+"23": "alive",
+"24": "alive",
+"26": "alive",
+"28": "alive",
+"32": "alive",
+"33": "alive",
+"34": "alive",
+"35": "alive",
+"36": "alive",
+"37": "alive",
+"38": "alive",
+"39": "alive",
+"40": "alive",
+"41": "alive",
+"42": "alive"
+}
+],
+"ggg-hard-15.sgf": null,
+"ggg-hard-16.sgf": [
+"w",
+"B4",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"23": "alive",
+"24": "alive",
+"25": "alive",
+"26": "alive",
+"27": "alive",
+"28": "alive",
+"29": "alive",
+"30": "alive",
+"31": "alive",
+"32": "alive",
+"33": "alive",
+"34": "alive",
+"35": "alive",
+"36": "alive",
+"37": "alive",
+"38": "alive",
+"39": "alive",
+"40": "alive",
+"41": "alive"
+}
+],
+"ggg-hard-17.sgf": [
+"w",
+"D5",
+{
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive",
+"24": "alive",
+"25": "alive",
+"26": "alive",
+"27": "alive",
+"28": "alive",
+"29": "alive",
+"30": "alive",
+"31": "alive",
+"32": "alive",
+"33": "alive",
+"34": "alive",
+"35": "alive",
+"36": "alive",
+"37": "alive",
+"38": "alive",
+"39": "alive",
+"40": "alive",
+"41": "alive"
+}
+],
+"ggg-hard-18.sgf": null,
+"ggg-hard-19.sgf": null,
+"ggg-hard-20.sgf": [
+"b",
+"L4",
+{
+"6": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead",
+"23": "dead",
+"24": "dead",
+"25": "dead",
+"26": "dead",
+"27": "dead",
+"28": "dead"
+}
+],
+"ggg-hard-21.sgf": [
+"b",
+"E2",
+{
+"3": "dead",
+"7": "dead",
+"9": "dead",
+"10": "dead",
+"12": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"19": "dead"
+}
+],
+"ggg-hard-22.sgf": null,
+"ggg-hard-23.sgf": [
+"w",
+"P5",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"18": "alive",
+"19": "alive",
+"21": "alive",
+"24": "alive",
+"28": "alive"
+}
+],
+"ggg-hard-24.sgf": [
+"b",
+"P3",
+{
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead"
+}
+],
+"ggg-hard-25.sgf": null,
+"ggg-hard-26.sgf": null,
+"ggg-hard-27.sgf": null,
+"ggg-hard-28.sgf": null,
+"ggg-hard-29.sgf": null,
+"ggg-hard-30.sgf": [
+"b",
+"Q7",
+{
+"7": "dead",
+"8": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead",
+"23": "dead",
+"24": "dead",
+"25": "dead",
+"26": "dead",
+"27": "dead",
+"28": "dead",
+"29": "dead"
+}
+],
+"ggg-hard-31.sgf": [
+"w",
+"Q6",
+{
+"1": "alive",
+"2": "alive",
+"4": "alive",
+"5": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive"
+}
+],
+"ggg-hard-32.sgf": null,
+"ggg-hard-33.sgf": [
+"b",
+"M7",
+{
+"5": "gone",
+"6": "gone",
+"7": "dead",
+"8": "dead",
+"11": "dead",
+"12": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead",
+"23": "dead",
+"24": "dead",
+"25": "dead",
+"26": "dead",
+"28": "dead",
+"30": "dead",
+"31": "dead",
+"32": "dead",
+"33": "dead"
+}
+],
+"ggg-hard-34.sgf": [
+"w",
+"S4",
+{
+"1": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"11": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive",
+"24": "alive",
+"25": "alive",
+"26": "alive",
+"27": "alive",
+"28": "alive",
+"29": "alive",
+"30": "alive",
+"31": "alive",
+"32": "alive",
+"33": "alive",
+"34": "alive",
+"35": "alive",
+"36": "alive",
+"37": "alive"
+}
+],
+"ggg-hard-35.sgf": null,
+"ggg-hard-36.sgf": [
+"w",
+"D4",
+{
+"2": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"10": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"18": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive",
+"24": "alive",
+"25": "alive",
+"26": "alive",
+"27": "alive",
+"28": "alive",
+"29": "alive"
+}
+],
+"ggg-hard-37.sgf": [
+"w",
+"E4",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive",
+"24": "alive",
+"25": "alive",
+"26": "alive",
+"27": "alive",
+"28": "alive",
+"29": "alive",
+"30": "alive",
+"31": "alive",
+"32": "alive",
+"33": "alive",
+"34": "alive",
+"35": "alive",
+"36": "alive",
+"38": "alive",
+"39": "alive",
+"40": "alive"
+}
+],
+"ggg-hard-38.sgf": null,
+"ggg-hard-39.sgf": null,
+"ggg-hard-40.sgf": null,
+"ggg-hard-41.sgf": [
+"w",
+"N4",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"16": "alive"
+}
+],
+"ggg-hard-42.sgf": null,
+"ggg-hard-43.sgf": null,
+"ggg-hard-44.sgf": [
+"w",
+"B9",
+{
+"1": "alive",
+"2": "alive",
+"4": "alive",
+"5": "alive",
+"8": "alive",
+"10": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"28": "alive",
+"32": "alive",
+"35": "alive",
+"37": "alive",
+"38": "alive",
+"39": "alive",
+"42": "alive",
+"43": "alive",
+"44": "alive",
+"45": "alive",
+"46": "alive",
+"47": "alive"
+}
+],
+"ggg-hard-45.sgf": null,
+"ggg-hard-46.sgf": [
+"b",
+"O8",
+{
+"3": "dead",
+"4": "dead",
+"9": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead",
+"26": "dead",
+"27": "dead",
+"28": "dead",
+"29": "dead",
+"30": "dead",
+"31": "dead",
+"32": "dead",
+"33": "dead",
+"34": "dead",
+"35": "dead"
+}
+],
+"ggg-hard-47.sgf": [
+"b",
+"O6",
+{
+"2": "dead",
+"3": "dead",
+"7": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead",
+"23": "dead",
+"24": "dead",
+"25": "dead",
+"26": "dead",
+"27": "dead"
+}
+],
+"ggg-hard-48.sgf": null,
+"ggg-hard-49.sgf": [
+"w",
+"M5",
+{
+"1": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive",
+"24": "alive",
+"25": "alive",
+"26": "alive",
+"27": "alive",
+"28": "alive",
+"29": "alive",
+"30": "alive",
+"31": "alive",
+"32": "alive",
+"33": "alive",
+"34": "alive",
+"35": "alive",
+"36": "alive",
+"37": "alive",
+"38": "alive",
+"39": "alive",
+"40": "alive"
+}
+],
+"ggg-hard-50.sgf": [
+"b",
+"C5",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"24": "dead",
+"25": "dead",
+"26": "dead",
+"27": "dead",
+"28": "dead",
+"29": "dead",
+"30": "dead",
+"31": "dead",
+"32": "dead",
+"33": "dead",
+"34": "dead",
+"35": "dead",
+"36": "dead",
+"37": "dead",
+"38": "dead",
+"39": "dead",
+"40": "dead",
+"41": "dead",
+"42": "dead",
+"43": "dead",
+"44": "dead",
+"45": "dead",
+"46": "dead",
+"47": "dead",
+"48": "dead",
+"49": "dead",
+"50": "dead",
+"52": "dead",
+"53": "dead",
+"54": "dead"
+}
+],
+"ggg-hard-51.sgf": [
+"b",
+"O6",
+{
+"3": "dead",
+"4": "dead",
+"7": "dead",
+"8": "dead",
+"10": "dead",
+"11": "dead",
+"14": "dead",
+"16": "dead",
+"17": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead",
+"23": "dead",
+"24": "dead",
+"25": "dead",
+"26": "dead",
+"27": "dead",
+"28": "dead",
+"29": "dead",
+"30": "dead",
+"31": "dead",
+"32": "dead",
+"33": "dead",
+"34": "dead",
+"35": "dead",
+"36": "dead",
+"41": "dead",
+"42": "dead",
+"43": "dead",
+"44": "dead",
+"45": "dead",
+"46": "dead",
+"48": "dead",
+"49": "dead",
+"50": "dead",
+"51": "dead",
+"52": "dead",
+"53": "dead",
+"55": "dead",
+"56": "dead",
+"57": "dead",
+"59": "dead",
+"64": "dead",
+"65": "dead",
+"66": "dead",
+"67": "dead",
+"68": "dead",
+"69": "dead",
+"70": "dead",
+"72": "dead",
+"74": "dead",
+"75": "dead",
+"76": "dead",
+"77": "dead",
+"78": "dead",
+"79": "dead",
+"80": "dead",
+"81": "dead",
+"82": "dead",
+"83": "dead",
+"84": "dead"
+}
+],
+"ggg-hard-52.sgf": null,
+"ggg-hard-53.sgf": [
+"b",
+"H4",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead",
+"23": "dead",
+"25": "dead",
+"26": "dead",
+"27": "dead",
+"28": "dead",
+"29": "dead",
+"30": "dead",
+"31": "dead",
+"32": "dead",
+"33": "dead",
+"34": "dead"
+}
+],
+"ggg-hard-54.sgf": [
+"w",
+"K5",
+{
+"2": "alive",
+"3": "alive",
+"5": "alive",
+"6": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"18": "alive",
+"19": "alive",
+"20": "alive"
+}
+],
+"ggg-hard-55.sgf": null,
+"ggg-hard-56.sgf": [
+"w",
+"R6",
+{
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"18": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive",
+"24": "alive",
+"25": "alive",
+"27": "alive",
+"28": "alive",
+"29": "alive",
+"30": "alive",
+"31": "alive",
+"32": "alive",
+"33": "alive",
+"34": "alive",
+"35": "alive",
+"36": "alive",
+"39": "alive",
+"40": "alive",
+"41": "alive"
+}
+],
+"ggg-hard-57.sgf": [
+"b",
+"R8",
+{
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"12": "gone",
+"13": "gone",
+"14": "dead",
+"15": "dead",
+"16": "gone",
+"27": "dead",
+"28": "dead",
+"29": "dead",
+"30": "dead",
+"31": "dead",
+"32": "dead",
+"33": "dead",
+"36": "dead",
+"37": "dead",
+"38": "dead",
+"39": "dead",
+"40": "dead",
+"41": "dead",
+"42": "dead",
+"43": "dead",
+"45": "dead",
+"46": "dead",
+"47": "dead",
+"48": "dead",
+"49": "dead",
+"50": "dead",
+"53": "dead",
+"54": "dead"
+}
+],
+"ggg-hard-58.sgf": null,
+"ggg-hard-59.sgf": [
+"b",
+"E6",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"6": "dead",
+"7": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"17": "dead",
+"18": "dead",
+"21": "dead",
+"22": "dead",
+"23": "dead",
+"24": "dead",
+"25": "dead",
+"26": "dead",
+"27": "dead",
+"28": "dead",
+"29": "dead",
+"32": "dead",
+"36": "dead",
+"37": "dead",
+"38": "dead",
+"39": "dead",
+"40": "dead"
+}
+],
+"ggg-hard-60.sgf": null,
+"ggg-hard-61.sgf": [
+"b",
+"R4",
+{
+"2": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead"
+}
+],
+"ggg-hard-62.sgf": [
+"b",
+"S5",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"6": "dead",
+"8": "dead",
+"9": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead"
+}
+],
+"ggg-hard-63.sgf": null,
+"ggg-hard-64.sgf": null,
+"ggg-hard-65.sgf": [
+"b",
+"D5",
+{
+"3": "dead",
+"4": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead"
+}
+],
+"ggg-hard-66.sgf": null,
+"ggg-hard-67.sgf": [
+"w",
+"S9",
+{
+"1": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"14": "alive",
+"15": "alive"
+}
+],
+"ggg-hard-68.sgf": [
+"b",
+"C4",
+{
+"2": "dead",
+"4": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"11": "dead"
+}
+],
+"ggg-hard-69.sgf": null,
+"ggg-hard-70.sgf": [
+"b",
+"C6",
+{
+"5": "dead",
+"6": "gone",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "gone",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead",
+"23": "dead",
+"24": "dead",
+"25": "gone",
+"26": "dead",
+"27": "dead",
+"28": "dead",
+"29": "dead",
+"30": "dead",
+"31": "dead",
+"32": "gone",
+"34": "dead",
+"35": "dead",
+"36": "dead",
+"37": "dead",
+"38": "gone",
+"39": "dead",
+"40": "dead",
+"41": "dead",
+"42": "dead",
+"43": "dead",
+"45": "dead",
+"46": "dead",
+"47": "dead",
+"48": "dead",
+"49": "gone",
+"50": "dead",
+"51": "dead",
+"52": "dead",
+"53": "dead",
+"54": "dead",
+"55": "dead",
+"56": "dead",
+"57": "dead"
+}
+],
+"ggg-hard-71.sgf": [
+"b",
+"K5",
+{
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead",
+"23": "dead",
+"24": "dead",
+"25": "dead",
+"26": "dead",
+"27": "dead",
+"29": "dead",
+"30": "dead",
+"31": "dead"
+}
+],
+"ggg-hard-72.sgf": [
+"b",
+"Q4",
+{
+"3": "gone",
+"4": "gone",
+"9": "dead",
+"10": "dead",
+"11": "gone",
+"12": "dead",
+"14": "dead"
+}
+],
+"ggg-hard-73.sgf": [
+"w",
+"M5",
+{
+"1": "alive",
+"3": "alive",
+"5": "alive",
+"6": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive"
+}
+],
+"ggg-hard-74.sgf": [
+"b",
+"O4",
+{
+"3": "dead",
+"4": "dead",
+"5": "gone",
+"10": "gone",
+"11": "dead",
+"12": "gone",
+"13": "gone",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"22": "dead"
+}
+],
+"ggg-hard-75.sgf": [
+"b",
+"A5",
+{
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead"
+}
+],
+"ggg-hard-76.sgf": [
+"w",
+"Q4",
+{
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive"
+}
+],
+"ggg-hard-77.sgf": null,
+"ggg-hard-78.sgf": [
+"b",
+"D5",
+{
+"5": "dead",
+"6": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "gone",
+"16": "gone",
+"17": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead",
+"23": "dead",
+"24": "dead",
+"25": "dead",
+"26": "dead",
+"27": "dead"
+}
+],
+"ggg-hard-79.sgf": null,
+"ggg-hard-80.sgf": [
+"w",
+"B19",
+{
+"5": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"25": "alive",
+"26": "alive",
+"27": "alive",
+"28": "alive",
+"30": "alive",
+"31": "alive",
+"32": "alive"
+}
+],
+"ggg-hard-81.sgf": [
+"w",
+"O3",
+{
+"2": "alive",
+"3": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"35": "alive",
+"36": "alive",
+"37": "alive",
+"39": "alive",
+"40": "alive",
+"41": "alive",
+"42": "alive",
+"43": "alive",
+"45": "alive",
+"47": "alive",
+"49": "alive",
+"50": "alive",
+"52": "alive",
+"53": "alive",
+"55": "alive",
+"56": "alive",
+"57": "alive",
+"58": "alive",
+"59": "alive",
+"61": "alive",
+"62": "alive",
+"63": "alive",
+"64": "alive",
+"65": "alive",
+"66": "alive",
+"68": "alive",
+"69": "alive",
+"70": "alive",
+"71": "alive",
+"72": "alive",
+"73": "alive",
+"74": "alive",
+"75": "alive",
+"76": "alive",
+"77": "alive",
+"78": "alive",
+"79": "alive",
+"81": "alive",
+"82": "alive",
+"84": "alive",
+"85": "alive"
+}
+],
+"ggg-hard-82.sgf": [
+"w",
+"S9",
+{
+"1": "alive",
+"3": "alive",
+"8": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"20": "alive",
+"22": "alive",
+"23": "alive",
+"24": "alive",
+"25": "alive",
+"26": "alive",
+"27": "alive",
+"28": "alive",
+"29": "alive",
+"30": "alive",
+"31": "alive",
+"32": "alive",
+"33": "alive",
+"34": "alive",
+"35": "alive",
+"36": "alive"
+}
+],
+"ggg-hard-83.sgf": [
+"w",
+"S5",
+{
+"2": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"18": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive",
+"24": "alive"
+}
+],
+"ggg-hard-84.sgf": [
+"b",
+"D4",
+{
+"1": "dead",
+"2": "dead",
+"3": "gone",
+"4": "dead",
+"6": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead"
+}
+],
+"ggg-hard-85.sgf": [
+"b",
+"D7",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead"
+}
+],
+"ggg-hard-86.sgf": [
+"b",
+"O5",
+{
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"7": "dead",
+"9": "dead",
+"10": "dead"
+}
+],
+"ggg-hard-87.sgf": [
+"w",
+"C6",
+{
+"2": "alive",
+"3": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive",
+"24": "alive",
+"25": "alive",
+"26": "alive",
+"27": "alive"
+}
+],
+"ggg-hard-88.sgf": null,
+"ggg-hard-89.sgf": [
+"w",
+"C4",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"10": "alive",
+"11": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive"
+}
+],
+"ggg-hard-90.sgf": null,
+"ggg-hard-91.sgf": [
+"b",
+"Q3",
+{
+"1": "gone",
+"6": "dead",
+"7": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead",
+"23": "gone",
+"24": "dead"
+}
+],
+"ggg-hard-92.sgf": [
+"w",
+"H5",
+{
+"2": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"17": "alive",
+"18": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive"
+}
+],
+"ggg-hard-93.sgf": [
+"w",
+"P4",
+{
+"1": "alive",
+"2": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive",
+"24": "alive",
+"25": "alive",
+"26": "alive",
+"27": "alive",
+"28": "alive",
+"29": "alive",
+"30": "alive",
+"31": "alive",
+"32": "alive",
+"33": "alive",
+"34": "alive",
+"35": "alive"
+}
+],
+"ggg-hard-94.sgf": null,
+"ggg-hard-95.sgf": [
+"w",
+"L5",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"12": "alive",
+"13": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive",
+"20": "alive",
+"22": "alive",
+"23": "alive"
+}
+],
+"ggg-hard-96.sgf": [
+"w",
+"D5",
+{
+"6": "alive",
+"7": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive",
+"31": "alive",
+"32": "alive",
+"33": "alive",
+"34": "alive",
+"35": "alive",
+"36": "alive",
+"37": "alive",
+"38": "alive",
+"39": "alive",
+"40": "alive",
+"41": "alive",
+"42": "alive",
+"43": "alive",
+"44": "alive",
+"45": "alive",
+"46": "alive",
+"47": "alive",
+"48": "alive",
+"49": "alive",
+"50": "alive",
+"51": "alive",
+"52": "alive",
+"53": "alive",
+"54": "alive",
+"55": "alive",
+"56": "alive",
+"57": "alive",
+"58": "alive",
+"59": "alive"
+}
+],
+"ggg-hard-97.sgf": null,
+"ggg-hard-98.sgf": [
+"b",
+"N4",
+{
+"1": "dead",
+"2": "dead",
+"4": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead"
+}
+],
+"ggg-hard-99.sgf": [
+"w",
+"A8",
+{
+"2": "alive",
+"3": "alive",
+"5": "alive",
+"6": "alive",
+"8": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive"
+}
+],
+"ggg-intermediate-01.sgf": [
+"b",
+"P4",
+{
+"1": "gone",
+"4": "dead",
+"5": "gone",
+"6": "gone",
+"7": "gone",
+"8": "gone",
+"9": "gone",
+"10": "gone",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead"
+}
+],
+"ggg-intermediate-02.sgf": [
+"w",
+"P6",
+{
+"1": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive"
+}
+],
+"ggg-intermediate-03.sgf": [
+"b",
+"N4",
+{
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead"
+}
+],
+"ggg-intermediate-04.sgf": [
+"b",
+"N3",
+{
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead"
+}
+],
+"ggg-intermediate-05.sgf": [
+"b",
+"Q2",
+{
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"12": "dead",
+"13": "dead"
+}
+],
+"ggg-intermediate-06.sgf": [
+"w",
+"Q3",
+{
+"1": "alive",
+"3": "alive",
+"4": "alive"
+}
+],
+"ggg-intermediate-07.sgf": [
+"w",
+"P4",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive"
+}
+],
+"ggg-intermediate-08.sgf": null,
+"ggg-intermediate-09.sgf": null,
+"ggg-intermediate-10.sgf": [
+"b",
+"Q5",
+{
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead"
+}
+],
+"ggg-intermediate-100.sgf": [
+"b",
+"D8",
+{
+"5": "gone",
+"6": "gone",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"22": "dead",
+"23": "dead",
+"24": "dead",
+"25": "dead",
+"26": "dead",
+"27": "dead",
+"31": "dead",
+"33": "dead",
+"35": "dead",
+"36": "dead"
+}
+],
+"ggg-intermediate-101.sgf": [
+"w",
+"P4",
+{
+"2": "alive",
+"3": "alive",
+"5": "alive",
+"6": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive"
+}
+],
+"ggg-intermediate-102.sgf": [
+"b",
+"D4",
+{
+"4": "gone",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead"
+}
+],
+"ggg-intermediate-103.sgf": null,
+"ggg-intermediate-104.sgf": [
+"b",
+"J3",
+{
+"6": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead",
+"23": "dead",
+"24": "dead",
+"25": "dead",
+"26": "dead",
+"27": "dead",
+"28": "dead",
+"29": "dead",
+"30": "dead",
+"31": "dead",
+"32": "dead",
+"33": "dead"
+}
+],
+"ggg-intermediate-105.sgf": [
+"b",
+"O3",
+{
+"1": "gone",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"15": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead",
+"23": "dead",
+"25": "dead",
+"26": "dead",
+"27": "dead"
+}
+],
+"ggg-intermediate-106.sgf": [
+"b",
+"N3",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead"
+}
+],
+"ggg-intermediate-107.sgf": [
+"b",
+"N3",
+{
+"1": "dead",
+"2": "dead",
+"4": "dead",
+"5": "dead",
+"9": "dead",
+"12": "dead",
+"21": "dead",
+"22": "dead",
+"34": "dead",
+"35": "dead",
+"36": "dead",
+"37": "dead"
+}
+],
+"ggg-intermediate-108.sgf": null,
+"ggg-intermediate-109.sgf": [
+"b",
+"Q3",
+{
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"9": "dead",
+"11": "dead",
+"12": "dead"
+}
+],
+"ggg-intermediate-11.sgf": [
+"w",
+"Q4",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive"
+}
+],
+"ggg-intermediate-110.sgf": [
+"w",
+"Q4",
+{
+"9": "alive"
+}
+],
+"ggg-intermediate-111.sgf": null,
+"ggg-intermediate-112.sgf": null,
+"ggg-intermediate-113.sgf": [
+"w",
+"L3",
+{
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive"
+}
+],
+"ggg-intermediate-114.sgf": null,
+"ggg-intermediate-115.sgf": null,
+"ggg-intermediate-116.sgf": null,
+"ggg-intermediate-117.sgf": [
+"w",
+"Q5",
+{
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"14": "alive",
+"15": "alive",
+"19": "alive",
+"25": "alive",
+"27": "alive",
+"28": "alive",
+"29": "alive",
+"31": "alive",
+"33": "alive",
+"34": "alive",
+"35": "alive",
+"36": "alive",
+"37": "alive",
+"38": "alive",
+"39": "alive"
+}
+],
+"ggg-intermediate-118.sgf": null,
+"ggg-intermediate-119.sgf": null,
+"ggg-intermediate-12.sgf": null,
+"ggg-intermediate-120.sgf": [
+"b",
+"C6",
+{
+"1": "dead",
+"3": "dead",
+"4": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"11": "dead",
+"15": "dead",
+"16": "dead"
+}
+],
+"ggg-intermediate-121.sgf": null,
+"ggg-intermediate-122.sgf": null,
+"ggg-intermediate-123.sgf": null,
+"ggg-intermediate-124.sgf": null,
+"ggg-intermediate-125.sgf": [
+"b",
+"E3",
+{
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"9": "dead",
+"11": "dead",
+"13": "dead",
+"14": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead",
+"21": "dead",
+"22": "dead",
+"24": "dead",
+"26": "dead"
+}
+],
+"ggg-intermediate-126.sgf": null,
+"ggg-intermediate-127.sgf": null,
+"ggg-intermediate-128.sgf": null,
+"ggg-intermediate-129.sgf": [
+"b",
+"G3",
+{
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"9": "dead",
+"11": "dead",
+"12": "dead",
+"14": "dead",
+"16": "gone",
+"18": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead"
+}
+],
+"ggg-intermediate-13.sgf": [
+"w",
+"R3",
+{
+"2": "alive",
+"3": "alive",
+"4": "alive"
+}
+],
+"ggg-intermediate-130.sgf": [
+"b",
+"B7",
+{
+"5": "dead",
+"10": "dead",
+"11": "dead",
+"13": "dead",
+"15": "dead",
+"18": "dead",
+"21": "dead",
+"26": "dead",
+"27": "dead",
+"36": "dead",
+"37": "dead"
+}
+],
+"ggg-intermediate-131.sgf": null,
+"ggg-intermediate-132.sgf": null,
+"ggg-intermediate-133.sgf": null,
+"ggg-intermediate-134.sgf": [
+"w",
+"C4",
+{
+"3": "alive",
+"4": "alive",
+"8": "alive",
+"9": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive"
+}
+],
+"ggg-intermediate-135.sgf": [
+"b",
+"N6",
+{
+"1": "gone",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "gone",
+"11": "dead",
+"12": "dead",
+"13": "dead"
+}
+],
+"ggg-intermediate-136.sgf": [
+"w",
+"F3",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"6": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive",
+"24": "alive",
+"25": "alive",
+"26": "alive",
+"27": "alive",
+"28": "alive"
+}
+],
+"ggg-intermediate-137.sgf": null,
+"ggg-intermediate-138.sgf": [
+"b",
+"D17",
+{
+"2": "gone",
+"3": "dead",
+"4": "dead",
+"6": "dead",
+"7": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead"
+}
+],
+"ggg-intermediate-139.sgf": [
+"w",
+"E3",
+{
+"1": "alive",
+"4": "alive",
+"5": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive",
+"24": "alive",
+"25": "alive",
+"26": "alive",
+"27": "alive",
+"28": "alive",
+"29": "alive",
+"30": "alive",
+"31": "alive",
+"32": "alive",
+"33": "alive",
+"34": "alive"
+}
+],
+"ggg-intermediate-14.sgf": [
+"b",
+"O5",
+{
+"5": "gone",
+"6": "gone",
+"7": "gone",
+"8": "gone",
+"9": "gone",
+"10": "gone",
+"11": "gone",
+"12": "gone"
+}
+],
+"ggg-intermediate-140.sgf": [
+"b",
+"B6",
+{
+"1": "dead",
+"4": "dead",
+"5": "dead",
+"12": "dead",
+"19": "dead",
+"20": "dead",
+"23": "dead",
+"24": "dead"
+}
+],
+"ggg-intermediate-15.sgf": [
+"w",
+"Q6",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive"
+}
+],
+"ggg-intermediate-16.sgf": [
+"w",
+"O3",
+{
+"4": "alive",
+"7": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive"
+}
+],
+"ggg-intermediate-17.sgf": [
+"b",
+"P3",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"5": "dead",
+"6": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead"
+}
+],
+"ggg-intermediate-18.sgf": [
+"b",
+"R5",
+{
+"2": "dead",
+"4": "dead",
+"5": "dead",
+"7": "dead",
+"9": "dead",
+"11": "dead",
+"16": "gone",
+"17": "dead",
+"18": "gone",
+"19": "dead",
+"20": "gone",
+"21": "dead",
+"22": "dead",
+"23": "dead",
+"24": "dead",
+"25": "dead",
+"26": "dead",
+"27": "dead"
+}
+],
+"ggg-intermediate-19.sgf": [
+"w",
+"R5",
+{
+"5": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"11": "alive"
+}
+],
+"ggg-intermediate-20.sgf": null,
+"ggg-intermediate-21.sgf": [
+"b",
+"E2",
+{
+"1": "dead",
+"2": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead",
+"23": "dead",
+"24": "dead"
+}
+],
+"ggg-intermediate-22.sgf": [
+"b",
+"S3",
+{
+"1": "dead",
+"2": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead"
+}
+],
+"ggg-intermediate-23.sgf": [
+"w",
+"C3",
+{
+"5": "alive",
+"6": "alive",
+"7": "alive"
+}
+],
+"ggg-intermediate-24.sgf": null,
+"ggg-intermediate-25.sgf": [
+"b",
+"O4",
+{
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead"
+}
+],
+"ggg-intermediate-26.sgf": [
+"b",
+"C5",
+{
+"5": "dead",
+"6": "dead",
+"7": "gone",
+"8": "dead",
+"9": "dead",
+"10": "gone",
+"11": "gone",
+"12": "dead",
+"13": "gone",
+"14": "dead",
+"15": "dead",
+"16": "gone",
+"17": "gone",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead"
+}
+],
+"ggg-intermediate-27.sgf": null,
+"ggg-intermediate-28.sgf": null,
+"ggg-intermediate-29.sgf": [
+"b",
+"S4",
+{
+"1": "dead",
+"5": "dead",
+"6": "gone",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead",
+"16": "gone",
+"17": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead"
+}
+],
+"ggg-intermediate-30.sgf": [
+"b",
+"R3",
+{
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead"
+}
+],
+"ggg-intermediate-31.sgf": [
+"b",
+"R5",
+{
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"9": "dead",
+"13": "dead",
+"16": "dead"
+}
+],
+"ggg-intermediate-32.sgf": null,
+"ggg-intermediate-33.sgf": [
+"b",
+"G3",
+{
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead"
+}
+],
+"ggg-intermediate-34.sgf": [
+"b",
+"E4",
+{}
+],
+"ggg-intermediate-35.sgf": [
+"b",
+"E4",
+{
+"4": "dead",
+"5": "dead",
+"6": "gone",
+"7": "gone",
+"8": "gone",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "gone",
+"13": "gone",
+"14": "dead",
+"15": "dead",
+"16": "gone",
+"17": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead",
+"24": "dead",
+"25": "dead",
+"26": "dead",
+"27": "gone",
+"28": "gone",
+"29": "gone",
+"30": "dead",
+"31": "dead",
+"32": "dead",
+"33": "dead",
+"34": "dead",
+"35": "dead",
+"36": "dead",
+"37": "dead",
+"38": "dead",
+"39": "dead",
+"40": "dead",
+"41": "dead",
+"42": "gone",
+"43": "dead",
+"44": "dead",
+"45": "dead",
+"46": "dead",
+"47": "dead",
+"48": "gone",
+"49": "dead",
+"50": "dead",
+"51": "dead",
+"52": "dead"
+}
+],
+"ggg-intermediate-36.sgf": [
+"b",
+"S7",
+{
+"3": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"14": "dead"
+}
+],
+"ggg-intermediate-37.sgf": [
+"b",
+"F8",
+{
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead"
+}
+],
+"ggg-intermediate-38.sgf": [
+"w",
+"Q8",
+{
+"2": "alive"
+}
+],
+"ggg-intermediate-39.sgf": null,
+"ggg-intermediate-40.sgf": [
+"b",
+"H3",
+{
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead"
+}
+],
+"ggg-intermediate-41.sgf": null,
+"ggg-intermediate-42.sgf": [
+"b",
+"R5",
+{
+"15": "dead",
+"16": "dead",
+"19": "dead",
+"20": "dead",
+"36": "dead",
+"37": "dead",
+"40": "dead",
+"42": "dead"
+}
+],
+"ggg-intermediate-43.sgf": [
+"b",
+"J2",
+{
+"2": "dead",
+"3": "dead",
+"10": "dead"
+}
+],
+"ggg-intermediate-44.sgf": [
+"b",
+"N7",
+{
+"2": "dead",
+"3": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead",
+"23": "dead"
+}
+],
+"ggg-intermediate-45.sgf": null,
+"ggg-intermediate-46.sgf": [
+"w",
+"D4",
+{
+"2": "alive",
+"3": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive",
+"24": "alive",
+"25": "alive",
+"26": "alive",
+"27": "alive",
+"28": "alive"
+}
+],
+"ggg-intermediate-47.sgf": [
+"b",
+"R6",
+{
+"1": "dead",
+"2": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead"
+}
+],
+"ggg-intermediate-48.sgf": [
+"b",
+"D7",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead",
+"23": "dead",
+"24": "dead",
+"25": "dead"
+}
+],
+"ggg-intermediate-49.sgf": null,
+"ggg-intermediate-50.sgf": null,
+"ggg-intermediate-51.sgf": [
+"w",
+"G5",
+{
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive"
+}
+],
+"ggg-intermediate-52.sgf": [
+"b",
+"R5",
+{}
+],
+"ggg-intermediate-53.sgf": [
+"b",
+"P4",
+{
+"2": "dead",
+"3": "dead",
+"9": "dead",
+"12": "dead"
+}
+],
+"ggg-intermediate-54.sgf": null,
+"ggg-intermediate-55.sgf": null,
+"ggg-intermediate-56.sgf": null,
+"ggg-intermediate-57.sgf": null,
+"ggg-intermediate-58.sgf": null,
+"ggg-intermediate-59.sgf": [
+"b",
+"E5",
+{
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead"
+}
+],
+"ggg-intermediate-60.sgf": null,
+"ggg-intermediate-61.sgf": null,
+"ggg-intermediate-62.sgf": [
+"b",
+"C6",
+{
+"1": "gone",
+"2": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead"
+}
+],
+"ggg-intermediate-63.sgf": null,
+"ggg-intermediate-64.sgf": [
+"b",
+"S8",
+{
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead"
+}
+],
+"ggg-intermediate-65.sgf": null,
+"ggg-intermediate-66.sgf": null,
+"ggg-intermediate-67.sgf": [
+"w",
+"F4",
+{
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive"
+}
+],
+"ggg-intermediate-68.sgf": null,
+"ggg-intermediate-69.sgf": null,
+"ggg-intermediate-70.sgf": null,
+"ggg-intermediate-71.sgf": [
+"b",
+"C5",
+{
+"1": "dead",
+"4": "dead",
+"5": "dead",
+"7": "dead",
+"11": "dead"
+}
+],
+"ggg-intermediate-72.sgf": [
+"b",
+"E5",
+{
+"7": "dead",
+"8": "dead",
+"10": "dead",
+"14": "dead",
+"15": "dead"
+}
+],
+"ggg-intermediate-73.sgf": null,
+"ggg-intermediate-74.sgf": null,
+"ggg-intermediate-75.sgf": [
+"b",
+"G3",
+{
+"3": "dead",
+"5": "dead",
+"6": "dead",
+"9": "dead",
+"13": "dead",
+"14": "dead"
+}
+],
+"ggg-intermediate-76.sgf": null,
+"ggg-intermediate-77.sgf": [
+"b",
+"B6",
+{
+"3": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"13": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead"
+}
+],
+"ggg-intermediate-78.sgf": [
+"b",
+"D4",
+{
+"3": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead"
+}
+],
+"ggg-intermediate-79.sgf": [
+"b",
+"B2",
+{
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead"
+}
+],
+"ggg-intermediate-80.sgf": [
+"w",
+"E5",
+{
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"15": "alive",
+"16": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive",
+"24": "alive"
+}
+],
+"ggg-intermediate-81.sgf": [
+"b",
+"C5",
+{
+"5": "dead",
+"6": "dead",
+"8": "dead",
+"9": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"22": "dead",
+"23": "dead",
+"25": "dead",
+"26": "dead",
+"27": "dead"
+}
+],
+"ggg-intermediate-82.sgf": [
+"b",
+"E6",
+{
+"2": "dead",
+"3": "dead",
+"19": "dead",
+"20": "dead",
+"21": "dead",
+"22": "dead",
+"23": "dead",
+"24": "dead",
+"26": "dead",
+"27": "dead",
+"28": "dead",
+"29": "dead",
+"30": "dead",
+"31": "dead",
+"32": "dead",
+"33": "dead",
+"34": "dead",
+"35": "dead",
+"36": "dead",
+"37": "dead",
+"38": "dead"
+}
+],
+"ggg-intermediate-83.sgf": null,
+"ggg-intermediate-84.sgf": [
+"w",
+"K4",
+{
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive"
+}
+],
+"ggg-intermediate-85.sgf": null,
+"ggg-intermediate-86.sgf": null,
+"ggg-intermediate-87.sgf": [
+"b",
+"O4",
+{
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"5": "dead",
+"6": "dead",
+"7": "dead",
+"8": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "dead",
+"14": "dead",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead"
+}
+],
+"ggg-intermediate-88.sgf": [
+"w",
+"E3",
+{
+"1": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive",
+"24": "alive",
+"25": "alive",
+"26": "alive"
+}
+],
+"ggg-intermediate-89.sgf": [
+"w",
+"F4",
+{
+"1": "alive",
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive"
+}
+],
+"ggg-intermediate-90.sgf": null,
+"ggg-intermediate-91.sgf": [
+"w",
+"D5",
+{
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"18": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive",
+"22": "alive",
+"23": "alive",
+"24": "alive",
+"25": "alive",
+"26": "alive",
+"27": "alive",
+"28": "alive"
+}
+],
+"ggg-intermediate-92.sgf": [
+"w",
+"Q3",
+{
+"1": "alive",
+"2": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"17": "alive",
+"19": "alive",
+"20": "alive",
+"21": "alive",
+"23": "alive",
+"24": "alive"
+}
+],
+"ggg-intermediate-93.sgf": [
+"w",
+"A5",
+{
+"1": "alive",
+"2": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive"
+}
+],
+"ggg-intermediate-94.sgf": [
+"b",
+"S3",
+{
+"1": "dead",
+"2": "dead",
+"6": "dead",
+"9": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead"
+}
+],
+"ggg-intermediate-95.sgf": null,
+"ggg-intermediate-96.sgf": [
+"w",
+"L5",
+{
+"3": "alive",
+"4": "alive",
+"5": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"9": "alive",
+"10": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive"
+}
+],
+"ggg-intermediate-97.sgf": [
+"b",
+"R5",
+{
+"1": "dead",
+"2": "dead",
+"3": "dead",
+"4": "dead",
+"6": "gone",
+"7": "gone",
+"8": "dead",
+"10": "dead",
+"11": "dead",
+"12": "dead",
+"13": "gone",
+"14": "gone",
+"15": "dead",
+"16": "dead",
+"17": "dead",
+"18": "dead",
+"19": "dead",
+"20": "dead"
+}
+],
+"ggg-intermediate-98.sgf": [
+"w",
+"C5",
+{
+"2": "alive",
+"3": "alive",
+"4": "alive",
+"6": "alive",
+"7": "alive",
+"8": "alive",
+"10": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive",
+"18": "alive",
+"19": "alive"
+}
+],
+"ggg-intermediate-99.sgf": [
+"w",
+"P4",
+{
+"1": "alive",
+"2": "alive",
+"4": "alive",
+"6": "alive",
+"7": "alive",
+"11": "alive",
+"12": "alive",
+"13": "alive",
+"14": "alive",
+"15": "alive",
+"16": "alive"
+}
+]
+}

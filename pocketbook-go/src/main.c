@@ -3,6 +3,7 @@
 #include "go.h"
 #include "lessons.h"
 #include "problems.h"
+#include "explain.h"
 #include "weak.h"
 #include <dirent.h>
 #include <inkview.h>
@@ -21,13 +22,13 @@
 #define THINK_LIMIT 60          /* секунд на хід, далі швидкий режим */
 #endif
 
-enum { S_GAME, S_MENU, S_NEW, S_LESSONS, S_LESSON, S_PACKS, S_PROBLEM, S_GAMES, S_REVIEW, S_STATS };
+enum { S_GAME, S_MENU, S_NEW, S_LESSONS, S_LESSON, S_PACKS, S_PROBLEM, S_GAMES, S_REVIEW, S_STATS, S_GRID, S_EXPLAIN };
 enum { ASK_NOTHING, ASK_MOVE, ASK_HINT, ASK_DEAD, ASK_ESTIMATE };
 enum {
     B_PASS = 1, B_UNDO, B_HINT, B_ESTIMATE, B_MENU, B_RESUME, B_FINISH, B_NEW, B_CONTINUE, B_LESSONS, B_SAVE,
     B_RESIGN, B_CONFIRM, B_ATARI, B_EXIT, B_START, B_PREV, B_NEXT, B_LIST, B_PACKS, B_GAMES, B_STATS,
     B_PAGE_BACK, B_PAGE_NEXT, B_RETRY, B_PHINT, B_PPREV, B_PNEXT, B_REVIEW, B_BACK10, B_BACK1, B_FWD1, B_FWD10,
-    B_PLAY_HERE,
+    B_PLAY_HERE, B_EXPLAIN, B_GRID, B_EX_CLOSE, B_EX_BACK, B_EX_NEXT, B_CELLS_BACK, B_CELLS_NEXT,
     B_MODE = 100, B_SIZE = 200, B_COLOR = 300, B_LEVEL = 400, B_HANDICAP = 500, B_LESSON = 600, B_KOMI = 700,
     B_ENTRY = 800
 };
@@ -37,7 +38,7 @@ typedef struct { int x, y, cell, size, left, top, cols, rows; } Grid;   /* x, y:
 
 static int W, H, screen = S_GAME, updates;
 static ifont *f_small, *f_text, *f_bold, *f_big;
-static Button buttons[48];
+static Button buttons[200];
 static int button_count;
 static Grid grid;
 
@@ -65,6 +66,10 @@ static Board pboard;
 static int pack_id, pindex, pnode, plast, phint, phinted, pstate, builtin;
 static char ptext[512], pack_title[120], pack_key[40], *psolved;
 enum { P_PLAY, P_SOLVED, P_FAILED, P_BROKEN };
+static int pfailed, pstray = GO_NONE, asked_explain;     /* де помилка; чи вже попередили, що буде відповідь */
+static Page *ex; static int ex_count, ex_at;
+#define CELLS 140
+static int cells_page;
 
 static int lesson, step, solved;
 static Board lboard;
@@ -518,18 +523,68 @@ static void draw_problem(void)
     text(u(60), u(10), u(760), u(100), s, f_big, INK, ALIGN_LEFT | VALIGN_MIDDLE);
     snprintf(s, sizeof s, "Розв'язано: %d", done);
     text(u(830), u(10), u(520), u(100), s, f_text, INK, ALIGN_RIGHT | VALIGN_MIDDLE);
-    text(u(60), u(105), W - u(120), u(60), pack_title, f_small, DARK, ALIGN_LEFT | VALIGN_MIDDLE);
+    text(u(60), u(105), u(760), u(60), pack_title, f_small, DARK, ALIGN_LEFT | VALIGN_MIDDLE);
+    if (psolved[pindex] != '0') text(u(830), u(105), u(520), u(60), psolved[pindex] == '1' ? "Цю вже розв'язано" : "Цю пройдено з підказкою",
+                                     f_small, INK, ALIGN_RIGHT | VALIGN_MIDDLE);
     FillArea(0, u(172), W, 2, INK);
-    int bottom = H - u(144), line = u(190), top = u(180);
+    int bottom = H - u(280), line = u(200), top = u(180);
     if (pstate != P_BROKEN) {
         draw_part(&pboard, u(30), top, W - u(30), bottom - line - top, prob.left, prob.top, prob.right, prob.bottom);
         if (plast >= 0 && pboard.at[plast]) mark_last(&pboard, plast);
         if (phint >= 0) mark(phint, grid.cell / 5, INK, 1);
     }
-    text(u(40), bottom - line, W - u(80), line, ptext, pstate == P_SOLVED ? f_bold : f_text, INK, ALIGN_CENTER | VALIGN_MIDDLE);
-    const char *n[] = { "До списку", "Заново", "Підказка", "Назад", "Далі" };
-    int id[] = { B_PACKS, B_RETRY, B_PHINT, B_PPREV, B_PNEXT };
-    button_row(bottom, 5, n, id);
+    text(u(40), bottom - line, W - u(80), line, ptext, strlen(ptext) > 230 ? f_small : pstate == P_SOLVED ? f_bold : f_text,
+         INK, ALIGN_CENTER | VALIGN_MIDDLE);
+    const char *a[] = { "Підказка", "Пояснення", "Заново" }; int ai[] = { B_PHINT, B_EXPLAIN, B_RETRY };
+    button_row(bottom, 3, a, ai);
+    const char *b[] = { "Усі задачі", "Назад", "Далі" }; int bi[] = { B_GRID, B_PPREV, B_PNEXT };
+    button_row(H - u(144), 3, b, bi);
+}
+
+static void draw_grid(void)
+{
+    char s[160];
+    int pages = (pack.count + CELLS - 1) / CELLS, w = (W - u(100)) / 10, h = u(102);
+    title(pack_title);
+    for (int i = cells_page * CELLS, k = 0; i < pack.count && k < CELLS; i++, k++) {
+        int x = u(50) + k % 10 * w, y = u(165) + k / 10 * h, bw = w - u(10), bh = h - u(10);
+        int full = psolved[i] == '1', half = psolved[i] == '2';
+        FillArea(x, y, bw, bh, INK);
+        if (!full) { int e = i == pindex ? u(8) : 2; FillArea(x + e, y + e, bw - 2 * e, bh - 2 * e, half ? SOFT : PAPER); }
+        snprintf(s, sizeof s, "%d", i + 1);
+        text(x, y, bw, bh, s, i == pindex ? f_bold : f_text, full ? PAPER : INK, ALIGN_CENTER | VALIGN_MIDDLE);
+        if (button_count < (int)(sizeof buttons / sizeof *buttons)) buttons[button_count++] = (Button){ x, y, bw, bh, B_ENTRY + i };
+    }
+    text(u(40), H - u(255), W - u(80), u(100), "Чорні клітинки: розв'язано. Сірі: з підказкою або поясненням, варто повторити.",
+         f_small, DARK, ALIGN_CENTER | VALIGN_MIDDLE);
+    if (pages > 1) {
+        const char *n[] = { "До збірок", "Попередні", "Наступні" }; int id[] = { B_PACKS, B_CELLS_BACK, B_CELLS_NEXT };
+        button_row(H - u(144), 3, n, id);
+    } else { const char *n[] = { "До збірок", "Меню" }; int id[] = { B_PACKS, B_MENU }; button_row(H - u(144), 2, n, id); }
+}
+
+/* Діаграма, як у книжках: ходи пронумеровано, захоплені камені лишаються на місці. */
+static void draw_explain(void)
+{
+    char s[40];
+    const Page *g = &ex[ex_at];
+    text(u(60), u(10), u(1060), u(100), g->title, f_bold, INK, ALIGN_LEFT | VALIGN_MIDDLE);
+    snprintf(s, sizeof s, "%d/%d", ex_at + 1, ex_count);
+    text(u(1130), u(10), u(220), u(100), s, f_text, INK, ALIGN_RIGHT | VALIGN_MIDDLE);
+    FillArea(0, u(118), W, 2, INK);
+    int bottom = H - u(144), words = u(640), top = u(125);
+    draw_part(&g->base, u(30), top, W - u(30), bottom - words - top, prob.left, prob.top, prob.right, prob.bottom);
+    for (int i = g->count - 1; i >= 0; i--) {              /* перший хід у точку малюємо останнім */
+        int p = g->move[i], k = grid.cell / 2;
+        if (p < 0) continue;
+        stone(gx(p), gy(p), grid.cell * 47 / 100, g->color[i]);
+        snprintf(s, sizeof s, "%d", g->first + i);
+        text(gx(p) - k, gy(p) - k, 2 * k, 2 * k, s, grid.cell >= u(80) ? f_text : f_small, g->color[i] == BLACK_STONE ? PAPER : INK,
+             ALIGN_CENTER | VALIGN_MIDDLE);
+    }
+    text(u(60), bottom - words + u(10), W - u(120), words - u(30), g->text, explain_rows(g->text, 42) <= 10 ? f_text : f_small, INK, ALIGN_LEFT | VALIGN_TOP);
+    const char *n[] = { "До задачі", "Назад", "Далі" }; int id[] = { B_EX_CLOSE, B_EX_BACK, B_EX_NEXT };
+    button_row(bottom, 3, n, id);
 }
 
 static void draw_review(void)
@@ -592,6 +647,8 @@ static void redraw(int full)
     case S_GAMES: draw_entries("Мої партії", "Тут з'являться завершені та збережені партії. Можна також скопіювати чужі файли SGF у папку Go на рідері."); break;
     case S_REVIEW: draw_review(); break;
     case S_STATS: draw_stats(); break;
+    case S_GRID: draw_grid(); break;
+    case S_EXPLAIN: draw_explain(); break;
     }
     if (full || ++updates >= 24) { updates = 0; FullUpdate(); }   /* прибирає сліди e-ink */
     else PartialUpdate(0, 0, W, H);
@@ -948,6 +1005,30 @@ static void read_folder(const char *dir, int games)
     if (n >= 0) free(e);
 }
 
+/* Файл, де зберігається поступ збірки. */
+static void progress_key(int i, char *out, size_t n)
+{
+    unsigned h = 5381;
+    const char *base = i < BANK_LEVELS ? "bank" : strrchr(entries[i].path, '/');
+    for (const char *c = base; *c; c++) h = h * 33 ^ (unsigned char)*c;
+    snprintf(out, n, "tasks-%08x%d.txt", h, i < BANK_LEVELS ? i : 0);
+}
+
+static void add_progress(void)
+{
+    char key[40];
+    for (int i = 0; i < entry_count; i++) {
+        progress_key(i, key, sizeof key);
+        FILE *f = fopen(path_of("/system/go-game", key), "r");
+        int at, done = 0, all = 0, ch;
+        if (!f) continue;
+        if (fscanf(f, "%d ", &at) == 1) while ((ch = fgetc(f)) >= '0' && ch <= '2') { all++; done += ch == '1'; }
+        fclose(f);
+        size_t k = strlen(entries[i].title);
+        if (all) snprintf(entries[i].title + k, sizeof entries->title - k, "   %d з %d", done, all);
+    }
+}
+
 static void open_list(int which)
 {
     entry_count = page = 0;
@@ -957,6 +1038,7 @@ static void open_list(int which)
         for (int i = 0; i < GGG_LEVELS; i++) add_entry(ggg_files[i], ggg_names[i]);
 #endif
         read_folder("/Go/problems", 0);
+        add_progress();
     } else read_folder("/Go", 1);
     go_to(which);
 }
@@ -976,7 +1058,7 @@ static void open_problem(int index)
 {
     pindex = (index + pack.count) % pack.count;
     problem_free(&prob);
-    pnode = phinted = 0; plast = phint = GO_NONE; pstate = P_PLAY;
+    pnode = phinted = pfailed = asked_explain = 0; plast = phint = pstray = GO_NONE; pstate = P_PLAY;
     /* вбудовані задачі всі в одному куті, тож повертаємо їх по-різному */
     if (problem_load(&prob, &pack, pindex, builtin ? pindex * 5 % 8 : 0)) {
         pstate = P_BROKEN;
@@ -984,9 +1066,8 @@ static void open_problem(int index)
         return;
     }
     pboard = prob.start;
-    const char *t = prob.nodes[0].text, *c = t;
-    while (c && *c && (*c & 0xfe) != 0xd0) c++;       /* чи є кирилиця в умові */
-    if (c && *c && strlen(t) < 200) snprintf(ptext, sizeof ptext, "%s", t);
+    const char *t = prob.nodes[0].text;
+    if (has_cyrillic(t) && strlen(t) < sizeof ptext) snprintf(ptext, sizeof ptext, "%s", t);
     else snprintf(ptext, sizeof ptext, "Ходять %s. Знайдіть найкращий хід", pboard.turn == BLACK_STONE ? "чорні" : "білі");
 }
 
@@ -1003,10 +1084,9 @@ static int open_pack(int i)
     if (inside ? collection_text(&pack, inside) : collection_open(&pack, entries[i].path)) return -1;
     pack_id = i;
     snprintf(pack_title, sizeof pack_title, "%s", entries[i].title);
-    unsigned h = 5381;
-    const char *base = builtin ? "bank" : strrchr(entries[i].path, '/');
-    for (const char *c = base; *c; c++) h = h * 33 ^ (unsigned char)*c;
-    snprintf(pack_key, sizeof pack_key, "tasks-%08x%d.txt", h, builtin ? i : 0);
+    char *count = strstr(pack_title, "   ");               /* без лічильника «12 з 113» */
+    if (count) *count = 0;
+    progress_key(i, pack_key, sizeof pack_key);
     psolved = malloc(pack.count + 1);
     if (!psolved) return -1;
     memset(psolved, '0', pack.count);
@@ -1015,7 +1095,7 @@ static int open_pack(int i)
     FILE *f = fopen(path_of("/system/go-game", pack_key), "r");
     if (f) {
         if (fscanf(f, "%d ", &at) != 1 || at < 0 || at >= pack.count) at = 0;
-        for (int k = 0, ch; k < pack.count && ((ch = fgetc(f)) == '0' || ch == '1'); k++) psolved[k] = ch;
+        for (int k = 0, ch; k < pack.count && ((ch = fgetc(f)) >= '0' && ch <= '2'); k++) psolved[k] = ch;
         fclose(f);
     }
     for (int k = 0; k < pack.count && psolved[at] == '1'; k++) at = (at + 1) % pack.count;
@@ -1034,22 +1114,55 @@ static void put_node(int n)
 static void solved_now(void)
 {
     pstate = P_SOLVED;
-    snprintf(ptext, sizeof ptext, phinted ? "Правильно, але з підказкою. Спробуйте потім без неї" : "Правильно!");
+    char end[400];
+    explain_end(&prob, pnode, end, sizeof end);
+    if (!strncmp(end, "Правильно", strlen("Правильно")) || !strncmp(end, "Теж правильно", strlen("Теж правильно"))) snprintf(ptext, sizeof ptext, "%s", end);
+    else snprintf(ptext, sizeof ptext, "Правильно! %s", end);
+    if (phinted) snprintf(ptext + strlen(ptext), sizeof ptext - strlen(ptext), " Потім спробуйте без підказки.");
     if (!phinted) psolved[pindex] = '1';
+    else if (psolved[pindex] == '0') psolved[pindex] = '2';
     save_progress();
 }
 
-/* Пояснення автора, перекладене в кілька типових фраз. */
-static const char *why_wrong(int n)
+/* Коротко, чому не вийшло: слова автора, якщо вони є далі в гілці. */
+static void why_wrong(int n)
 {
+    static const char *const en[][2] = { { " ko", "Так буде лише ко, а можна краще." }, { "seki", "Так буде секі, а можна краще." },
+                                         { "better", "Можна краще." } };
+    char end[400] = "";
     for (; n; n = prob.nodes[n].child) {
         const char *t = prob.nodes[n].text;
-        if (!t) continue;
-        if (strcasestr(t, " ko")) return "Так буде лише ко, а можна краще. Натисніть «Заново»";
-        if (strcasestr(t, "seki")) return "Так буде секі, а можна краще. Натисніть «Заново»";
-        if (strcasestr(t, "better")) return "Можна краще. Натисніть «Заново»";
+        if (has_cyrillic(t) && strlen(t) < sizeof end) { snprintf(end, sizeof end, "%s", t); break; }
+        for (int i = 0; t && i < 3 && !end[0]; i++) if (strcasestr(t, en[i][0])) snprintf(end, sizeof end, "%s", en[i][1]);
+        if (end[0]) break;
+        if (!prob.nodes[n].child) { explain_end(&prob, n, end, sizeof end); if (!has_cyrillic(end)) end[0] = 0; }
     }
-    return "Не вийшло. Натисніть «Заново»";
+    snprintf(ptext, sizeof ptext, "%s Чому так, покаже «Пояснення»", end[0] ? end : "Не вийшло.");
+}
+
+static void open_explain(void)
+{
+    if (pstate == P_BROKEN) return;
+    if (pstate == P_PLAY && psolved[pindex] != '1' && !asked_explain) {
+        asked_explain = 1;
+        snprintf(ptext, sizeof ptext, "Пояснення покаже відповідь. Щоб відкрити, натисніть «Пояснення» ще раз");
+        redraw(0);
+        return;
+    }
+    free(ex);
+    ex_count = explain_build(&prob, pfailed, pstray, &ex);
+    if (!ex_count) return;
+    if (pstate != P_SOLVED) phinted = 1;
+    if (psolved[pindex] == '0') { psolved[pindex] = '2'; save_progress(); }
+    ex_at = 0;
+    go_to(S_EXPLAIN);
+}
+
+static void turn_page(int d)
+{
+    if (ex_at + d < 0 || ex_at + d >= ex_count) return;
+    ex_at += d;
+    redraw(1);
 }
 
 static void tap_problem(int x, int y)
@@ -1062,8 +1175,8 @@ static void tap_problem(int x, int y)
         phint = GO_NONE;
         if (!n) {
             board_play(&pboard, p); plast = p;
-            pstate = P_FAILED;
-            snprintf(ptext, sizeof ptext, "Цей хід не веде до мети. Натисніть «Заново»");
+            pstate = P_FAILED; pfailed = pnode; pstray = p;
+            snprintf(ptext, sizeof ptext, "Цей хід не веде до мети. Чому так, покаже «Пояснення»");
         } else {
             put_node(n);
             if (prob.nodes[n].right) solved_now();
@@ -1071,7 +1184,7 @@ static void tap_problem(int x, int y)
                 int good = prob.nodes[n].good, r = problem_reply(&prob, n);
                 if (r) put_node(r);
                 if (r && prob.nodes[r].right) solved_now();
-                else if (!good) { pstate = P_FAILED; snprintf(ptext, sizeof ptext, "%s", why_wrong(n)); }
+                else if (!good) { pstate = P_FAILED; pfailed = n; why_wrong(n); }
                 else snprintf(ptext, sizeof ptext, "Добре! Продовжуйте");
             }
         }
@@ -1132,6 +1245,7 @@ static void press(int id)
 {
     if (id >= B_ENTRY) {
         int i = id - B_ENTRY;
+        if (screen == S_GRID) { open_problem(i); save_progress(); go_to(S_PROBLEM); return; }
         if (screen == S_PACKS) {
             if (!open_pack(i)) { go_to(S_PROBLEM); return; }
             snprintf(entries[i].title, sizeof entries->title, "Не вдалося прочитати цю збірку");
@@ -1208,6 +1322,13 @@ static void press(int id)
     case B_PAGE_NEXT: page = (page + 1) % page_count(); redraw(1); break;
     case B_RETRY: open_problem(pindex); redraw(0); break;
     case B_PHINT: problem_hint(); break;
+    case B_EXPLAIN: open_explain(); break;
+    case B_EX_CLOSE: go_to(S_PROBLEM); break;
+    case B_EX_BACK: turn_page(-1); break;
+    case B_EX_NEXT: turn_page(1); break;
+    case B_GRID: cells_page = pindex / CELLS; go_to(S_GRID); break;
+    case B_CELLS_BACK: if (cells_page) { cells_page--; redraw(1); } break;
+    case B_CELLS_NEXT: if ((cells_page + 1) * CELLS < pack.count) { cells_page++; redraw(1); } break;
     case B_PPREV: open_problem(pindex - 1); save_progress(); redraw(1); break;
     case B_PNEXT: open_problem(pindex + 1); save_progress(); redraw(1); break;
     case B_REVIEW: record = game; show_move(record.count); go_to(S_REVIEW); break;
@@ -1269,6 +1390,7 @@ static int handler(int type, int a, int b)
         if (a == IV_KEY_BACK || a == IV_KEY_MENU) { notice[0] = 0; go_to(screen == S_GAME ? S_MENU : S_GAME); return 1; }
         if (screen == S_LESSON && (a == IV_KEY_NEXT || a == IV_KEY_PREV)) { lesson_step(a == IV_KEY_NEXT ? 1 : -1); return 1; }
         if (screen == S_REVIEW && (a == IV_KEY_NEXT || a == IV_KEY_PREV)) { press(a == IV_KEY_NEXT ? B_FWD1 : B_BACK1); return 1; }
+        if (screen == S_EXPLAIN && (a == IV_KEY_NEXT || a == IV_KEY_PREV)) { turn_page(a == IV_KEY_NEXT ? 1 : -1); return 1; }
         if (screen == S_PROBLEM && (a == IV_KEY_NEXT || a == IV_KEY_PREV)) { press(a == IV_KEY_NEXT ? B_PNEXT : B_PPREV); return 1; }
         break;
     case EVT_EXIT: engine_stop(); break;

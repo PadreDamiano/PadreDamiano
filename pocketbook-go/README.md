@@ -8,6 +8,8 @@
 - підрахунок із позначенням мертвих груп (японські правила, комі 6,5);
 - оцінка позиції, до трьох варіантів підказки, попередження про атарі;
 - 10 коротких уроків і задачі: 298 вбудованих та 420 у папці `Go/problems`;
+- «Пояснення» до кожної задачі: пронумерований розв'язок, розбір вашої помилки й «чому не сюди» для інших ходів;
+- «Усі задачі»: сітка номерів, де видно, що вже розв'язано;
 - розбір своїх і чужих партій SGF, «Грати звідси»;
 - статистика перемог;
 - автозбереження після кожного ходу.
@@ -41,7 +43,7 @@ SDK: гілка `6.5` у https://github.com/pocketbook/SDK_6.3.0. Код GNU Go 
 й звіряє контрольну суму. Для `host` потрібні gcc, make, libfreetype-dev, pkg-config і шрифти DejaVu.
 
 `src/go.c` правила й рахунок, `src/engine.c` зв'язок із GNU Go, `src/lessons.c` уроки,
-`src/problems.c` задачі, `src/main.c` екрани.
+`src/problems.c` задачі, `src/explain.c` пояснення до них, `src/main.c` екрани.
 
 ## Ліцензія
 
@@ -49,7 +51,9 @@ SDK: гілка `6.5` у https://github.com/pocketbook/SDK_6.3.0. Код GNU Go 
 і задачі з [ko-toolbox/tsumego.koplugin](https://github.com/ko-toolbox/tsumego.koplugin) (GPL-3.0).
 
 Окремі файли `dist/Go/problems/ggg-*.sgf`: [Go Game Guru](https://github.com/gogameguru/go-problems),
-David Ormerod і An Younggil, CC BY-NC-SA 4.0, тобто лише некомерційне використання. Задачі об'єднано в три файли без змін змісту.
+David Ormerod і An Younggil, CC BY-NC-SA 4.0, тобто лише некомерційне використання. Задачі об'єднано в три файли, коментарі
+перекладено українською (`tools/ggg_uk.tsv`, та сама ліцензія), додано мету задачі й підсумки гілок без коментаря,
+визначені рушієм GNU Go (`tools/ggg_goals.py`). Складає файли `tools/make_ggg.py`.
 
 Для себе ці задачі можна вбудувати в саму програму: `tools/build.sh arm personal`, результат у
 `build/arm/personal/Go.app`. Поширювати такий файл не можна: ліцензії GPLv3 і CC BY-NC-SA несумісні.
