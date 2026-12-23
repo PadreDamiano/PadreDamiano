@@ -6,7 +6,9 @@
 
 enum { ENGINE_IDLE, ENGINE_WAIT, ENGINE_DONE, ENGINE_FAIL };
 
-/* Надсилає всю позицію заново і команду cmd. 0 = надіслано. */
+#define ENGINE_REPLY 8192
+
+/* Надсилає всю позицію заново і команди cmd, розділені ';'. Відповіді розділено '|'. 0 = надіслано. */
 int  engine_ask(const Game *g, int level, const char *cmd);
 int  engine_poll(char *reply, size_t n);
 int  engine_busy(void);

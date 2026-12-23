@@ -1,7 +1,7 @@
 press Меню
 press Нова гра
 press Удвох
-nosee Рівень комп'ютера
+nosee Рівень: 1
 press 9×9
 press Без
 press Почати

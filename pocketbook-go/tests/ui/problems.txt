@@ -1,0 +1,37 @@
+press Меню
+press Задачі
+see Легкі: 1 хід
+see Go Game Guru: легкі (140)
+see папку Go/problems
+shot OUT/packs.pgm
+press Легкі: 1 хід
+see Задача 1/113
+see Чорні починають
+shot OUT/problem1.pgm
+press Підказка
+press Далі
+see Задача 2/113
+press Назад
+see Задача 1/113
+see Розв'язано: 0
+press Назад
+see Задача 113/113
+press До списку
+press Go Game Guru: легкі (140)
+see Задача 1/140
+press Далі
+press Далі
+see Задача 3/140
+see Ходять чорні
+# хибний хід: рідер відповідає спростуванням
+cell S1
+see лише ко
+press Заново
+cell T1
+see Продовжуйте
+cell R2
+see Продовжуйте
+cell R3
+see Правильно!
+see Розв'язано: 1
+quit

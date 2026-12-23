@@ -1,0 +1,44 @@
+# чужа партія з папки Go
+press Меню
+press Мої партії
+press Demo
+see Lee
+see 0 з 6
+press +1
+see 1 з 6
+press +10
+see 6 з 6
+see Білі виграли: суперник здався
+press -1
+press -1
+press Підказка
+idle
+see Підказка:
+shot OUT/review.pgm
+press Оцінка
+idle
+see Приблизна оцінка
+press Грати звідси
+idle
+see Ваш хід
+see Хід 4
+press Оцінка
+idle
+see Приблизна оцінка
+shot OUT/estimate.pgm
+press Меню
+press Нова гра
+press Комп'ютер
+press 7,5
+press Почати
+idle
+press Меню
+press Мої партії
+see 20
+press Меню
+press Статистика
+see Разом
+press Меню
+press Попереджати
+see атарі: ні
+press Вихід

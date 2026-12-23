@@ -13,9 +13,10 @@
 int gnugo_main(int argc, char **argv);
 
 static pid_t pid;
-static int to = -1, from = -1, serial, busy;
+static int to = -1, from = -1, serial, first_id, busy;
 static char buf[16384];
-static size_t used;
+static size_t used, got;
+static char answer[ENGINE_REPLY];
 
 int engine_child(void)
 {
@@ -60,18 +61,27 @@ static int start(void)
 
 int engine_ask(const Game *g, int level, const char *cmd)
 {
-    static char msg[GO_MAX_MOVES * 16 + 512];
+    static char msg[GO_MAX_MOVES * 16 + GO_POINTS * 12 + 512];
     char name[8];
     if (busy) engine_stop();
     if (start()) return -1;
-    int n = sprintf(msg, "boardsize %d\nclear_board\nkomi %.1f\nlevel %d\n", g->size, game_komi(g), level);
+    int n = sprintf(msg, "boardsize %d\nclear_board\nkomi %.1f\nlevel %d\n", g->size, g->komi, level);
     if (g->handicap) n += sprintf(msg + n, "fixed_handicap %d\n", g->handicap);
-    int color = g->handicap ? WHITE_STONE : BLACK_STONE;
+    else for (int p = 0; p < g->size * g->size; p++) {
+        if (!g->start.at[p]) continue;
+        point_name(g->size, p, name);
+        n += sprintf(msg + n, "play %c %s\n", g->start.at[p] == BLACK_STONE ? 'b' : 'w', name);
+    }
+    int color = g->start.turn;
     for (int i = 0; i < g->count; i++, color = OTHER(color)) {
         point_name(g->size, g->moves[i], name);
         n += sprintf(msg + n, "play %c %s\n", color == BLACK_STONE ? 'b' : 'w', name);
     }
-    n += sprintf(msg + n, "%d %s\n", ++serial, cmd);
+    first_id = serial + 1;
+    got = 0; answer[0] = 0;
+    char list[160];
+    snprintf(list, sizeof list, "%s", cmd);
+    for (char *c = strtok(list, ";"); c; c = strtok(NULL, ";")) n += sprintf(msg + n, "%d %s\n", ++serial, c);
     used = 0;
     for (int off = 0; off < n;) {
         ssize_t w = write(to, msg + off, n - off);
@@ -105,12 +115,16 @@ int engine_poll(char *reply, size_t n)
         while (*p == '\n') p++;
         if (*p == '?') { engine_stop(); return ENGINE_FAIL; }
         int id = 0, off = 0;
-        if (sscanf(p, "=%d%n", &id, &off) == 1 && id == serial) {
+        if (sscanf(p, "=%d%n", &id, &off) == 1 && id >= first_id) {
             p += off;
             while (*p == ' ') p++;
-            snprintf(reply, n, "%s", p);
-            busy = 0; used = 0;
-            return ENGINE_DONE;
+            got += snprintf(answer + got, sizeof answer - got, "%s%s", id > first_id ? "|" : "", p);
+            if (got >= sizeof answer) got = sizeof answer - 1;
+            if (id == serial) {
+                snprintf(reply, n, "%s", answer);
+                busy = 0; used = 0;
+                return ENGINE_DONE;
+            }
         }
         p = end + 2;
     }

@@ -2,12 +2,16 @@
 #include "go.h"
 #include "engine.h"
 #include "lessons.h"
+#include "problems.h"
+#include "weak.h"
+#include <time.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 #include <unistd.h>
 
-static int fails, checks;
+static int fails, checks, asks;
+static double spent, slowest;
 #define OK(c, ...) do { checks++; if (!(c)) { fails++; printf("FAIL %d: ", __LINE__); printf(__VA_ARGS__); puts(""); } } while (0)
 
 static int P(int size, const char *s) { return point_parse(size, s); }
@@ -16,7 +20,14 @@ static int ask(const Game *g, int level, const char *cmd, char *r, size_t n)
 {
     if (engine_ask(g, level, cmd)) return ENGINE_FAIL;
     int s;
-    while ((s = engine_poll(r, n)) == ENGINE_WAIT) usleep(2000);
+    struct timespec a, b;
+    clock_gettime(CLOCK_MONOTONIC, &a);
+    while ((s = engine_poll(r, n)) == ENGINE_WAIT) usleep(500);
+    clock_gettime(CLOCK_MONOTONIC, &b);
+    if (strstr(cmd, "genmove")) {
+        double t = b.tv_sec - a.tv_sec + (b.tv_nsec - a.tv_nsec) / 1e9;
+        spent += t; asks++; if (t > slowest) slowest = t;
+    }
     return s;
 }
 
@@ -73,6 +84,71 @@ static void lesson_check(void)
     }
 }
 
+/* Проходить усі гілки: ходи законні; «good» завжди доводить до розв'язку. */
+static int walk(const Problem *p, int n, Board b, const char *name, int idx)
+{
+    int leaves = 0;
+    for (int c = p->nodes[n].child; c; c = p->nodes[c].next) {
+        Board t = b;
+        t.turn = p->nodes[c].color;
+        int r = board_play(&t, p->nodes[c].move);
+        if (r < 0) { char m[8]; point_name(b.size, p->nodes[c].move, m); printf("  %s %d: незаконний хід %s у гілці\n", name, idx + 1, m); leaves -= 100000; continue; }
+        leaves += p->nodes[c].right + walk(p, c, t, name, idx);
+    }
+    return leaves;
+}
+
+static void pack_check(Collection *c, const char *name, int turns)
+{
+    int bad = 0, tree_bad = 0;
+    for (int i = 0; i < c->count; i++) for (int turn = 0; turn < turns; turn++) {
+        Problem p;
+        if (problem_load(&p, c, i, turn)) { printf("  %s %d: не читається\n", name, i + 1); bad++; continue; }
+        Board b = p.start;
+        for (int q = 0; q < b.size * b.size; q++) if (b.at[q]) { int l; board_chain(&b, q, 0, &l); if (!l) { printf("  %s %d: камінь без дихання\n", name, i + 1); bad++; break; } }
+        if (walk(&p, 0, b, name, i) <= 0) tree_bad++;
+        /* розв'язуємо так, як це робить екран: гравець іде хорошими ходами */
+        int n = 0, solved = 0;
+        for (int guard = 0; guard < 200 && !solved; guard++) {
+            int m = 0;
+            for (int k = p.nodes[n].child; k; k = p.nodes[k].next) if (p.nodes[k].good) { m = k; break; }
+            if (!m) break;
+            int same = problem_child(&p, n, p.nodes[m].move);
+            b.turn = p.nodes[same].color;
+            if (p.nodes[same].move < 0 || board_play(&b, p.nodes[same].move) < 0) break;
+            n = same;
+            if (p.nodes[n].right) { solved = 1; break; }
+            if (!(n = problem_reply(&p, n))) break;
+            b.turn = p.nodes[n].color;
+            if (board_play(&b, p.nodes[n].move) < 0) break;
+            solved = p.nodes[n].right;
+        }
+        if (!solved) { printf("  %s %d: не розв'язується\n", name, i + 1); bad++; }
+        problem_free(&p);
+    }
+    OK(bad == 0, "%s: %d", name, bad);
+    printf("%s: %d задач, усі розв'язуються: %s, гілок із незаконними ходами: %d\n", name, c->count, bad ? "ні" : "так", tree_bad);
+}
+
+static void levels(int a, int b, int games, int size)
+{
+    int won = 0; long total = 0;
+    for (int k = 0; k < games; k++) {
+        Game g; char r[4096]; int A = k % 2 ? WHITE_STONE : BLACK_STONE;
+        game_init(&g, size, MODE_ENGINE, 1, 5, 0);
+        int res = 0;
+        while (!game_over(&g) && g.count < 500) {
+            int lv = g.board.turn == A ? a : b;
+            if (ask(&g, engine_effort(lv), g.board.turn == 1 ? "genmove b" : "genmove w", r, sizeof r) != ENGINE_DONE) { OK(0, "engine"); return; }
+            if (!strncasecmp(r, "resign", 6)) { res = OTHER(g.board.turn); break; }
+            if (game_play(&g, weaken(&g.board, P(size, r), lv)) < 0) { OK(0, "illegal %s", r); return; }
+        }
+        if (!res) { ask(&g, 1, "final_score", r, sizeof r); res = r[0] == 'B' ? 1 : 2; }
+        won += res == A; total += g.count;
+    }
+    printf("рівень %d проти %d на %d: %d з %d (ходів у середньому %ld)\n", a, b, size, won, games, total / games);
+}
+
 static void mark_dead(const Game *g, char *r, unsigned char *dead)
 {
     memset(dead, 0, GO_POINTS);
@@ -106,9 +182,10 @@ static void selfplay(int size, int level, int ha)
     }
     unsigned char dead[GO_POINTS]; Score sc; char mine[16] = "";
     ask(&g, level, "final_status_list dead", r, sizeof r); mark_dead(&g, r, dead);
-    score_count(&g.board, dead, game_komi(&g), &sc); score_result(&sc, mine, sizeof mine);
+    score_count(&g.board, dead, g.komi, &sc); score_result(&sc, mine, sizeof mine);
     ask(&g, level, "final_score", r, sizeof r);
-    printf("size %d level %d ha %d: %d ходів, ми %s, GNU Go %s\n", size, level, ha, g.count, mine, r);
+    printf("size %d level %d ha %d: %d ходів, ми %s, GNU Go %s; хід у середньому %.2f с, найдовший %.2f с\n",
+           size, level, ha, g.count, mine, r, spent / (asks ? asks : 1), slowest);
     if (game_over(&g)) OK(!strcmp(mine, r), "score %s vs %s", mine, r);
 
     char path[64]; snprintf(path, sizeof path, "/tmp/go-test-%d.sgf", getpid());
@@ -123,9 +200,13 @@ static void selfplay(int size, int level, int ha)
 int main(int argc, char **argv)
 {
     if (argc > 1 && !strcmp(argv[1], "--engine")) return engine_child();
-    if (argc == 4) selfplay(atoi(argv[1]), atoi(argv[2]), atoi(argv[3]));
+    srand(time(NULL) ^ getpid());
+    if (argc == 5) levels(atoi(argv[1]), atoi(argv[2]), atoi(argv[3]), atoi(argv[4]));
+    else if (argc == 2) { Collection c; OK(!collection_open(&c, argv[1]), "%s", argv[1]); if (!fails) { pack_check(&c, argv[1], 1); collection_close(&c); } }
+    else if (argc == 4) selfplay(atoi(argv[1]), atoi(argv[2]), atoi(argv[3]));
     else {
         rules(); lesson_check();
+        for (int i = 0; i < BANK_LEVELS; i++) { Collection c; OK(!collection_text(&c, bank[i]), "bank"); pack_check(&c, bank_names[i], 8); collection_close(&c); }
         Game g; char r[256];
         game_init(&g, 9, MODE_ENGINE, 1, 10, 0);
         OK(!engine_ask(&g, 10, "genmove b") && engine_busy(), "ask"); engine_stop(); OK(!engine_busy(), "cancel");

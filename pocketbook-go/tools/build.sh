@@ -57,9 +57,9 @@ if [ ! -f "$OUT/libgnugo.a" ]; then
   mv "$OUT/libgnugo.a.tmp" "$OUT/libgnugo.a"
 fi
 
-W="-std=gnu99 -Wall -Wextra -Wno-missing-field-initializers -Wno-unused-parameter"
+W="-std=gnu99 -D_GNU_SOURCE -Wall -Wextra -Wno-missing-field-initializers -Wno-unused-parameter"
 if [ "$TARGET" = host ]; then
-  $CC $FLAGS $W -I"$ROOT/src" "$ROOT"/tests/test_go.c "$ROOT"/src/{go,engine,lessons}.c "$OUT/libgnugo.a" -lm -o "$OUT/test_go"
+  $CC $FLAGS $W -I"$ROOT/src" "$ROOT"/tests/test_go.c "$ROOT"/src/{go,engine,lessons,problems,bank,weak}.c "$OUT/libgnugo.a" -lm -o "$OUT/test_go"
 fi
 if [ -f "$ROOT/src/main.c" ]; then
   $CC $FLAGS $W "$ROOT"/src/*.c $EXTRA "$OUT/libgnugo.a" $LIBS -o "$OUT/Go.app"

@@ -24,9 +24,13 @@ enum { MODE_ENGINE = 0, MODE_TWO = 1 };
 
 typedef struct {
     int size, mode, human, level, handicap;
+    int counted;                   /* результат уже додано до статистики */
+    double komi;
+    char name[3][48];              /* імена гравців із чужих SGF */
     int count;
     short moves[GO_MAX_MOVES];     /* точка або GO_PASS */
     char result[16];               /* "", "B+3.5", "W+R" ... */
+    Board start;                   /* позиція до першого ходу */
     Board board;                   /* позиція після всіх ходів */
 } Game;
 
@@ -39,13 +43,13 @@ typedef struct {
 void board_init(Board *b, int size);
 int  board_play(Board *b, int point);              /* >=0: захоплено каменів; -1: хід неможливий */
 int  board_legal(const Board *b, int point);
+int  board_atari(const Board *b, int color);       /* точка групи з одним диханням або GO_NONE */
 int  board_chain(const Board *b, int point, int *out, int *liberties);
 
 void   game_init(Game *g, int size, int mode, int human, int level, int handicap);
 int    game_play(Game *g, int point);              /* як board_play; GO_PASS дозволено */
 void   game_truncate(Game *g, int count);
 int    game_over(const Game *g);                   /* два паси поспіль */
-double game_komi(const Game *g);
 int    game_last(const Game *g);                   /* останній хід або GO_NONE */
 int    max_handicap(int size);
 int    handicap_points(int size, int n, int *out);
